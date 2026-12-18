@@ -1,0 +1,61 @@
+{
+ "slug": "tr/firtina-gazze-yirtik-cadir",
+ "group": "winter-storm-2026-12",
+ "lang": "tr",
+ "geo": "TR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-18",
+ "trend": "gökyüzü",
+ "title": "Fırtına ve kış: Gazze'de dokuz kişi, yırtık bir çadır (bir ailenin bağış sayfası)",
+ "description": "Türkiye'de gökyüzüne bakıp fırtına haberlerini takip ederken, Gazze'de dokuz kişilik bir aile yırtık bir çadırda kışı bekliyor. Bu, ailenin kendi hazırladığı bir bağış sayfasıdır.",
+ "h1": "Fırtına ve kış: Gazze'de dokuz kişi, yırtık bir çadır",
+ "lead": "Bugünlerde pek çoğumuz gökyüzüne bakıp fırtına ve rüzgar haberlerini takip ediyoruz. Gazze'de Muatsem ve ailesi için ise kötü hava bir haber başlığı değil, günlük hayat: aralarında büyükannenin de bulunduğu dokuz kişi, hasar görmüş tek bir çadırda yaşıyor. Bu sayfa, ailenin kendi bağış sayfasıdır.",
+ "cta": "Şimdi doğrudan destek ol",
+ "cta2": "GoFundMe bağış sayfasına git",
+ "trust": "Bağışlar ailenin resmî GoFundMe kampanyası üzerinden yapılır.",
+ "news": {
+  "heading": "Gündemde ne var?",
+  "summary": "TRT Haber'in haberine göre Karadeniz'de etkili olan fırtına nedeniyle deniz ulaşımı aksadı.",
+  "source_label": "Kaynak",
+  "source": "TRT Haber",
+  "url": "https://www.trthaber.com/haber/turkiye/karadenizde-firtina-nedeniyle-deniz-ulasimi-aksadi-966767.html",
+  "date": "18 Aralık 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "kişi tek bir çadırda"
+  ],
+  [
+   "8",
+   "kez yerinden edildi"
+  ],
+  [
+   "6 saat",
+   "su bulmak için günde"
+  ]
+ ],
+ "story_heading": "Muatsem'in hikâyesi",
+ "story": [
+  "Savaştan önce ailenin Refah'ta, Suudi Mahallesi 2'de iki katlı bir evi vardı; kendi diktikleri ağaçlar da oradaydı. Bugün o ev yok.",
+  "Sekiz kez yerinden edildiler. Refah'tan son ayrılışlarında gece, hiçbir uyarı olmadan kaçmak zorunda kaldılar ve taşıyabildikleri şeylerle altı saatten fazla yürüdüler.",
+  "Şimdi sekiz aile üyesi ve büyükanneleri, yırtık ve ağır hasarlı bir çadırı paylaşıyor. Çadır yağmura ve soğuğa karşı neredeyse hiç koruma sağlamıyor; aile kıştan korkuyor. Elektrik ve buzdolabı yok. Su bulmak günde yaklaşık altı saat sürebiliyor. Ekmeğin olmadığı günler oldu; Muatsem bir keresinde 2 kilo un ve 1 kilo makarna alabilmek için borç para almak zorunda kaldı.",
+  "Muatsem'in kız kardeşi tek böbrekle yaşıyor, ciddi bir böbrek rahatsızlığı var ve temin etmesi zor olan ilaçlara sürekli ihtiyaç duyuyor. Büyükanne sürekli bakım gerektiriyor. En büyük kardeş olan Muatsem herkesi korumaya çalışıyor."
+ ],
+ "quote": "Lüks istemiyoruz. Yiyecek, ilaç, temiz su ve dokuz kişiyi kıştan koruyacak güvenli bir barınak istiyoruz.",
+ "needs_heading": "Bağışınız nereye ulaşır?",
+ "needs": [
+  "Dokuz kişi için yiyecek",
+  "Temiz su",
+  "Muatsem'in kız kardeşi için ilaç",
+  "Çadırın onarılması veya yenilenmesi",
+  "Yağmur ve soğuğa karşı kışlık malzemeler",
+  "Gazze'den güvenli ve yasal bir çıkış yolu arayışı (garanti edilmez)"
+ ],
+ "share_label": "Bağış yapamıyor musunuz? Paylaşmak da aynı ölçüde yardımcı olur.",
+ "share_text": "Gazze'de dokuz kişi, yırtık bir çadır, kışın eşiğinde. Lütfen paylaşın:",
+ "footer": "Bu sayfa ailenin ve destekçilerinin hazırladığı bir sayfadır. Haber sitesi değildir ve hiçbir kurum veya yardım kuruluşuyla bağlantılı değildir. Kampanyaya İspanya'dan DelgadoSilva destek vermekte; bağışları toplayıp aileye iletmektedir.",
+ "tears_heading": "Çadırımızın içi böyle görünüyor",
+ "tears_caption": "Ailenin kendi çektiği görüntü: Çadırın çatısındaki yırtıklardan yağmur ve soğuk içeri giriyor."
+}

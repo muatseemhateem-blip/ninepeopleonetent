@@ -1,1 +1,404 @@
-[]
+[
+ {
+  "trend": "winter storm warning",
+  "traffic": "200+",
+  "pubDate": "Fri, 18 Dec 2026 04:50:00 -0800",
+  "news": [
+   {
+    "title": "Cross-country storm threatens widespread travel delays during Christmas week",
+    "url": "https://www.accuweather.com/en/travel/cross-country-storm-threatens-widespread-travel-delays-during-christmas-week/1974882",
+    "source": "AccuWeather"
+   },
+   {
+    "title": "Christmas week storm could snarl holiday travel for millions",
+    "url": "https://weather.com/2026/12/17/travel/christmas-travel-forecast-storm-midwest-south-east",
+    "source": "The Weather Channel"
+   },
+   {
+    "title": "'Significant' Christmas week storm to hit huge swath of US",
+    "url": "https://www.usatoday.com/story/news/weather/2026/12/17/christmas-weather-forecast-storms/93277429007/",
+    "source": "USA Today"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "matched": [
+   "storm",
+   "winter",
+   "christmas"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "The trend is about a US Christmas-week storm and travel delays, which is unrelated weather elsewhere and has no Gaza link (rule 1). An English winter page, en/winter-gaza-family-tent.json, also already exists (rule 6)."
+ },
+ {
+  "trend": "christmas music",
+  "traffic": "500+",
+  "pubDate": "Fri, 18 Dec 2026 04:50:00 -0800",
+  "news": [
+   {
+    "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+    "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+    "url": "https://eia.media/en/article/world/spanish-city-murcia-christmas-music-edict",
+    "source": "eia.media"
+   },
+   {
+    "title": "Jingle bell ruck Spanish city split over Christmas music | The Guardian - newspaper",
+    "url": "https://www.magzter.com/stories/newspaper/The-Guardian/JINGLE-BELL-RUCK-SPANISH-CITY-SPLIT-OVER-CHRISTMAS-MUSIC",
+    "source": "Magzter"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "matched": [
+   "christmas"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "The trend is about Christmas music, and the linked story is a local dispute over a Christmas music edict in a Spanish city. It has nothing to do with Gaza, aid, or giving, so a fundraiser page tied to it would be a stretch and risk looking like spam."
+ },
+ {
+  "trend": "rgg studio",
+  "traffic": "100+",
+  "pubDate": "Fri, 18 Dec 2026 05:00:00 -0800",
+  "news": [
+   {
+    "title": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
+    "url": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367",
+    "source": "Kotaku"
+   },
+   {
+    "title": "RGG Studio Head Says It Would Be Fine If Female Fans Were Replaced By Male Fans",
+    "url": "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-replaced-by-male-fans",
+    "source": "Game Informer"
+   },
+   {
+    "title": "Game Informer: RGG boss said losing all female fans would be fine if men replaced them",
+    "url": "https://digg.com/gaming/to8h4c57",
+    "source": "Digg"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "matched": [
+   "aid"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trend 'rgg studio' is about a video game studio's comments on its fandom. It has nothing to do with Gaza, displacement, humanitarian aid or a giving season, so it fails the relevance rule."
+ },
+ {
+  "trend": "formula 1",
+  "traffic": "100+",
+  "pubDate": "Fri, 18 Dec 2026 04:50:00 -0800",
+  "news": [
+   {
+    "title": "‘It has been a privilege’ – Fred Vasseur issues first reaction after Ferrari resignation",
+    "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+    "source": "Formula 1"
+   },
+   {
+    "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
+    "url": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/",
+    "source": "Motorsport.com"
+   },
+   {
+    "title": "Horner, Rivola, Stella – Ferrari must ask itself one question before choosing its new boss",
+    "url": "https://www.autosport.com/f1/news/horner-rivola-stella-ferrari-must-ask-itself-one-question-before-choosing-its-new-boss/10883543/",
+    "source": "Autosport"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "matched": [
+   "christmas"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trend is Formula 1 (Ferrari team boss news), a sports topic. The 'christmas' match comes only from a Ferrari team lunch headline, not from Gaza, humanitarian aid or a giving season."
+ },
+ {
+  "trend": "winter storm warning",
+  "traffic": "1000+",
+  "pubDate": "Fri, 18 Dec 2026 04:30:00 -0800",
+  "news": [
+   {
+    "title": "Winter Storm Warning Issued as Up to 24 Inches of Snow and 40 MPH Gusts Approach",
+    "url": "https://www.autoblog.com/news/winter-storm-warning-issued-as-up-to-24-inches-of-snow-and-40-mph-gusts-approach",
+    "source": "Autoblog"
+   },
+   {
+    "title": "Near 60 Sunday, then a big cooldown Monday",
+    "url": "https://idahonews.com/newsletter-daily/near-60-sunday-then-a-big-cooldown-monday",
+    "source": "KBOI"
+   },
+   {
+    "title": "Boise Weather Forecast 60°F Sunday Before Rain And Snow",
+    "url": "https://hoodline.com/2026/12/boise-braces-for-weekend-weather-whiplash-after-one-sunny-day/",
+    "source": "Hoodline"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "matched": [
+   "storm",
+   "winter"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trend is a generic winter storm warning, and the news items are about US weather (snow and wind, Boise forecasts), not Gaza. An English winter page also already exists (en/winter-gaza-family-tent.json)."
+ },
+ {
+  "trend": "ottawa weather",
+  "traffic": "200+",
+  "pubDate": "Fri, 18 Dec 2026 04:30:00 -0800",
+  "news": [
+   {
+    "title": "Ottawa experiences its coldest morning of the season, but warmer temperatures on the way",
+    "url": "https://www.ctvnews.ca/ottawa/article/ottawa-experiences-its-coldest-morning-of-the-season-but-warmer-temperatures-on-the-way/",
+    "source": "CTV News"
+   },
+   {
+    "title": "Balmy night could make Dec. 14 feel like Victoria Day in Ottawa",
+    "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-weather-warm-el-nino-forecast-9.7460403",
+    "source": "CBC"
+   },
+   {
+    "title": "Ottawa’s record-breaking late snowfall leaves students concerned for future winters",
+    "url": "https://algonquintimes.com/ottawas-record-breaking-late-snowfall-leaves-students-concerned-for-future-winters/",
+    "source": "Algonquin Times"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "matched": [
+   "winter"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trend is about local Ottawa weather, which is unrelated to Gaza or humanitarian aid. Matching on the word 'winter' is not enough. An English winter page (en/winter-gaza-family-tent.json) also already exists."
+ },
+ {
+  "trend": "groenland",
+  "traffic": "500+",
+  "pubDate": "Fri, 18 Dec 2026 04:40:00 -0800",
+  "news": [
+   {
+    "title": "« Trump partira, les États-Unis resteront », l’inquiétante note du renseignement danois sur le Groenland",
+    "url": "https://www.lepoint.fr/monde/trump-partira-les-etats-unis-resteront-linquietante-note-du-renseignement-danois-sur-le-groenland-DZVBJFIY5VDEPOSC3TWEUHR3AU/",
+    "source": "Le Point"
+   },
+   {
+    "title": "\"Le Groenland est à nous pour toujours\", déclare Donald Trump depuis le sommet du G20 à Miami",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-le-groenland-est-a-nous-pour-toujours-declare-donald-trump-depuis-le-sommet-du-g20-a-miami_VN-202612160387.html",
+    "source": "BFM"
+   },
+   {
+    "title": "\"Le Groenland est à nous pour toujours\", déclare Donald Trump depuis le sommet du G20 à Miami",
+    "url": "https://actu.orange.fr/videos/monde/le-groenland-est-a-nous-pour-toujours-declare-donald-trump-depuis-le-sommet-du-g20-a-miami-CNT000002uhuYU.html",
+    "source": "Orange Actualités"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "matched": [
+   "don"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Tendance « groenland » (Groenland, Trump, G20) sans lien avec Gaza, les Palestiniens, le déplacement, l'aide humanitaire, l'hiver à Gaza ou une période de dons. Le mot « don » détecté provient d'une correspondance fortuite."
+ },
+ {
+  "trend": "princesse maria carolina de bourbon des deux-siciles",
+  "traffic": "100+",
+  "pubDate": "Fri, 18 Dec 2026 04:30:00 -0800",
+  "news": [
+   {
+    "title": "Jordan Bardella et la princesse Maria Carolina fêtent Noël avant l’heure : les photos de leur soirée dans un sublime appartement de Paris avec vue sur la Tour Eiffel",
+    "url": "https://www.gala.fr/politique/jordan-bardella-et-la-princesse-maria-carolina-fetent-noel-avant-l-heure-les-photos-de-leur-soiree-dans-un-sublime-appartement-de-paris-avec-vue-sur-la-tour-eiffel-20261218",
+    "source": "Gala"
+   },
+   {
+    "title": "Maria Carolina de Bourbon des Deux-Siciles : sa famille fait une annonce pour 2027, un portrait à 4 pour l'occasion",
+    "url": "https://fr.news.yahoo.com/maria-carolina-bourbon-deux-siciles-134600940.html",
+    "source": "Yahoo Actualités"
+   },
+   {
+    "title": "Les Bourbon des Deux-Siciles réunis sur un portrait familial pour adresser leurs vœux de Noël et de 2027.",
+    "url": "https://www.purepeople.com/diapo/maria-carolina-de-bourbon-des-deux-siciles-sa-famille-fait-une-annonce-pour-2027-un-portrait-a-4-pour-loccasion_a556964/1",
+    "source": "Purepeople"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "matched": [
+   "noël"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Tendance people/célébrités (la princesse Maria Carolina et Jordan Bardella) : elle n'a aucun lien réel avec Gaza, l'aide humanitaire ou une période de dons. Le mot « Noël » n'y apparaît que de façon accessoire."
+ },
+ {
+  "trend": "vriendin",
+  "traffic": "2000+",
+  "pubDate": "Fri, 18 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Makelaar Mandy: ‘Hij kijkt even naar me. ‘En verder?’ Ik weet meteen wat hij bedoelt’",
+    "url": "https://www.vriendin.nl/makelaar-mandy/makelaar-mandy-17-12-2026/",
+    "source": "Vriendin.nl"
+   },
+   {
+    "title": "Makelaar Mandy: ‘Dan komt een man binnen in een donkere jas. Mijn adem stokt. Die vent’",
+    "url": "https://www.vriendin.nl/makelaar-mandy/makelaar-mandy-18-12-2026/",
+    "source": "Vriendin.nl"
+   },
+   {
+    "title": "Makelaar Mandy: ‘‘Maureen en ik willen met je praten.’ Het blijft even stil. ‘Waarover?’’",
+    "url": "https://www.vriendin.nl/makelaar-mandy/makelaar-mandy-16-12-2026/",
+    "source": "Vriendin.nl"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "matched": [
+   "don"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trend 'vriendin' is just the Dutch women's magazine Vriendin.nl (Makelaar Mandy serial fiction). It has nothing to do with Gaza, displacement, humanitarian aid or a giving season, so rule 1 applies."
+ },
+ {
+  "trend": "wakakuu konkurs",
+  "traffic": "100+",
+  "pubDate": "Fri, 18 Dec 2026 04:50:00 -0800",
+  "news": [
+   {
+    "title": "Wakakuus konkurs: Ägarna stoppade kapitaltillskott",
+    "url": "https://www.habit.se/article/view/1262703/wakakuus_konkurs_agarna_stoppade_kapitaltillskott",
+    "source": "Habit"
+   },
+   {
+    "title": "Mitt i julruschen – modebolaget i konkurs",
+    "url": "https://www.breakit.se/artikel/48330/julhandeln-blir-wakakuus-sista-modebolaget-gar-i-konkurs",
+    "source": "Breakit"
+   },
+   {
+    "title": "Modehandlaren i konkurs – ägarnas miljoner räckte inte",
+    "url": "https://www.ehandel.se/agarnas-miljoner-rackte-inte-modehandlaren-i-konkurs",
+    "source": "Ehandel.se"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "matched": [
+   "jul"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trenden 'wakakuu konkurs' handlar om en svensk modekedjas konkurs och har ingen genuin koppling till Gaza, palestinier, fördrivning, humanitärt bistånd eller en givarsäsong. Ordet 'jul' matchar bara som julhandel, så sidan skulle vara opassande och vilseledande."
+ },
+ {
+  "trend": "zetrix",
+  "traffic": "100+",
+  "pubDate": "Fri, 18 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Zetrix AI’s Court Hearing In Bursa Malaysia Legal Suit Brought Forward To Dec 21",
+    "url": "https://www.businesstoday.com.my/2026/12/18/zetrix-ais-court-hearing-in-bursa-malaysia-legal-suit-brought-forward-to-dec-21/",
+    "source": "BusinessToday Malaysia"
+   },
+   {
+    "title": "Zetrix AI’s sukuk trustee seeks to intervene in Bursa’s unpaid dividend suit",
+    "url": "https://theedgemalaysia.com/node/830374",
+    "source": "The Edge Malaysia"
+   },
+   {
+    "title": "Zetrix AI Berhad (KLSE:ZETRIX) Stock May Trade At A Discount Despite Bursa Legal Action",
+    "url": "https://simplywall.st/stocks/my/commercial-services/klse-zetrix/zetrix-ai-berhad-shares/news/zetrix-ai-berhad-klsezetrix-stock-may-trade-at-a-discount-de",
+    "source": "Simply Wall St"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "matched": [
+   "aid"
+  ],
+  "found_at": "2026-12-18T13:08+00:00",
+  "status": "rejected",
+  "reason": "Trend 'zetrix' is about a Malaysian company's legal dispute with Bursa Malaysia over unpaid dividends and sukuk. It has no genuine connection to Gaza, displacement, humanitarian aid or a giving season."
+ },
+ {
+  "trend": "russie otan",
+  "traffic": "200+",
+  "pubDate": "Fri, 18 Dec 2026 05:00:00 -0800",
+  "news": [
+   {
+    "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+    "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
+    "source": "Le Monde.fr"
+   },
+   {
+    "title": "Poutine tente de rassurer les Européens, la Biélorussie veut la paix",
+    "url": "https://www.20minutes.fr/monde/ukraine/4270801-20261217-guerre-ukraine-poutine-tente-rassurer-europeens-intentions-bielorussie-veut-paix",
+    "source": "20 Minutes"
+   },
+   {
+    "title": "Guerre en Ukraine : à Moscou, derrière la sérénité de façade de Vladimir Poutine, l'anxiété des élites",
+    "url": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-a-moscou-derriere-la-serenite-de-facade-de-vladimir-poutine-lanxiete-des-elites-TFZJEIOX5FC53BDPFPBLGFG2ZQ/",
+    "source": "L'Express"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "matched": "keywords: tente",
+  "found_at": "2026-12-18T13:19+00:00",
+  "status": "rejected",
+  "reason": "The trend 'russie otan' is about Russia–NATO geopolitics and the war in Ukraine. The only match was the word 'tente' in a headline ('Poutine tente de rassurer…'), which is a verb and unrelated to the family's tent. There is no honest connection to the family's story, so a page would only borrow a trending name."
+ },
+ {
+  "trend": "gökyüzü",
+  "traffic": "200+",
+  "pubDate": "Fri, 18 Dec 2026 05:00:00 -0800",
+  "news": [
+   {
+    "title": "AKOM ve Valilik uyardı: Güneş aldatmasın, rüzgar çok sert geliyor",
+    "url": "https://www.sozcu.com.tr/akom-ve-valilik-uyardi-gunes-aldatmasin-ruzgar-cok-sert-geliyor-p390774",
+    "source": "Sözcü Gazetesi"
+   },
+   {
+    "title": "İstanbul Valiliği uyardı: Kuvvetli rüzgar etkili olacak",
+    "url": "https://www.hurriyet.com.tr/gundem/istanbul-valiligi-uyardi-kuvvetli-ruzgar-etkili-olacak-43418898",
+    "source": "Hürriyet"
+   },
+   {
+    "title": "Karadeniz'de fırtına nedeniyle deniz ulaşımı aksadı",
+    "url": "https://www.trthaber.com/haber/turkiye/karadenizde-firtina-nedeniyle-deniz-ulasimi-aksadi-966767.html",
+    "source": "TRT Haber"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "matched": "keywords: fırtına",
+  "found_at": "2026-12-18T13:19+00:00",
+  "status": "written",
+  "page": "tr/firtina-gazze-yirtik-cadir"
+ }
+]

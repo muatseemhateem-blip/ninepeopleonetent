@@ -1,0 +1,13 @@
+{
+ "days": {
+  "2026-12-18": {
+   "calls": 2,
+   "input_tokens": 8268,
+   "output_tokens": 2932,
+   "cost_usd": 0.0458,
+   "written": 1,
+   "rejected": 1,
+   "errors": 0
+  }
+ }
+}
