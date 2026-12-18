@@ -4,13 +4,28 @@ and append new ones to data/candidates.json for the page writer.
 
 Stage 1 is a cheap keyword filter. Stage 2 (the writer, see WRITING_RULES.md) must still
 confirm the trend is genuinely related to the family's situation, or reject it."""
-import json, sys, time, urllib.request, xml.etree.ElementTree as ET
+import json, re, subprocess, sys, time, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NS = {"ht": "https://trends.google.com/trending/rss"}
 UA = "Mozilla/5.0 (trend-pages bot)"
+
+def restore_pending():
+    """Each run starts from main, but state and unmerged pages live on the open review
+    branch until it is merged. Carry them over so trends are not re-checked (and paid for)
+    every run and pages written earlier stay in the pull request."""
+    try:
+        subprocess.run(["git", "fetch", "--depth=1", "origin", "new-pages"], cwd=ROOT, check=True, capture_output=True)
+        subprocess.run(["git", "checkout", "FETCH_HEAD", "--", "data", "content/pages"], cwd=ROOT, check=True, capture_output=True)
+        print("restored state from review branch")
+    except subprocess.CalledProcessError:
+        print("no review branch; starting from main")
+
+def matches(keyword, text):
+    # Match at a word start, so "aid" does not hit "said" but "palestin" still hits "palestinian".
+    return re.search(r"(?<!\w)" + re.escape(keyword.lower()), text) is not None
 
 def fetch(geo):
     req = urllib.request.Request(f"https://trends.google.com/trending/rss?geo={geo}", headers={"User-Agent": UA})
@@ -32,6 +47,7 @@ def items(root):
         }
 
 def main():
+    restore_pending()
     countries = json.loads((ROOT / "config/countries.json").read_text())
     cand_path = ROOT / "data/candidates.json"
     seen_path = ROOT / "data/seen.json"
@@ -50,7 +66,7 @@ def main():
             if key in seen:
                 continue
             hay = " ".join([t["trend"]] + [n["title"] for n in t["news"]]).lower()
-            hits = [k for k in c["keywords"] if k.lower() in hay]
+            hits = [k for k in c["keywords"] if matches(k, hay)]
             if not hits:
                 continue
             seen.add(key)
