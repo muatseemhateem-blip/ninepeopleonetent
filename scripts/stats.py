@@ -89,5 +89,13 @@ if not chat:
     ids = [x["message"]["chat"]["id"] for x in ups if "message" in x]
     if not ids: raise SystemExit("Send /start to your bot in Telegram, then run this again.")
     chat = str(ids[-1]); chat_f.write_text(chat)
-urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{TG}/sendMessage",
-    data=urllib.parse.urlencode({"chat_id": chat, "text": text, "disable_web_page_preview": "true"}).encode()), timeout=30)
+def tg_text(msg):
+    urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{TG}/sendMessage",
+        data=urllib.parse.urlencode({"chat_id": chat, "text": msg, "disable_web_page_preview": "true"}).encode()), timeout=30)
+tg_text(text)
+try:
+    import sys; sys.path.insert(0, str(ROOT / "scripts")); import shots
+    if not shots.run(ROOT, TG, chat, site["base_url"].rstrip("/"), header=tg_text):
+        tg_text("📸 ما في صفحات جديدة اليوم")
+except Exception as e:
+    tg_text(f"📸 ما قدرت أصوّر الصفحات اليوم: {str(e)[:150]}")
