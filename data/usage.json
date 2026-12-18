@@ -1,13 +1,15 @@
 {
  "days": {
   "2026-12-18": {
-   "calls": 2,
-   "input_tokens": 8268,
-   "output_tokens": 2932,
-   "cost_usd": 0.0458,
-   "written": 1,
-   "rejected": 1,
-   "errors": 0
+   "calls": 6,
+   "input_tokens": 26548,
+   "output_tokens": 7251,
+   "cost_usd": 0.1256,
+   "written": 2,
+   "rejected": 4,
+   "errors": 0,
+   "screen_calls": 20,
+   "screen_cost_usd": 0.0076
   }
  }
 }

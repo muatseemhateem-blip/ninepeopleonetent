@@ -1,0 +1,64 @@
+{
+ "slug": "de/tierschutz-kaelte-gaza-familie",
+ "group": "animal-welfare-cold-2026-12",
+ "lang": "de",
+ "geo": "AT",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-18",
+ "trend": "tierschutz austria",
+ "title": "Kälte und Mitgefühl: Spendenaktion einer Familie in Gaza, neun Menschen in einem zerrissenen Zelt",
+ "description": "Diese Seite ist die Spendenaktion einer Familie in Gaza. Sie hat keinen Bezug zu Tierschutz Austria. Wer die Kälte nicht gleichgültig lässt, erfährt hier, wie neun Menschen in einem zerrissenen Zelt durch den Winter kommen müssen.",
+ "h1": "Kälte lässt uns nicht kalt: neun Menschen, ein zerrissenes Zelt in Gaza",
+ "lead": "Gerade bewegt viele in Österreich die Geschichte eines verletzten Katers, der in der Kälte zurückgelassen wurde. Dieselbe Kälte trifft auch Menschen: Muatsem und seine Familie, neun Personen darunter die Großmutter, leben in Gaza in einem einzigen beschädigten Zelt. Diese Seite ist die Spendenaktion dieser Familie. Sie gehört nicht zu Tierschutz Austria.",
+ "urgency": "Der Winter ist jetzt da, und das Zelt schützt neun Menschen, darunter ihre Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "9 Menschen, 1 zerrissenes Zelt, Winter",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Jetzt direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die offizielle GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was gerade in Österreich berichtet wird",
+  "summary": "Der Kurier berichtet unter der Überschrift „Grausam: Kater schwer verletzt in der Kälte zurückgelassen“ über einen schwer verletzten Kater, der in der Kälte zurückgelassen wurde. Der Fall wird im Zusammenhang mit Tierschutz Austria genannt.",
+  "source_label": "Quelle",
+  "source": "Kurier",
+  "url": "https://kurier.at/chronik/niederoesterreich/kater-teddy-rettung-tierschutz-austria/403214003",
+  "date": "18. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "am Tag, um Wasser zu holen"
+  ]
+ ],
+ "story_heading": "Muatsems Geschichte",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus im Saudi-Viertel 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatte. Heute ist das Haus nicht mehr da.",
+  "Achtmal wurde die Familie vertrieben. Beim letzten Mal musste sie nachts ohne Vorwarnung aus Rafah fliehen und lief mehr als sechs Stunden, nur mit dem, was sie tragen konnte.",
+  "Jetzt leben acht Familienmitglieder und ihre Großmutter in einem Zelt, das zerrissen und stark beschädigt ist und kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank. Wasser zu holen kann etwa sechs Stunden am Tag dauern. An manchen Tagen gab es kein Brot. Einmal musste Muatsem Geld leihen, um zwei Kilo Mehl und ein Kilo Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine ernste Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medikamente, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gebraucht wird",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Ein repariertes oder neues Zelt",
+  "Winterausrüstung gegen Regen und Kälte",
+  "Die Suche nach einem sicheren, legalen Weg aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Teilen hilft genauso.",
+ "share_text": "Neun Menschen, ein zerrissenes Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und mit keiner Organisation verbunden, auch nicht mit Tierschutz Austria oder dem Kurier. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der die Spenden sammelt und an die Familie weiterleitet.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 selbst gefilmt: Risse im Zeltdach, durch die Regen und Kälte hereinkommen."
+}
