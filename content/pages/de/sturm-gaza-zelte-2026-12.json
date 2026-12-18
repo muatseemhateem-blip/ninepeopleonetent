@@ -1,0 +1,61 @@
+{
+ "slug": "de/sturm-gaza-zelte",
+ "group": "winter-storm-2026-12",
+ "lang": "de",
+ "geo": "DE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-18",
+ "trend": "Sturm Gaza",
+ "title": "Sturm über Gaza: neun Menschen, ein zerrissenes Zelt",
+ "description": "Ein Wintersturm hat in Gaza Zehntausende Zelte überflutet. Eine Familie von neun Menschen erzählt, wie sie in einem zerrissenen Zelt durch den Winter kommt, und wie Sie direkt helfen können.",
+ "h1": "Sturm über Gaza: neun Menschen, ein zerrissenes Zelt",
+ "lead": "Viele lesen gerade über den Sturm in Gaza. Für Muatsem und seine Familie ist das keine Nachricht. Es ist ihr Alltag: neun Menschen, darunter die Großmutter, in einem einzigen beschädigten Zelt.",
+ "cta": "Jetzt direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die offizielle GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was gerade passiert",
+  "summary": "Anfang Dezember hat ein Wintersturm im Gazastreifen nach Berichten rund 20.000 Zelte von Vertriebenen überflutet. Hilfsorganisationen warnen vor Kälte und Krankheiten in den Lagern.",
+  "source_label": "Quelle",
+  "source": "Al Jazeera",
+  "url": "https://aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+  "date": "2. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "am Tag, um Wasser zu holen"
+  ]
+ ],
+ "story_heading": "Muatsems Geschichte",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus im Saudi-Viertel 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatten. Heute ist das Haus nicht mehr da.",
+  "Achtmal mussten sie fliehen. Beim letzten Mal kamen Soldaten nachts ohne Vorwarnung, und die Familie lief mehr als sechs Stunden, nur mit dem, was sie tragen konnte.",
+  "Jetzt leben acht Familienmitglieder und ihre Großmutter in einem Zelt, das an vielen Stellen zerrissen ist und kaum vor Regen und Kälte schützt. Es gibt keinen Strom und keinen Kühlschrank. Wasser zu holen dauert oft sechs Stunden. An manchen Tagen gab es kein Brot. Einmal musste Muatsem Geld leihen, nur um zwei Kilo Mehl und ein Kilo Nudeln zu kaufen.",
+  "Seine Schwester lebt mit nur einer Niere und braucht dauerhaft Medikamente, die kaum noch zu bekommen sind. Die Großmutter braucht ständige Pflege. Als ältester Bruder versucht Muatsem, alle zu schützen."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medikamente, sauberes Wasser und einen Unterschlupf, der neun Menschen durch den Winter bringt.",
+ "needs_heading": "Wofür Ihre Spende gebraucht wird",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Ein neues oder repariertes Zelt",
+  "Decken und Winterausrüstung gegen Regen und Kälte",
+  "Die Suche nach einem sicheren, legalen Weg aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Teilen hilft genauso.",
+ "share_text": "Neun Menschen, ein zerrissenes Zelt in Gaza, mitten im Wintersturm. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und mit keiner Organisation verbunden. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der die Spenden sammelt und an die Familie weiterleitet.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie selbst gefilmt: Risse im Zeltdach, durch die Regen und Kälte hereinkommen."
+}

@@ -1,0 +1,22 @@
+[
+ {"geo":"DE","lang":"de","name":"Deutschland","keywords":["gaza","palästin","sturm","unwetter","kälte","winter","flüchtling","zelt","hilfe","spende","weihnacht","rafah","waffenruhe","unrwa","hunger"]},
+ {"geo":"AT","lang":"de","name":"Österreich","keywords":["gaza","palästin","sturm","kälte","winter","zelt","spende","weihnacht","rafah","hunger"]},
+ {"geo":"GB","lang":"en","name":"United Kingdom","keywords":["gaza","palestin","storm","flood","cold","winter","refugee","tent","aid","donat","charity","christmas","rafah","ceasefire","unrwa","famine","hunger"]},
+ {"geo":"US","lang":"en","name":"United States","keywords":["gaza","palestin","storm","winter","refugee","tent","aid","donat","giving tuesday","christmas","rafah","ceasefire","unrwa","famine"]},
+ {"geo":"CA","lang":"en","name":"Canada","keywords":["gaza","palestin","storm","winter","refugee","tent","aid","donat","christmas","rafah","ceasefire"]},
+ {"geo":"AU","lang":"en","name":"Australia","keywords":["gaza","palestin","storm","refugee","tent","aid","donat","christmas","rafah","ceasefire"]},
+ {"geo":"IE","lang":"en","name":"Ireland","keywords":["gaza","palestin","storm","winter","refugee","tent","aid","donat","christmas","rafah","ceasefire"]},
+ {"geo":"FR","lang":"fr","name":"France","keywords":["gaza","palestin","tempête","froid","hiver","réfugié","tente","aide","don","noël","rafah","cessez-le-feu","famine"]},
+ {"geo":"BE","lang":"fr","name":"Belgique","keywords":["gaza","palestin","tempête","froid","hiver","tente","don","noël","rafah"]},
+ {"geo":"NL","lang":"nl","name":"Nederland","keywords":["gaza","palestin","storm","kou","winter","vluchteling","tent","hulp","doneer","kerst","rafah","staakt-het-vuren"]},
+ {"geo":"ES","lang":"es","name":"España","keywords":["gaza","palestin","tormenta","frío","invierno","refugiad","tienda","ayuda","dona","navidad","rafah","alto el fuego","hambruna"]},
+ {"geo":"IT","lang":"it","name":"Italia","keywords":["gaza","palestin","tempesta","freddo","inverno","rifugiat","tenda","aiut","donazion","natale","rafah","tregua"]},
+ {"geo":"SE","lang":"sv","name":"Sverige","keywords":["gaza","palestin","storm","kyla","vinter","flykting","tält","bistånd","jul","rafah"]},
+ {"geo":"NO","lang":"no","name":"Norge","keywords":["gaza","palestin","storm","kulde","vinter","flyktning","telt","jul","rafah"]},
+ {"geo":"SA","lang":"ar","name":"السعودية","keywords":["غزة","فلسطين","منخفض","عاصفة","برد","خيام","نازح","تبرع","رفح","هدنة","مجاعة"]},
+ {"geo":"AE","lang":"ar","name":"الإمارات","keywords":["غزة","فلسطين","منخفض","عاصفة","برد","خيام","نازح","تبرع","رفح"]},
+ {"geo":"KW","lang":"ar","name":"الكويت","keywords":["غزة","فلسطين","منخفض","برد","خيام","نازح","تبرع","رفح"]},
+ {"geo":"QA","lang":"ar","name":"قطر","keywords":["غزة","فلسطين","منخفض","برد","خيام","نازح","تبرع","رفح"]},
+ {"geo":"MY","lang":"en","name":"Malaysia","keywords":["gaza","palestin","refugee","tent","aid","donat","rafah","ceasefire"]},
+ {"geo":"TR","lang":"tr","name":"Türkiye","keywords":["gazze","filistin","fırtına","soğuk","kış","çadır","yardım","bağış","refah","ateşkes"]}
+]

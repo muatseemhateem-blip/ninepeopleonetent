@@ -1,0 +1,27 @@
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#10161c);--ink:light-dark(#141a1f,#eef1f3);--soft:light-dark(#e7e1d5,#19222a);--accent:#e8552d;--sky:#1d2b36}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;overflow-x:clip}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+header{background:var(--sky);color:#eef1f3}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding:36px 20px 44px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{order:-1}}
+img{width:100%;height:auto;display:block;border-radius:14px;object-fit:cover}
+h1{font:800 clamp(30px,5vw,48px)/1.08 Georgia,"Times New Roman",serif;margin:0 0 14px}
+h2{font:800 26px/1.2 Georgia,serif;margin:0 0 12px}
+.lead{font-size:19px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:19px;padding:16px 28px;border-radius:10px;text-decoration:none}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.trust{font-size:14px;opacity:.75;margin-top:10px}
+section{padding:42px 0}.alt{background:var(--soft)}
+.news{border-bottom:1px solid var(--soft)}.src{font-size:14px;opacity:.75}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+.stats b{display:block;font:800 44px/1 Georgia,serif;color:var(--accent)}
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+blockquote{margin:20px 0;padding-inline-start:16px;border-inline-start:4px solid var(--accent);font-style:italic}
+.needs{columns:2 220px;padding-inline-start:20px}
+.share{display:flex;flex-wrap:wrap;gap:10px}
+.share a{padding:12px 18px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+footer{font-size:14px;opacity:.7;padding:28px 0 60px}
+.tears{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.tears video,.tears img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000}

@@ -1,0 +1,48 @@
+{
+  "_note": "The ONLY facts any page may state about the family. Source: the family's GoFundMe text. Never add, exaggerate or invent.",
+  "donate_url": "https://gofund.me/2ab11a01f",
+  "organizer": "Muatsem Hateem",
+  "co_organizer": "DelgadoSilva (Spain), helps collect and transfer donations",
+  "facts": [
+    "Nine people (eight family members and their grandmother) share one torn, badly damaged tent in Gaza.",
+    "Before the war they had a two-story family home with trees they planted, in Saudi Neighborhood 2, Rafah.",
+    "They have been displaced eight times.",
+    "On the last displacement from Rafah they fled at night without warning and walked more than six hours, carrying only what they could.",
+    "The former home is gone.",
+    "The tent barely protects them from rain and cold; they fear the winter.",
+    "No electricity, no refrigerator. Getting water can take around six hours a day.",
+    "There were days with no bread; Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+    "Muatsem's sister lives with one kidney, has a serious kidney condition and needs ongoing medication that is hard to obtain.",
+    "The grandmother needs constant care.",
+    "Muatsem is the eldest brother."
+  ],
+  "needs": [
+    "food",
+    "clean water",
+    "medication for his sister",
+    "repairing or replacing the tent",
+    "winter supplies against rain and cold",
+    "exploring a safe and lawful way to leave Gaza (not guaranteed)"
+  ],
+  "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+  "photos": [
+    {
+      "file": "muatsem-tent.jpg",
+      "alt": "Muatsem standing in front of the family's tent in Gaza"
+    },
+    {
+      "file": "muatsem-tent-2.jpg",
+      "alt": "Muatsem in front of the blue tarp tent"
+    }
+  ],
+  "tent_tears": {
+    "video": "tent-tears.mp4",
+    "poster": "tent-tear-1.jpg",
+    "photos": [
+      "tent-tear-1.jpg",
+      "tent-tear-2.jpg",
+      "tent-tear-3.jpg"
+    ],
+    "note": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+  }
+}
