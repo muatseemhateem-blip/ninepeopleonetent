@@ -1,0 +1,64 @@
+{
+ "slug": "fr/cessez-le-feu-famille-gaza-tente",
+ "group": "ceasefire-2026-12",
+ "lang": "fr",
+ "geo": "BE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-18",
+ "trend": "cessez-le-feu",
+ "title": "Cessez-le-feu : la collecte d'une famille de Gaza, neuf personnes sous une tente déchirée",
+ "description": "Page de collecte d'une famille déplacée à Gaza, en lien avec l'actualité des cessez-le-feu : neuf personnes dans une tente abîmée, en plein hiver. Voici comment les aider directement.",
+ "h1": "Cessez-le-feu : neuf personnes, une tente déchirée à Gaza",
+ "lead": "Beaucoup de lecteurs cherchent des nouvelles d'un cessez-le-feu. L'actualité du jour concerne l'Ukraine, mais partout, la guerre laisse des familles sans maison. Muatsem et les siens, à Gaza, vivent à neuf, grand-mère comprise, dans une seule tente très abîmée. Cette page est la collecte de leur famille.",
+ "urgency": "L'hiver est là : la pluie et le froid passent par les déchirures de la tente, sur neuf personnes dont leur grand-mère.",
+ "sticky_text": "9 personnes, 1 tente déchirée, cet hiver",
+ "sticky_cta": "Donner",
+ "cta": "Aider directement cette famille",
+ "cta2": "Voir la collecte sur GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe officielle de la famille.",
+ "news": {
+  "heading": "Ce que dit l'actualité",
+  "summary": "Selon le direct du Monde, le président ukrainien Volodymyr Zelensky dit avoir proposé à Donald Trump d'allonger le cessez-le-feu dans la guerre en Ukraine. Cette actualité ne concerne pas Gaza ; nous la citons parce qu'elle est à l'origine de nombreuses recherches sur le mot « cessez-le-feu ».",
+  "source_label": "Source",
+  "source": "Le Monde.fr",
+  "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-volodymyr-zelensky-dit-avoir-propose-a-donald-trump-d-allonger-le-cessez-le-feu_6821338_3210.html",
+  "date": "18 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "par jour pour trouver de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages dans le quartier Saudi 2, à Rafah, avec des arbres qu'elle avait plantés elle-même. Aujourd'hui, la maison n'existe plus.",
+  "Ils ont dû fuir huit fois. La dernière fois, ils ont quitté Rafah de nuit, sans aucun avertissement, et ont marché plus de six heures en portant seulement ce qu'ils pouvaient.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère partagent une tente déchirée qui protège à peine de la pluie et du froid. Il n'y a ni électricité ni réfrigérateur. Aller chercher de l'eau peut prendre environ six heures par jour. Certains jours, il n'y avait pas de pain. Une fois, Muatsem a dû emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein, souffre d'une grave maladie rénale et a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "La recherche d'un moyen sûr et légal de quitter Gaza (non garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide tout autant.",
+ "share_text": "Neuf personnes, une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un site d'information et elle n'est affiliée à aucune organisation. La collecte est soutenue par DelgadoSilva, en Espagne, qui aide à rassembler les dons et à les transmettre à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}

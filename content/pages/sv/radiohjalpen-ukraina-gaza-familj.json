@@ -1,0 +1,64 @@
+{
+ "slug": "sv/radiohjalpen-ukraina-gaza-familj",
+ "group": "giving-humanitarian-2026-12",
+ "lang": "sv",
+ "geo": "SE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-18",
+ "trend": "radiohjälpen ukraina",
+ "title": "Svenskar ger till Ukraina. En familjs egen insamling i Gaza: nio personer i ett trasigt tält",
+ "description": "Många i Sverige ger just nu till människor på flykt. Det här är en familjs egen insamling: nio personer, bland dem mormor/farmor, delar ett trasigt tält i Gaza. Så kan du hjälpa direkt.",
+ "h1": "Svenskar ger till Ukraina. En familj i Gaza ber också om hjälp",
+ "lead": "Många söker just nu efter Radiohjälpen och Ukraina, och många vill hjälpa människor som drabbats av krig. Det här är ingen insamling från Radiohjälpen. Det är en enskild familjs egen insamling. Muatsem och hans familj har förlorat sitt hem och bor nu, nio personer tillsammans, i ett enda skadat tält i Gaza.",
+ "urgency": "Vintern är här nu. Regn och kyla tränger in genom hålen i tältet, över nio personer, bland dem deras mormor/farmor.",
+ "sticky_text": "9 personer, ett trasigt tält, i vinter",
+ "sticky_cta": "Ge nu",
+ "cta": "Hjälp familjen direkt",
+ "cta2": "Till insamlingen på GoFundMe",
+ "trust": "Gåvorna går via familjens egen GoFundMe-kampanj.",
+ "news": {
+  "heading": "Vad som händer just nu",
+  "summary": "Enligt ett pressmeddelande via TT har svenska folket gett rekordgåvor: mer än 50 miljoner till Ukraina, och åtta projekt är redan beslutade.",
+  "source_label": "Källa",
+  "source": "Via TT",
+  "url": "https://via.tt.se/pressmeddelande/4695555/rekordgavor-fran-svenska-folket-mer-an-50-miljoner-till-ukraina-atta-projekt-redan-beslutade?publisherId=3236358&lang=sv",
+  "date": "december 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personer i ett tält"
+  ],
+  [
+   "8",
+   "gånger på flykt"
+  ],
+  [
+   "6 tim.",
+   "om dagen för att hämta vatten"
+  ]
+ ],
+ "story_heading": "Muatsems berättelse",
+ "story": [
+  "Före kriget hade familjen ett hus i två våningar i Saudi Neighborhood 2 i Rafah, med träd som de själva hade planterat. Idag finns hemmet inte kvar.",
+  "De har tvingats fly åtta gånger. Vid den senaste flykten från Rafah lämnade de platsen på natten, utan förvarning, och gick i mer än sex timmar med bara det de kunde bära.",
+  "Nu bor åtta familjemedlemmar och deras mormor/farmor i ett tält som är trasigt och knappt skyddar mot regn och kyla. Det finns ingen el och inget kylskåp. Att hämta vatten kan ta omkring sex timmar om dagen. Ibland har det inte funnits något bröd. En gång lånade Muatsem pengar för att köpa 2 kg mjöl och 1 kg pasta.",
+  "Muatsems syster lever med en njure, har en allvarlig njursjukdom och behöver medicin hela tiden, som är svår att få tag på. Mormodern/farmodern behöver ständig omsorg. Som äldsta bror gör Muatsem allt han kan för att skydda dem."
+ ],
+ "quote": "Vi ber inte om lyx. Vi ber om mat, medicin, rent vatten och ett tryggt skydd som kan hålla nio människor varma genom vintern.",
+ "needs_heading": "Det här behövs gåvorna till",
+ "needs": [
+  "Mat till nio personer",
+  "Rent vatten",
+  "Medicin till Muatsems syster",
+  "Att laga eller byta ut tältet",
+  "Vinterutrustning mot regn och kyla",
+  "Att undersöka en säker och laglig väg ut ur Gaza (kan inte garanteras)"
+ ],
+ "share_label": "Kan du inte ge just nu? Att dela hjälper lika mycket.",
+ "share_text": "Nio personer, ett trasigt tält i Gaza, mitt i vintern. Vill du hjälpa till att sprida:",
+ "footer": "Den här sidan är gjord av familjen och deras stödjare. Den är ingen nyhetssajt och är inte kopplad till Radiohjälpen eller någon annan organisation. Organisatör är Muatsem Hateem. Kampanjen får hjälp av DelgadoSilva i Spanien, som samlar in gåvorna och för dem vidare till familjen.",
+ "tears_heading": "Så här ser tältet ut inifrån",
+ "tears_caption": "Filmat av familjen själv i januari 2026: hål i tältets tak där regn och kyla tränger in."
+}

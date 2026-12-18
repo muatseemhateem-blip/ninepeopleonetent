@@ -1,0 +1,64 @@
+{
+ "slug": "en/ireland-wind-warning-gaza-family-tent",
+ "group": "winter-storm-2026-12",
+ "lang": "en",
+ "geo": "IE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-18",
+ "trend": "cork beo",
+ "title": "Wind warnings in Ireland, and a Gaza family of nine in a torn tent: a family's fundraiser",
+ "description": "While Ireland watches the winter weather warnings, a family of nine in Gaza faces the same season in one badly damaged tent. This is their own fundraiser, and here is how to help directly.",
+ "h1": "Wind warnings at home, a torn tent in Gaza: one family's fundraiser",
+ "lead": "Many people in Ireland are checking the weather this week. For most of us, a storm means staying in by the fire. For Muatsem and his family in Gaza, winter means nine people, including their grandmother, sharing one torn tent.",
+ "urgency": "Winter is here now. When it rains, water and cold come through the tears in the tent roof, onto nine people including their grandmother.",
+ "sticky_text": "9 people, 1 torn tent, this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help this family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations go through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news today",
+  "summary": "RTÉ reports that a yellow wind warning has been issued for western coastal counties in Ireland.",
+  "source_label": "Source",
+  "source": "RTE.ie",
+  "url": "https://www.rte.ie/news/regional/2026/1218/1603379-wind-warning/",
+  "date": "18 December 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hrs",
+   "a day to get water"
+  ]
+ ],
+ "story_heading": "Muatsem's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone now.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Now eight family members and their grandmother share one badly damaged tent that barely protects them from rain and cold. They fear the winter. There is no electricity and no refrigerator. Getting water can take around six hours a day. There have been days with no bread, and Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "His sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation is for",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate right now? Sharing helps just as much.",
+ "share_text": "Nine people, one torn tent in Gaza, in the middle of winter. Please share:",
+ "footer": "This page was made by the family and their supporters. It is not a news outlet and is not affiliated with any charity or organisation. The campaign is supported by DelgadoSilva in Spain, who helps collect donations and transfer them to the family.",
+ "tears_heading": "What our tent looks like inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
