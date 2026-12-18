@@ -38,8 +38,10 @@ def main():
     upath = ROOT / "data/usage.json"
     usage = json.loads(upath.read_text()) if upath.exists() else {"days": {}}
     today = date.today().isoformat()
-    day = usage["days"].setdefault(today, {"calls": 0, "input_tokens": 0, "output_tokens": 0,
-                                           "cost_usd": 0.0, "written": 0, "rejected": 0, "errors": 0})
+    day = usage["days"].setdefault(today, {})
+    for k, v in {"calls": 0, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0,
+                 "written": 0, "rejected": 0, "errors": 0}.items():
+        day.setdefault(k, v)
     cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_AGE_HOURS)
     made = calls = 0
     for c in cands:
@@ -70,7 +72,7 @@ EXISTING PAGES: {existing}
 EXAMPLE PAGE JSON (same schema, German):
 {example}
 
-Task: if the trend is not genuinely related (rule 1), or a page on the same topic and language already exists (rule 6), answer exactly {{"reject": "<short reason>"}}.
+Task: if the trend has no honest angle to the family's story (rule 1), or a page on the same topic and language already exists (rule 6), answer exactly {{"reject": "<short reason>"}}.
 Otherwise answer with ONE page JSON in language "{c['lang']}" with the same keys as the example. slug = "{c['lang']}/<short-ascii-kebab-topic>", geo = "{c['geo']}", type = "trend", status = "live", date = "{date.today().isoformat()}", trend = the trend title. The news block must use one of the trend's news items (its url, source and a summary of only its headline). Answer with JSON only."""
         try:
             LAST_USAGE.clear()
