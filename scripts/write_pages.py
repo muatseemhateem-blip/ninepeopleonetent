@@ -109,7 +109,9 @@ def main():
         print("ANTHROPIC_API_KEY not set; skipping page writing"); return
     rules = (ROOT / "WRITING_RULES.md").read_text()
     facts = (ROOT / "story/facts.json").read_text()
-    example = next((ROOT / "content/pages/de").glob("*.json")).read_text()
+    # The example must be a trend page (it has the news block the writer has to fill).
+    example = next(f for f in sorted((ROOT / "content/pages").rglob("*.json"))
+                   if '"news"' in f.read_text()).read_text()
     existing = sorted(str(p.relative_to(ROOT / "content/pages")) for p in (ROOT / "content/pages").rglob("*.json"))
     cpath = ROOT / "data/candidates.json"
     cands = json.loads(cpath.read_text()) if cpath.exists() else []

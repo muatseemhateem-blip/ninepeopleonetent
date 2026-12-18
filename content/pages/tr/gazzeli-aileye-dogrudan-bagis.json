@@ -1,0 +1,55 @@
+{
+ "slug": "tr/gazzeli-aileye-dogrudan-bagis",
+ "group": "direct-help",
+ "lang": "tr",
+ "geo": "TR",
+ "type": "evergreen",
+ "status": "live",
+ "date": "2026-12-18",
+ "title": "Gazze'deki bir aileye doğrudan bağış: yırtık bir çadırda dokuz kişi",
+ "description": "Gazze'deki gerçek bir aileye doğrudan yardım edin: Muatsem, kardeşleri ve büyükanneleri sekiz kez yerinden edildikten sonra yırtık bir çadırı paylaşıyor. Bağışlar ailenin resmî GoFundMe kampanyası üzerinden yapılır.",
+ "h1": "Bu kış Gazze'deki bir aileye doğrudan yardım edin",
+ "lead": "Gazze'de birine doğrudan yardım etmenin bir yolunu mu arıyorsunuz? Bu, Muatsem'in ailesi: büyükanneleri de dahil dokuz kişi, tek bir yırtık çadırda yaşıyor.",
+ "urgency": "Kış şimdi burada. Yağmur yağdığında su ve soğuk, çadır çatısındaki yırtıklardan içeri giriyor.",
+ "sticky_text": "9 kişi, 1 yırtık çadır",
+ "sticky_cta": "Şimdi bağış yap",
+ "cta": "Aileye bağış yap",
+ "cta2": "GoFundMe'de bağış yap",
+ "trust": "Bağışlar ailenin resmî GoFundMe kampanyası üzerinden yapılır.",
+ "stats": [
+  [
+   "9",
+   "kişi tek bir çadırda"
+  ],
+  [
+   "8",
+   "kez yerinden edildi"
+  ],
+  [
+   "6 saat",
+   "günde su için"
+  ]
+ ],
+ "story_heading": "Kime yardım ediyorsunuz",
+ "story": [
+  "Savaştan önce ailenin Refah'ta, Suudi Mahallesi 2'de iki katlı bir evi ve kendi diktikleri ağaçları vardı. O ev artık yok.",
+  "Sekiz kez yerinden edildiler. Son seferde Refah'tan gece, hiçbir uyarı olmadan kaçtılar ve yalnızca taşıyabildiklerini alarak altı saatten fazla yürüdüler.",
+  "Bugün sekiz aile üyesi ve büyükanneleri ağır hasarlı tek bir çadırı paylaşıyor. Elektrik ve buzdolabı yok. Su bulmak günde yaklaşık altı saat sürebiliyor. Ekmeğin olmadığı günler oldu.",
+  "Muatsem'in kız kardeşi tek böbrekle yaşıyor, ciddi bir böbrek rahatsızlığı var ve bulunması zor ilaçlara ihtiyaç duyuyor. Büyükanne sürekli bakım gerektiriyor. En büyük kardeş Muatsem herkesi bir arada tutmaya çalışıyor."
+ ],
+ "quote": "Lüks istemiyoruz. Yiyecek, ilaç, temiz su ve dokuz kişiyi kıştan koruyacak güvenli bir barınak istiyoruz.",
+ "needs_heading": "Bağışınız neye yardım eder",
+ "needs": [
+  "Yiyecek",
+  "Temiz su",
+  "Muatsem'in kız kardeşi için ilaç",
+  "Çadırın onarılması veya yenilenmesi",
+  "Yağmur ve soğuğa karşı kışlık malzemeler",
+  "Gazze'den güvenli ve yasal bir çıkış yolu arayışı (garanti edilmez)"
+ ],
+ "share_label": "Şu an bağış yapamıyor musunuz? Paylaşmak da yardım eder.",
+ "share_text": "Bu kış Gazze'de yırtık bir çadırda dokuz kişi. Bu aileye doğrudan yardım edebilirsiniz:",
+ "footer": "Bu sayfa aile ve destekçileri tarafından hazırlanmıştır. Haber sitesi değildir ve hiçbir kuruluşla bağlantılı değildir. Kampanyaya İspanya'dan DelgadoSilva destek veriyor; bağışların toplanıp aileye iletilmesine yardım ediyor.",
+ "tears_heading": "Çadırları içeriden böyle görünüyor",
+ "tears_caption": "Aile tarafından Ocak 2026'da çekildi: yağmur ve soğuğun girdiği çatı yırtıkları."
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "it/aiutare-direttamente-una-famiglia-di-gaza",
+ "group": "direct-help",
+ "lang": "it",
+ "geo": "IT",
+ "type": "evergreen",
+ "status": "live",
+ "date": "2026-12-18",
+ "title": "Donare direttamente a una famiglia di Gaza: nove persone in una tenda strappata",
+ "description": "Aiuta direttamente una vera famiglia di Gaza: Muatsem, i suoi fratelli e la nonna dividono una tenda strappata dopo otto sfollamenti. Le donazioni passano dalla loro raccolta ufficiale su GoFundMe.",
+ "h1": "Aiuta direttamente una famiglia di Gaza quest'inverno",
+ "lead": "Cerchi un modo per aiutare direttamente qualcuno a Gaza? Questa è la famiglia di Muatsem: nove persone, tra cui la nonna, in un'unica tenda strappata.",
+ "urgency": "L'inverno è arrivato. Quando piove, acqua e freddo entrano dagli strappi nel tetto della tenda.",
+ "sticky_text": "9 persone, 1 tenda strappata",
+ "sticky_cta": "Dona ora",
+ "cta": "Dona alla famiglia",
+ "cta2": "Dona su GoFundMe",
+ "trust": "Le donazioni passano dalla raccolta ufficiale GoFundMe della famiglia.",
+ "stats": [
+  [
+   "9",
+   "persone in una tenda"
+  ],
+  [
+   "8",
+   "volte sfollati"
+  ],
+  [
+   "6 ore",
+   "al giorno per l'acqua"
+  ]
+ ],
+ "story_heading": "Chi stai aiutando",
+ "story": [
+  "Prima della guerra la famiglia aveva una casa a due piani nel quartiere Saudita 2 di Rafah, con alberi piantati da loro. Quella casa non c'è più.",
+  "Sono stati sfollati otto volte. L'ultima volta sono fuggiti da Rafah di notte, senza preavviso, camminando per più di sei ore con solo ciò che potevano portare.",
+  "Oggi otto membri della famiglia e la nonna dividono una tenda molto danneggiata. Niente elettricità, niente frigorifero. Procurarsi l'acqua può richiedere circa sei ore al giorno. Ci sono stati giorni senza pane.",
+  "La sorella di Muatsem vive con un solo rene, ha una grave malattia renale e ha bisogno di farmaci difficili da trovare. La nonna ha bisogno di cure costanti. Muatsem, il fratello maggiore, cerca di proteggere tutti."
+ ],
+ "quote": "Non chiediamo lusso. Chiediamo cibo, medicine, acqua pulita e un riparo sicuro che protegga nove persone dall'inverno.",
+ "needs_heading": "A cosa serve la tua donazione",
+ "needs": [
+  "Cibo",
+  "Acqua pulita",
+  "Farmaci per la sorella di Muatsem",
+  "Riparare o sostituire la tenda",
+  "Materiale invernale contro pioggia e freddo",
+  "Cercare un modo sicuro e legale per lasciare Gaza (non garantito)"
+ ],
+ "share_label": "Non puoi donare ora? Condividere aiuta lo stesso.",
+ "share_text": "Nove persone in una tenda strappata a Gaza quest'inverno. Puoi aiutare questa famiglia direttamente:",
+ "footer": "Questa pagina è stata creata dalla famiglia e da chi la sostiene. Non è un sito di notizie e non è legata ad alcuna organizzazione. La campagna è sostenuta da DelgadoSilva, dalla Spagna, che aiuta a raccogliere le donazioni e a farle arrivare alla famiglia.",
+ "tears_heading": "Ecco la loro tenda dall'interno",
+ "tears_caption": "Filmato dalla famiglia a gennaio 2026: gli strappi nel tetto da cui entrano pioggia e freddo."
+}

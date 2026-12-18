@@ -1,0 +1,55 @@
+{
+ "slug": "es/donar-directamente-a-una-familia-de-gaza",
+ "group": "direct-help",
+ "lang": "es",
+ "geo": "ES",
+ "type": "evergreen",
+ "status": "live",
+ "date": "2026-12-18",
+ "title": "Donar directamente a una familia de Gaza: nueve personas en una tienda rota",
+ "description": "Ayuda directamente a una familia real de Gaza: Muatsem, sus hermanos y su abuela comparten una tienda rota tras ser desplazados ocho veces. Las donaciones van por su campaña oficial de GoFundMe.",
+ "h1": "Ayuda directamente a una familia de Gaza este invierno",
+ "lead": "¿Buscas una forma de ayudar directamente a alguien en Gaza? Esta es la familia de Muatsem: nueve personas, entre ellas su abuela, en una sola tienda rota.",
+ "urgency": "El invierno ya está aquí. Cuando llueve, el agua y el frío entran por las roturas del techo de la tienda.",
+ "sticky_text": "9 personas, 1 tienda rota",
+ "sticky_cta": "Donar ahora",
+ "cta": "Donar a la familia",
+ "cta2": "Donar en GoFundMe",
+ "trust": "Las donaciones van por la campaña oficial de GoFundMe de la familia.",
+ "stats": [
+  [
+   "9",
+   "personas en una tienda"
+  ],
+  [
+   "8",
+   "veces desplazados"
+  ],
+  [
+   "6 h",
+   "al día para conseguir agua"
+  ]
+ ],
+ "story_heading": "A quién ayudas",
+ "story": [
+  "Antes de la guerra, la familia tenía una casa de dos plantas en el barrio Saudí 2 de Rafah, con árboles que ellos mismos plantaron. Esa casa ya no existe.",
+  "Han sido desplazados ocho veces. La última vez huyeron de Rafah de noche, sin aviso, y caminaron más de seis horas llevando solo lo que podían cargar.",
+  "Hoy ocho miembros de la familia y su abuela comparten una tienda muy dañada. No hay electricidad ni nevera. Conseguir agua puede llevar unas seis horas al día. Hubo días sin pan.",
+  "La hermana de Muatsem vive con un solo riñón, tiene una enfermedad renal grave y necesita medicamentos difíciles de conseguir. La abuela necesita cuidados constantes. Muatsem, el hermano mayor, intenta mantener a todos a salvo."
+ ],
+ "quote": "No pedimos lujos. Pedimos comida, medicinas, agua limpia y un refugio seguro que proteja a nueve personas del invierno.",
+ "needs_heading": "En qué ayuda tu donación",
+ "needs": [
+  "Comida",
+  "Agua limpia",
+  "Medicamentos para la hermana de Muatsem",
+  "Reparar o reemplazar la tienda",
+  "Material de invierno contra la lluvia y el frío",
+  "Buscar una forma segura y legal de salir de Gaza (no garantizada)"
+ ],
+ "share_label": "¿No puedes donar ahora? Compartir también ayuda.",
+ "share_text": "Nueve personas en una tienda rota en Gaza este invierno. Puedes ayudar a esta familia directamente:",
+ "footer": "Esta página la han hecho la familia y quienes la apoyan. No es un medio de noticias ni está vinculada a ninguna organización. La campaña cuenta con el apoyo de DelgadoSilva, desde España, que ayuda a recoger las donaciones y hacerlas llegar a la familia.",
+ "tears_heading": "Así se ve su tienda por dentro",
+ "tears_caption": "Grabado por la familia en enero de 2026: roturas en el techo por donde entran la lluvia y el frío."
+}

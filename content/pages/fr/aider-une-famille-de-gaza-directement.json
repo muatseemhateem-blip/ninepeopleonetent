@@ -1,0 +1,55 @@
+{
+ "slug": "fr/aider-une-famille-de-gaza-directement",
+ "group": "direct-help",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "evergreen",
+ "status": "live",
+ "date": "2026-12-18",
+ "title": "Faire un don direct à une famille de Gaza : neuf personnes sous une tente déchirée",
+ "description": "Aidez directement une vraie famille de Gaza : Muatsem, ses frères et sœurs et leur grand-mère partagent une tente déchirée après huit déplacements. Les dons passent par leur cagnotte GoFundMe officielle.",
+ "h1": "Aider directement une famille de Gaza cet hiver",
+ "lead": "Vous cherchez un moyen d'aider directement quelqu'un à Gaza ? Voici la famille de Muatsem : neuf personnes, dont leur grand-mère, sous une seule tente déchirée.",
+ "urgency": "L'hiver est là. Quand il pleut, l'eau et le froid entrent par les déchirures du toit de la tente.",
+ "sticky_text": "9 personnes, 1 tente déchirée",
+ "sticky_cta": "Faire un don",
+ "cta": "Faire un don à la famille",
+ "cta2": "Donner sur GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe officielle de la famille.",
+ "stats": [
+  [
+   "9",
+   "personnes sous une tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "par jour pour l'eau"
+  ]
+ ],
+ "story_heading": "Qui vous aidez",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages dans le quartier Saoudien 2 à Rafah, avec des arbres qu'ils avaient plantés eux-mêmes. Cette maison n'existe plus.",
+  "Ils ont été déplacés huit fois. La dernière fois, ils ont fui Rafah de nuit, sans avertissement, et ont marché plus de six heures en emportant seulement ce qu'ils pouvaient porter.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère partagent une tente très abîmée. Pas d'électricité, pas de réfrigérateur. Aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain.",
+  "La sœur de Muatsem vit avec un seul rein, souffre d'une grave maladie rénale et a besoin de médicaments difficiles à obtenir. La grand-mère a besoin de soins constants. Muatsem, l'aîné, essaie de protéger tout le monde."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui protège neuf personnes de l'hiver.",
+ "needs_heading": "À quoi sert votre don",
+ "needs": [
+  "Nourriture",
+  "Eau potable",
+  "Médicaments pour la sœur de Muatsem",
+  "Réparer ou remplacer la tente",
+  "Équipement d'hiver contre la pluie et le froid",
+  "Chercher un moyen sûr et légal de quitter Gaza (non garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner maintenant ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza cet hiver. Vous pouvez aider cette famille directement :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un site d'information et elle n'est liée à aucune organisation. La campagne est soutenue par DelgadoSilva, en Espagne, qui aide à collecter les dons et à les transmettre à la famille.",
+ "tears_heading": "Voici leur tente de l'intérieur",
+ "tears_caption": "Filmé par la famille en janvier 2026 : les déchirures du toit par où entrent la pluie et le froid."
+}
