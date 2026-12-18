@@ -25,7 +25,7 @@ def run(root, token, chat, base="https://ninepeopleonetent.org", header=None):
                if f.endswith(".json") and f not in main_files]
     published = {f for f in sh("git", "log", "--since=26 hours ago", "--diff-filter=A", "--name-only", "--format=",
                               "--", "content/pages", cwd=root).split() if f in main_files}
-    items = [(f, "✅ انتشرت على الموقع") for f in sorted(published)] + [(f, "⏳ بانتظار موافقتك") for f in pending]
+    items = [(f, "✅ انتشرت على الموقع") for f in sorted(published)] + [(f, "🕐 رح تنتشر خلال ساعات") for f in pending]
     if not items:
         return 0
     if header:
@@ -48,7 +48,7 @@ def run(root, token, chat, base="https://ninepeopleonetent.org", header=None):
                             f"http://localhost:8765/{p['slug']}/"], capture_output=True, timeout=90)
             if not png.exists():
                 continue
-            link = f"{base}/{p['slug']}/" if label.startswith("✅") else "https://github.com/muatseemhateem-blip/ninepeopleonetent/pulls"
+            link = f"{base}/{p['slug']}/"
             send_photo(token, chat, png, f"{label}\n{p.get('title', '')}\n{link}"[:1000])
             sent += 1
     finally:

@@ -77,7 +77,6 @@ L.append(f"💰 المجموع على GoFundMe: {g:g}{delta(g, prev.get('gofundm
 us = r["usage"]
 L += ["", f"📝 صفحات جديدة انكتبت: {us['written']} (انرفض {us['rejected']} ترند مش مناسب)",
       f"🌐 صفحات منشورة على الموقع: {r['live_pages']}",
-      f"⏳ بانتظار موافقتك: {r['open_prs'] if r['open_prs'] is not None else '?'} — https://github.com/{REPO}/pulls",
       f"🤖 تكلفة الذكاء الاصطناعي: ${us['cost_usd']:g}"]
 text = "\n".join(L)
 print(text)
