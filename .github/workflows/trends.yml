@@ -1,0 +1,22 @@
+name: Watch trends and draft pages
+on:
+  schedule: [{cron: "17 */2 * * *"}]
+  workflow_dispatch:
+permissions: {contents: write, pull-requests: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/fetch_trends.py
+      - run: python scripts/write_pages.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: new-pages
+          title: "New trend pages for review"
+          commit-message: "Trend scan: new candidate pages"
+          body: "New pages written from related Google Trends. Open each file in content/pages, check it, then merge to publish."
