@@ -20,7 +20,13 @@ def restore_pending():
     every run and pages written earlier stay in the pull request."""
     try:
         subprocess.run(["git", "fetch", "--depth=1", "origin", "new-pages"], cwd=ROOT, check=True, capture_output=True)
-        subprocess.run(["git", "checkout", "FETCH_HEAD", "--", "data", "content/pages"], cwd=ROOT, check=True, capture_output=True)
+        subprocess.run(["git", "checkout", "FETCH_HEAD", "--", "data"], cwd=ROOT, check=True, capture_output=True)
+        # Only bring over pages main doesn't have yet, so edits made on main are never reverted.
+        names = subprocess.run(["git", "ls-tree", "-r", "--name-only", "FETCH_HEAD", "content/pages"],
+                               cwd=ROOT, check=True, capture_output=True, text=True).stdout.split()
+        missing = [n for n in names if not (ROOT / n).exists()]
+        if missing:
+            subprocess.run(["git", "checkout", "FETCH_HEAD", "--", *missing], cwd=ROOT, check=True, capture_output=True)
         print("restored state from review branch")
     except subprocess.CalledProcessError:
         print("no review branch; starting from main")

@@ -66,18 +66,20 @@ def render(p, site, facts, alternates):
  <div>
   <h1>{E(p['h1'])}</h1>
   <p class="lead">{E(p['lead'])}</p>
+  {f'<p class="urgent">{E(p["urgency"])}</p>' if p.get("urgency") else ''}
   <a class="btn" data-goatcounter-click="donate-top" href="{E(donate)}">{E(p['cta'])}</a>
   <p class="trust">{E(p['trust'])}</p>
  </div>
  <img src="/img/{E(photo['file'])}" alt="{E(photo['alt'])}" width="1000" height="750" fetchpriority="high">
 </div></header>
-{news}
+{tears}
 <section class="alt"><div class="w stats">{stats}</div></section>
+{news}
 <section><div class="w cols">
- <div><h2>{E(p['story_heading'])}</h2>{story}<blockquote>{E(p['quote'])}</blockquote></div>
+ <div><h2>{E(p['story_heading'])}</h2>{story}<blockquote>{E(p['quote'])}</blockquote>
+  <p><a class="btn" data-goatcounter-click="donate-story" href="{E(donate)}">{E(p['cta'])}</a></p></div>
  {f'<img src="/img/{E(photo2["file"])}" alt="{E(photo2["alt"])}" loading="lazy" width="750" height="1000">' if photo2 else ''}
 </div></section>
-{tears}
 <section class="alt"><div class="w">
  <h2>{E(p['needs_heading'])}</h2><ul class="needs">{needs}</ul>
  <p><a class="btn" data-goatcounter-click="donate-bottom" href="{E(donate)}">{E(p['cta2'])}</a></p>
@@ -90,6 +92,8 @@ def render(p, site, facts, alternates):
  </div>
 </div></section>
 <footer><div class="w">{E(p['footer'])}</div></footer>
+<div class="sticky" id="sticky"><span>{E(p.get('sticky_text') or p['h1'])}</span><a class="btn" data-goatcounter-click="donate-sticky" href="{E(donate)}">{E(p.get('sticky_cta') or p['cta'])}</a></div>
+<script>(function(){{var s=document.getElementById('sticky'),b=document.querySelector('header .btn');if(!('IntersectionObserver'in window)||!b){{s.classList.add('on');return}}new IntersectionObserver(function(e){{s.classList.toggle('on',!e[0].isIntersecting)}}).observe(b)}})();</script>
 {gc}
 </body></html>"""
 

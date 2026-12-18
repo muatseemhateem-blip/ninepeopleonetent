@@ -9,3 +9,4 @@ These rules keep the site honest and keep Google from treating it as spam.
 5. **Write natively** in the target language, for readers in that country. Short, warm, dignified. No guilt-tripping.
 6. **One page per topic per language.** If a similar page exists for that language in the last 14 days, update its news block instead of making a new page.
 7. Keep the footer transparency note (family-made page, not affiliated, organiser DelgadoSilva).
+8. **Move people to give now, honestly.** `urgency` is one short sentence of real, present-tense urgency built only from the facts (winter now, rain through the torn roof, nine people incl. the grandmother). `sticky_text` is a 3-7 word summary for the always-visible donate bar, `sticky_cta` a 1-3 word donate button. No invented deadlines, countdowns, matching gifts or amounts.
