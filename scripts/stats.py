@@ -11,6 +11,9 @@ site = json.loads((ROOT / "config/site.json").read_text())
 GC, GCT, TG = site.get("goatcounter"), os.environ.get("GOATCOUNTER_TOKEN"), os.environ["TELEGRAM_BOT_TOKEN"]
 day = (datetime.now(timezone(timedelta(hours=2))) - timedelta(days=1)).date()
 D = day.isoformat()
+SENT = ROOT / "stats/last_sent.txt"
+if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and SENT.exists() and SENT.read_text().strip() == D:
+    print(f"report for {D} already sent"); raise SystemExit(0)
 
 def get(url, headers={}):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", **headers})
@@ -92,9 +95,50 @@ def tg_text(msg):
     urllib.request.urlopen(urllib.request.Request(f"https://api.telegram.org/bot{TG}/sendMessage",
         data=urllib.parse.urlencode({"chat_id": chat, "text": msg, "disable_web_page_preview": "true"}).encode()), timeout=30)
 tg_text(text)
+SENT.parent.mkdir(exist_ok=True); SENT.write_text(D)
 try:
     import sys; sys.path.insert(0, str(ROOT / "scripts")); import shots
     if not shots.run(ROOT, TG, chat, site["base_url"].rstrip("/"), header=tg_text):
         tg_text("📸 ما في صفحات جديدة اليوم")
 except Exception as e:
     tg_text(f"📸 ما قدرت أصوّر الصفحات اليوم: {str(e)[:150]}")
+
+def index_reminder():
+    """Keep a queue of new page URLs for manual 'Request indexing' in Search Console (max 10 a day)."""
+    import subprocess
+    from urllib.parse import quote
+    base = site["base_url"].rstrip("/")
+    slugs = {}
+    for f in (ROOT / "content/pages").rglob("*.json"):
+        try: slugs[json.loads(f.read_text())["slug"]] = str(f.relative_to(ROOT))
+        except Exception: pass
+    qf = ROOT / "stats/index_queue.json"
+    if qf.exists():
+        q = json.loads(qf.read_text())
+    else:
+        subprocess.run(["git", "fetch", "-q", "--deepen=100", "origin", "main"], cwd=ROOT, capture_output=True)
+        recent = subprocess.run(["git", "log", "--since=2026-12-18T16:50:00Z", "--diff-filter=A", "--name-only", "--format=",
+                                 "--", "content/pages"], cwd=ROOT, capture_output=True, text=True).stdout.split()
+        q = {"seen": [], "pending": [f"{base}/it/aiutare-direttamente-una-famiglia-di-gaza/"]}
+        q["seen"] = [s for s, f in slugs.items() if f not in recent]
+    for s in sorted(slugs):
+        if s not in q["seen"]:
+            q["seen"].append(s)
+            url = f"{base}/{s}/"
+            if url not in q["pending"]: q["pending"].append(url)
+    today, q["pending"] = q["pending"][:10], q["pending"][10:]
+    qf.write_text(json.dumps(q, ensure_ascii=False, indent=1))
+    if not today:
+        return
+    res = "sc-domain:" + base.split("//")[1]
+    lines = ["📌 اطلب فهرسة هالصفحات من جوجل (اكبس الرابط ← طلب الفهرسة):", ""]
+    for u in today:
+        lines.append(f"• {u}\n  👉 https://search.google.com/search-console/inspect?resource_id={quote(res)}&id={quote(u, safe='')}")
+    if q["pending"]:
+        lines += ["", f"⏭️ في {len(q['pending'])} صفحة كمان رح أذكرك فيهم بكرا (جوجل بيسمح بـ 10 باليوم)"]
+    tg_text("\n".join(lines))
+
+try:
+    index_reminder()
+except Exception as e:
+    tg_text(f"📌 ما قدرت أجهّز قائمة الفهرسة اليوم: {str(e)[:150]}")
