@@ -1,0 +1,64 @@
+{
+ "slug": "fr/tremblement-de-terre-famille-gaza-tente",
+ "group": "earthquake-japan-2026-12",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-19",
+ "trend": "tremblement de terre",
+ "title": "Séisme au Japon et ppensée pour ceux qui ont perdu leur maison : la cagnotte d'une famille de neuf personnes dans une tente déchirée à Gaza",
+ "description": "Page de collecte créée par une famille de Gaza. Alors que l'actualité parle d'un séisme au large du Japon, cette famille, dont la maison n'existe plus, vit à neuf dans une tente déchirée et redoute l'hiver. Vous pouvez l'aider directement.",
+ "h1": "Quand un séisme rappelle la fragilité d'un toit : neuf personnes dans une tente déchirée à Gaza",
+ "lead": "Beaucoup de lecteurs cherchent aujourd'hui des informations sur le séisme survenu au large du Japon. Cette page ne parle pas du Japon : c'est la page d'une famille de Gaza, celle de Muatsem, qui a elle aussi perdu sa maison. Neuf personnes, dont la grand-mère, vivent dans une seule tente endommagée et craignent l'hiver.",
+ "urgency": "L'hiver est là, et la tente déchirée protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes, une tente déchirée, l'hiver",
+ "sticky_cta": "Donner maintenant",
+ "cta": "Aider la famille directement",
+ "cta2": "Accéder à la cagnotte GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe de la famille.",
+ "news": {
+  "heading": "Dans l'actualité",
+  "summary": "Selon le titre de BFM, un puissant séisme de magnitude 7,2 a été enregistré au large du nord du Japon.",
+  "source_label": "Source",
+  "source": "BFM",
+  "url": "https://www.bfmtv.com/international/asie/japon/un-puissant-seisme-de-magnitude-7-2-enregistre-au-large-du-nord-du-japon_AD-202612180499.html",
+  "date": "18 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison à deux étages, entourée d'arbres qu'elle avait plantés, dans le quartier Saudi Neighborhood 2 à Rafah. Cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a fui de nuit, sans avertissement, et a marché plus de six heures en portant seulement ce qu'elle pouvait.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère partagent une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et obtenir de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a un jour emprunté de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "La sœur de Muatsem vit avec un seul rein, souffre d'une grave maladie rénale et a besoin d'un traitement continu, difficile à trouver. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons aucun luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr capable de protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "Réparer ou remplacer la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une voie sûre et légale pour quitter Gaza (rien n'est garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes vivent dans une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un site d'information et elle n'est affiliée à aucune association ni organisation officielle. La collecte est soutenue par DelgadoSilva (Espagne), qui aide à rassembler les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
