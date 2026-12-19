@@ -10,5 +10,18 @@
    "rejected": 0,
    "written": 0
   }
+ },
+ "2026-12-18": {
+  "date": "2026-12-18",
+  "gc_error": "HTTP Error 404: Not Found",
+  "gofundme": null,
+  "live_pages": 17,
+  "open_prs": 1,
+  "usage": {
+   "calls": 10,
+   "cost_usd": 0.2459,
+   "rejected": 5,
+   "written": 5
+  }
  }
 }
