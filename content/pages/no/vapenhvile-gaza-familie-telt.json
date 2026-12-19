@@ -1,0 +1,65 @@
+{
+ "slug": "no/vapenhvile-gaza-familie-telt",
+ "group": "ceasefire-2026-12",
+ "lang": "no",
+ "geo": "NO",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-19",
+ "trend": "våpenhvile",
+ "title": "Våpenhvile og krigens ofre: en families innsamling i Gaza, ni personer i ett telt",
+ "description": "Mange søker etter våpenhvile akkurat nå. Dette er en families egen innsamling: ni personer i et ødelagt telt i Gaza, etter åtte flyttinger. Slik kan du hjelpe direkte.",
+ "h1": "Våpenhvile og krigens ofre: ni personer, ett ødelagt telt i Gaza",
+ "lead": "Mange i Norge leser nå om våpenhvile. Nyheten under handler om Ukraina, men krig rammer vanlige familier mange steder. Muatsem og familien hans har mistet hjemmet i Rafah og bor nå med ni personer, blant dem bestemoren, i ett skadet telt i Gaza. Dette er en families egen innsamling.",
+ "urgency": "Vinteren er her nå. Regn og kulde slipper inn gjennom et telt som knapt beskytter ni personer, blant dem bestemoren.",
+ "sticky_text": "9 personer, ett ødelagt telt, nå i vinter",
+ "sticky_cta": "Gi nå",
+ "cta": "Hjelp direkte nå",
+ "cta2": "Til innsamlingen på GoFundMe",
+ "trust": "Gaver går gjennom familiens offisielle GoFundMe-kampanje.",
+ "news": {
+  "heading": "Hva som står i nyhetene",
+  "summary": "Ifølge VG sier Ukrainas president Zelenskyj at det er en god mulighet for en permanent våpenhvile. Saken gjelder Ukraina, ikke Gaza. Vi viser til den fordi mange i Norge nå søker etter våpenhvile.",
+  "source_label": "Kilde",
+  "source": "VG",
+  "url": "https://www.vg.no/nyheter/i/6Pk543/zelenskyj-god-mulighet-for-permanent-vaapenhvile",
+  "date": "18. desember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personer i ett telt"
+  ],
+  [
+   "8",
+   "ganger på flukt"
+  ],
+  [
+   "6 t",
+   "om dagen for å hente vann"
+  ]
+ ],
+ "story_heading": "Muatsems historie",
+ "story": [
+  "Før krigen hadde familien et tolvmanns... ",
+  "Før krigen hadde familien et hus i to etasjer i Saudi-nabolaget 2 i Rafah, med trær de selv hadde plantet. Nå er det gamle hjemmet borte.",
+  "De har måttet flykte åtte ganger. Sist de forlot Rafah, flyktet de om natten uten forvarsel og gikk i mer enn seks timer, med bare det de kunne bære.",
+  "Nå bor åtte familiemedlemmer og bestemoren i ett telt som er revet opp og skadet, og som knapt beskytter mot regn og kulde. De frykter vinteren. Det er ingen strøm og ikke noe kjøleskap. Å skaffe vann kan ta rundt seks timer om dagen. Noen dager har det ikke vært brød. En gang lånte Muatsem penger for å kjøpe 2 kg mel og 1 kg pasta.",
+  "Søsteren hans lever med én nyre, har en alvorlig nyresykdom og trenger medisiner hun må ha hele tiden, men som er vanskelige å få tak i. Bestemoren trenger stell og omsorg døgnet rundt. Muatsem er eldste bror."
+ ],
+ "quote": "Vi ber ikke om luksus. Vi ber om mat, medisin, rent vann og et trygt tilfluktssted som kan beskytte ni mennesker gjennom vinteren.",
+ "needs_heading": "Hva gaven går til",
+ "needs": [
+  "Mat til ni personer",
+  "Rent vann",
+  "Medisiner til Muatsems søster",
+  "Reparasjon eller nytt telt",
+  "Vinterutstyr mot regn og kulde",
+  "Å undersøke en trygg og lovlig vei ut av Gaza (ikke garantert)"
+ ],
+ "share_label": "Kan du ikke gi? Å dele hjelper også.",
+ "share_text": "Ni personer i ett ødelagt telt i Gaza, midt i vinteren. Del gjerne:",
+ "footer": "Denne siden er laget av familien og støttespillere. Den er ikke en nyhetsside og er ikke tilknyttet noen organisasjon eller veldedig institusjon. Kampanjen får hjelp av DelgadoSilva i Spania, som samler inn gaver og overfører dem til familien.",
+ "tears_heading": "Slik ser teltet vårt ut innenfra",
+ "tears_caption": "Filmet av familien selv i januar 2026: rifter i telttaket der regn og kulde slipper inn."
+}
