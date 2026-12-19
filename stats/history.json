@@ -13,8 +13,39 @@
  },
  "2026-12-18": {
   "date": "2026-12-18",
-  "gc_error": "HTTP Error 404: Not Found",
-  "gofundme": null,
+  "day": {
+   "clicks": 1,
+   "countries": [
+    [
+     "Australia",
+     2
+    ],
+    [
+     "Palestine",
+     2
+    ],
+    [
+     "United States",
+     2
+    ]
+   ],
+   "sources": [
+    [
+     "direct",
+     3
+    ],
+    [
+     "www.facebook.com",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ]
+   ],
+   "visitors": 5
+  },
+  "gofundme": 1214.0,
   "live_pages": 17,
   "open_prs": 1,
   "usage": {
@@ -22,6 +53,38 @@
    "cost_usd": 0.2459,
    "rejected": 5,
    "written": 5
+  },
+  "week": {
+   "clicks": 1,
+   "countries": [
+    [
+     "Australia",
+     2
+    ],
+    [
+     "Palestine",
+     2
+    ],
+    [
+     "United States",
+     2
+    ]
+   ],
+   "sources": [
+    [
+     "direct",
+     3
+    ],
+    [
+     "www.facebook.com",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ]
+   ],
+   "visitors": 5
   }
  }
 }
