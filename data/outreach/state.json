@@ -3,8 +3,8 @@
  "runs": {
   "2026-12-19": {
    "follow": 0,
-   "new": 0,
-   "preview": true
+   "new": 15,
+   "preview": false
   }
  },
  "seen_replies": []
