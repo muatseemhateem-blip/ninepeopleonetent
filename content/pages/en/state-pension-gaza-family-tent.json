@@ -1,0 +1,64 @@
+{
+ "slug": "en/state-pension-gaza-family-tent",
+ "group": "state-pension-2026-12",
+ "lang": "en",
+ "geo": "GB",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-19",
+ "trend": "state pension",
+ "title": "State Pension News and a Gaza Family's Fundraiser: Nine People, Including a Grandmother, in One Torn Tent",
+ "description": "This is a fundraiser made by a family in Gaza. While many in the UK follow the state pension news, nine people, including their grandmother who needs constant care, share one torn tent this winter. You can help them directly.",
+ "h1": "While the UK reads about the state pension: a grandmother and her family in a torn tent in Gaza",
+ "lead": "Many people in the UK are following the news about the state pension and what it means for older people. This page is not about pension policy. It is a family's fundraiser, and it is about care for an elderly relative: Muatsem's grandmother needs constant care, and she lives with eight family members in one badly damaged tent in Gaza, afraid of the winter.",
+ "urgency": "It is winter now, and the torn tent barely protects nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people in a torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to its headline, the Office for National Statistics (ONS) and HMRC have issued a joint statement on an issue with a data feed into the IDBR. This page does not go beyond that headline. Please read the statement for details.",
+  "source_label": "Source",
+  "source": "Office for National Statistics",
+  "url": "https://blog.ons.gov.uk/2026/12/15/joint-ons-and-hmrc-statement-on-issue-with-data-feed-into-idbr/",
+  "date": "15 December 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "The story of Muatsem and his family",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Today, eight family members and their grandmother share one torn, badly damaged tent that barely protects them from rain and cold, and they fear the winter. There is no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread. Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "How donations will be used",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate? Sharing helps too.",
+ "share_text": "Nine people, including a grandmother who needs constant care, share one torn tent in Gaza this winter. Please share:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity or official body. The campaign is supported by DelgadoSilva in Spain, who helps collect donations and transfer them to the family. Organiser: DelgadoSilva.",
+ "tears_heading": "What our tent looks like inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}

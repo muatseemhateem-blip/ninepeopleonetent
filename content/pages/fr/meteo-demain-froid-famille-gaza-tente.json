@@ -1,0 +1,64 @@
+{
+ "slug": "fr/meteo-demain-froid-famille-gaza-tente",
+ "group": "winter-weather-2026-12",
+ "lang": "fr",
+ "geo": "BE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-19",
+ "trend": "погода завтра",
+ "title": "Météo de demain et froid de l'hiver : collecte d'une famille de Gaza, neuf personnes sous une tente déchirée",
+ "description": "Cette page est une collecte créée par une famille de Gaza. Pendant que beaucoup consultent la météo de demain, neuf personnes, dont une grand-mère, affrontent la pluie et le froid sous une tente déchirée. Vous pouvez les aider directement.",
+ "h1": "Pendant que l'on consulte la météo de demain : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Beaucoup de gens regardent aujourd'hui la météo du lendemain et les prévisions de neige et de vent. Cette page n'est pas un bulletin météo. C'est la page d'une famille de Gaza : Muatsem, sa famille et leur grand-mère, neuf personnes dans une seule tente très abîmée, qui craignent l'hiver.",
+ "urgency": "L'hiver arrive et la tente protège à peine neuf personnes, dont la grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes, une tente déchirée",
+ "sticky_cta": "Faire un don",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe de la famille.",
+ "news": {
+  "heading": "Ce que disent les actualités",
+  "summary": "Selon le titre de Твой Иркутск, des chutes de neige et des rafales de vent sont attendues ce week-end dans la région d'Irkoutsk, en Russie.",
+  "source_label": "Source",
+  "source": "Твой Иркутск",
+  "url": "https://www.irk.ru/news/20261218/weather/",
+  "date": "18 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages dans le quartier Saudi 2 de Rafah, entourée d'arbres qu'elle avait plantés. Aujourd'hui, cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier départ de Rafah, ils ont dû fuir de nuit, sans aucun avertissement, et ont marché plus de six heures en portant seulement ce qu'ils pouvaient.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent dans une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils craignent l'hiver. Il n'y a ni électricité ni réfrigérateur, et obtenir de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a un jour emprunté de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein, souffre d'une grave maladie rénale et a besoin d'un traitement continu, difficile à trouver. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier un moyen sûr et légal de quitter Gaza (non garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est ni un média, ni le site d'une association ou d'un organisme officiel. La campagne est soutenue par DelgadoSilva (Espagne), qui aide à collecter les dons et à les transmettre à la famille.",
+ "tears_heading": "Voici à quoi ressemble l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
