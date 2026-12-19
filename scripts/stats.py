@@ -1,7 +1,7 @@
 """Daily report to Telegram: visits, donate clicks, new pages, AI cost, GoFundMe.
 Secrets: TELEGRAM_BOT_TOKEN (required), GOATCOUNTER_TOKEN (optional).
 Chat id is found automatically after you send /start to the bot."""
-import json, os, re, urllib.request, urllib.parse
+import json, os, re, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -21,8 +21,13 @@ def get(url, headers={}):
 
 def gc(path, start, **q):
     q.update(start=f"{start}T00:00:00Z", end=f"{D}T23:59:59Z")
-    return json.loads(get(f"https://{GC}.goatcounter.com/api/v0/{path}?{urllib.parse.urlencode(q)}",
-                          {"Authorization": f"Bearer {GCT}", "Content-Type": "application/json"}))
+    url = f"https://{GC}.goatcounter.com/api/v0/{path}?{urllib.parse.urlencode(q)}"
+    try:
+        return json.loads(get(url, {"Authorization": f"Bearer {GCT.strip()}", "Content-Type": "application/json"}))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "ignore")[:120]
+        print("GoatCounter error", e.code, url.split("?")[0], body)
+        raise RuntimeError(f"{path}: {e.code} {body}")
 
 def visits(start):
     hits = gc("stats/hits", start, limit=100).get("hits", [])
@@ -48,7 +53,7 @@ def gofundme():
 r = {"date": D}
 if GC and GCT:
     try: r["day"], r["week"] = visits(D), visits((day - timedelta(days=6)).isoformat())
-    except Exception as e: r["gc_error"] = str(e)[:80]
+    except Exception as e: r["gc_error"] = str(e)[:160]
 u = (branch_json("data/usage.json") or {}).get("days", {}).get(D, {})
 r["usage"] = {k: u.get(k, 0) for k in ("written", "rejected", "calls", "cost_usd")}
 r["live_pages"] = len(list((ROOT / "content/pages").rglob("*.json")))
