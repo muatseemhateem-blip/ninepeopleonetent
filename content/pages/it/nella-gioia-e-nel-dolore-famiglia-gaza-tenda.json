@@ -1,0 +1,64 @@
+{
+ "slug": "it/nella-gioia-e-nel-dolore-famiglia-gaza-tenda",
+ "group": "nella-gioia-e-nel-dolore-2026-12",
+ "lang": "it",
+ "geo": "IT",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-20",
+ "trend": "nella gioia e nel dolore",
+ "title": "Nella gioia e nel dolore: la raccolta fondi di una famiglia di Gaza, nove persone in una tenda strappata",
+ "description": "Questa è la pagina di raccolta fondi di una famiglia palestinese a Gaza. Mentre in molti parlano del film «Nella gioia e nel dolore» e di come ci si prende cura di chi si ama, nove persone, nonna compresa, vivono in una tenda danneggiata e temono l'inverno. Puoi aiutarle direttamente.",
+ "h1": "Nella gioia e nel dolore: prendersi cura della nonna in una tenda strappata a Gaza",
+ "lead": "In questi giorni si parla del film «Nella gioia e nel dolore» e del tema della cura di una persona cara. Questa pagina non riguarda il film: è la pagina di una famiglia di Gaza che si prende cura della propria nonna, che ha bisogno di assistenza costante. Sono in nove, nonna compresa, in una sola tenda danneggiata, e temono l'inverno.",
+ "urgency": "È inverno e la tenda strappata protegge a malapena nove persone, nonna compresa, da pioggia e freddo.",
+ "sticky_text": "Nove persone in una tenda strappata",
+ "sticky_cta": "Dona ora",
+ "cta": "Aiuta la famiglia direttamente",
+ "cta2": "Vai alla raccolta su GoFundMe",
+ "trust": "Le donazioni passano dalla campagna GoFundMe della famiglia.",
+ "news": {
+  "heading": "Cosa dice la notizia",
+  "summary": "Secondo il titolo di Vanity Fair Italia, il regista Ferzan Özpetek racconta l'Alzheimer ispirandosi a Monica Vitti e a Roberto Russo; nel film «Nella gioia e nel dolore» ci sono anche tre canzoni inedite di Mina.",
+  "source_label": "Fonte",
+  "source": "Vanity Fair Italia",
+  "url": "https://www.vanityfair.it/article/ferzan-ozpetek-film-alzheimer-nella-gioia-e-nel-dolore-vanessa-scalera-monica-vitti-mina",
+  "date": "dicembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "persone in una sola tenda"
+  ],
+  [
+   "8",
+   "volte sfollati"
+  ],
+  [
+   "6 ore",
+   "al giorno, a volte, per procurarsi l'acqua"
+  ]
+ ],
+ "story_heading": "La storia di Muatsem e della sua famiglia",
+ "story": [
+  "Prima della guerra la famiglia aveva una casa su due piani, con gli alberi piantati da loro, nel quartiere Saudi Neighborhood 2 di Rafah. Oggi quella casa non esiste più.",
+  "Sono stati sfollati otto volte. Nell'ultimo sfollamento da Rafah sono fuggiti di notte, senza alcun preavviso, e hanno camminato per più di sei ore portando con sé solo ciò che riuscivano a trasportare.",
+  "Oggi nove persone, otto familiari e la nonna, vivono in una tenda strappata e molto danneggiata, che li ripara a malapena da pioggia e freddo. Temono l'inverno. Non c'è elettricità, non c'è frigorifero, e procurarsi l'acqua può richiedere circa sei ore al giorno. Ci sono stati giorni senza pane: Muatsem una volta si è fatto prestare dei soldi per comprare 2 kg di farina e 1 kg di pasta.",
+  "La sorella di Muatsem vive con un solo rene, ha una grave malattia renale e ha bisogno di farmaci continui, difficili da trovare. La nonna ha bisogno di assistenza costante. Muatsem è il fratello maggiore."
+ ],
+ "quote": "Non chiediamo il lusso. Chiediamo cibo, medicine, acqua pulita e un riparo sicuro che possa proteggere nove persone dall'inverno.",
+ "needs_heading": "A cosa serviranno le donazioni",
+ "needs": [
+  "Cibo per nove persone",
+  "Acqua pulita",
+  "Medicine per la sorella di Muatsem",
+  "Riparare o sostituire la tenda",
+  "Provviste invernali contro pioggia e freddo",
+  "Valutare un modo sicuro e legale di lasciare Gaza (non garantito)"
+ ],
+ "share_label": "Non puoi donare? Anche condividere aiuta.",
+ "share_text": "Nove persone, nonna compresa, in una tenda strappata a Gaza, con l'inverno in arrivo. Per favore condividi:",
+ "footer": "Questa pagina è stata creata dalla famiglia e da chi la sostiene. Non è un sito di informazione, né è affiliata ad alcuna associazione o ente ufficiale. La campagna è sostenuta da DelgadoSilva, dalla Spagna, che aiuta a raccogliere e trasferire le donazioni alla famiglia.",
+ "tears_heading": "Così è la nostra tenda dall'interno",
+ "tears_caption": "Girato dalla famiglia a gennaio 2026: strappi nel tetto della tenda da cui entrano pioggia e freddo."
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "it/terremoto-giappone-famiglia-gaza-tenda",
+ "group": "earthquake-japan-2026-12",
+ "lang": "it",
+ "geo": "IT",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-20",
+ "trend": "terremoto giappone",
+ "title": "Terremoto in Giappone: la raccolta fondi di una famiglia di Gaza, nove persone in una tenda strappata",
+ "description": "Questa è una pagina di raccolta fondi creata da una famiglia di Gaza. Mentre molti in Italia seguono le notizie sul terremoto in Giappone, nove persone vivono in una tenda strappata e temono l'inverno. Puoi aiutarle direttamente.",
+ "h1": "Mentre si guarda al terremoto in Giappone: nove persone in una tenda strappata a Gaza",
+ "lead": "Oggi molti cercano notizie sul terremoto in Giappone. Questa pagina non parla del Giappone: è la raccolta fondi di una famiglia di Gaza che ha perso la casa. Muatsem, i suoi familiari e la nonna, nove persone in tutto, vivono in una sola tenda danneggiata e temono l'inverno.",
+ "urgency": "È inverno e la tenda strappata protegge a malapena nove persone, nonna compresa, da pioggia e freddo.",
+ "sticky_text": "Nove persone in una tenda strappata",
+ "sticky_cta": "Dona ora",
+ "cta": "Aiuta la famiglia direttamente",
+ "cta2": "Vai alla raccolta su GoFundMe",
+ "trust": "Le donazioni passano dalla pagina GoFundMe della famiglia.",
+ "news": {
+  "heading": "Cosa dice la notizia",
+  "summary": "Secondo il titolo di Sky TG24, un sisma di magnitudo 7.2 ha colpito il Giappone, al largo dell'isola di Hokkaido.",
+  "source_label": "Fonte",
+  "source": "Sky TG24",
+  "url": "https://tg24.sky.it/mondo/2026/12/18/giappone-terremoto-russia",
+  "date": "18 dicembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "persone in una sola tenda"
+  ],
+  [
+   "8",
+   "volte sfollati"
+  ],
+  [
+   "6 ore",
+   "al giorno, a volte, per procurarsi l'acqua"
+  ]
+ ],
+ "story_heading": "La storia di Muatsem e della sua famiglia",
+ "story": [
+  "Prima della guerra la famiglia aveva una casa su due piani, con alberi piantati da loro, nel quartiere Saudi Neighborhood 2 di Rafah. Oggi quella casa non esiste più.",
+  "Sono stati sfollati otto volte. Nell'ultimo sfollamento da Rafah sono fuggiti di notte, senza alcun preavviso, e hanno camminato per più di sei ore portando con sé solo ciò che riuscivano a trasportare.",
+  "Oggi otto familiari e la nonna vivono in una tenda strappata e molto danneggiata, che li ripara a malapena da pioggia e freddo. Temono l'inverno. Non hanno elettricità né frigorifero, e procurarsi l'acqua può richiedere circa sei ore al giorno. Ci sono stati giorni senza pane: Muatsem una volta si è fatto prestare dei soldi per comprare 2 kg di farina e 1 kg di pasta.",
+  "La sorella di Muatsem vive con un solo rene, ha una grave malattia renale e ha bisogno di farmaci continui, difficili da trovare. La nonna ha bisogno di assistenza costante. Muatsem è il fratello maggiore."
+ ],
+ "quote": "Non chiediamo il lusso. Chiediamo cibo, medicine, acqua pulita e un riparo sicuro che possa proteggere nove persone dall'inverno.",
+ "needs_heading": "A cosa serviranno le donazioni",
+ "needs": [
+  "Cibo per nove persone",
+  "Acqua pulita",
+  "Farmaci per la sorella di Muatsem",
+  "Riparare o sostituire la tenda",
+  "Materiali invernali contro pioggia e freddo",
+  "Valutare una via sicura e legale per lasciare Gaza (non garantita)"
+ ],
+ "share_label": "Non puoi donare? Anche condividere aiuta.",
+ "share_text": "Nove persone in una tenda strappata a Gaza, in pieno inverno. Ti chiedo di condividere:",
+ "footer": "Questa pagina è stata creata dalla famiglia e da chi la sostiene. Non è un sito di notizie, non è affiliata ad alcuna associazione benefica né ad enti ufficiali. La raccolta è sostenuta da DelgadoSilva (Spagna), che aiuta a raccogliere e trasferire le donazioni alla famiglia.",
+ "tears_heading": "Così appare la nostra tenda dall'interno",
+ "tears_caption": "Girato dalla famiglia a gennaio 2026: strappi nel tetto della tenda da cui entrano pioggia e freddo."
+}

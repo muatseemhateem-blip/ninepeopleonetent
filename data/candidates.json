@@ -12324,8 +12324,9 @@
   "lang": "fr",
   "country": "France",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Winter rain and wind in Paris this weekend; for a family sleeping in a torn tent in Gaza, the same cold and rain is far more dangerous."
+  "status": "rejected",
+  "matched": "Winter rain and wind in Paris this weekend; for a family sleeping in a torn tent in Gaza, the same cold and rain is far more dangerous.",
+  "reason": "Une page française sur le même sujet (la météo et le froid) existe déjà : fr/meteo-demain-froid-famille-gaza-tente. Selon la règle 6, il faut mettre à jour son bloc d'actualité plutôt que créer une nouvelle page."
  },
  {
   "trend": "david dehenauw",
@@ -12536,8 +12537,9 @@
   "lang": "nl",
   "country": "Nederland",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Readers searching for a GP story about a sudden medical emergency may care about a family where a sister has a serious kidney condition and a grandmother needs constant care."
+  "status": "written",
+  "matched": "Readers searching for a GP story about a sudden medical emergency may care about a family where a sister has a serious kidney condition and a grandmother needs constant care.",
+  "page": "nl/huisarts-medicijnen-gaza-gezin-tent"
  },
  {
   "trend": "secret wars",
@@ -12996,8 +12998,9 @@
   "lang": "it",
   "country": "Italia",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Major earthquake in Japan: a natural disaster that can leave families homeless and displaced, like the family losing their home in Rafah."
+  "status": "written",
+  "matched": "Major earthquake in Japan: a natural disaster that can leave families homeless and displaced, like the family losing their home in Rafah.",
+  "page": "it/terremoto-giappone-famiglia-gaza-tenda"
  },
  {
   "trend": "sgarbi",
@@ -13051,8 +13054,9 @@
   "lang": "it",
   "country": "Italia",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Film about Alzheimer's and caring for an elderly family member, matching the grandmother who needs constant care."
+  "status": "written",
+  "matched": "Film about Alzheimer's and caring for an elderly family member, matching the grandmother who needs constant care.",
+  "page": "it/nella-gioia-e-nel-dolore-famiglia-gaza-tenda"
  },
  {
   "trend": "hellas verona football club - cremonese",
@@ -33920,6 +33924,4962 @@
   "lang": "tr",
   "country": "Türkiye",
   "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "younes ebnoutalib",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Le montant du transfert est connu ! Can Uzun quittera « très probablement » l'Eintracht Francfort",
+    "url": "https://www.goal.com/fr/news/le-montant-du-transfert-est-connu-can-uzun-quittera-tres-probablement-l-eintracht-francfort/blt9f8ea52d3d33c321",
+    "source": "Goal.com"
+   },
+   {
+    "title": "Nnamdi Collins pourrait quitter l'Eintracht Francfort dès l'hiver",
+    "url": "https://www.tufutbolero.com/fr/actualites/nnamdi-collins-pourrait-quitter-l-eintracht-francfort-des-l-caea0f",
+    "source": "Tu Futbolero"
+   },
+   {
+    "title": "Ebnoutalib pourrait quitter Francfort en janvier pour 45 M€",
+    "url": "https://www.tufutbolero.com/fr/actualites/ebnoutalib-pourrait-quitter-francfort-en-janvier-pour-45-m-ab7b17",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "gera",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Ein abgerissenes Rittergut und verbaute Millionenbeträge: die Topthemen der Woche aus Gera",
+    "url": "https://www.otz.de/lokales/gera/article413986860/ein-abgerissenes-rittergut-und-verbaute-millionenbetraege-die-topthemen-der-woche-aus-gera.html",
+    "source": "Ostthüringer Zeitung"
+   },
+   {
+    "title": "Gera verliert einen der „deutschlandweit bekanntesten Lost Places“",
+    "url": "https://www.otz.de/lokales/gera/article413919465/gera-verliert-einen-der-deutschlandweit-bekanntesten-lost-places.html",
+    "source": "Ostthüringer Zeitung"
+   },
+   {
+    "title": "Schüsse am Samstagabend in der Geraer Innenstadt",
+    "url": "https://www.otz.de/lokales/gera/article413994404/schuesse-am-samstagabend-in-der-geraer-innenstadt.html",
+    "source": "Ostthüringer Zeitung"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "kathrin marchand",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "11:17 Frühere Olympia-Ruderin holt ersten Ski-Weltcup-Sieg",
+    "url": "https://www.n-tv.de/sport/der_sport_tag/DHB-Frauen-vor-Handball-Historie-im-EM-Finale-Der-Sport-Tag-bei-ntv-de-am-Sonntag-dem-20-Dezember-2026-id31664684.html",
+    "source": "n-tv.de"
+   },
+   {
+    "title": "Frühere Olympiaruderin Kathrin Marchand siegt erstmals im Para-Skilanglauf",
+    "url": "https://www.spiegel.de/sport/wintersport/fruehere-olympia-ruderin-kathrin-marchand-siegt-erstmals-im-para-skilanglauf-a-2f8f065b-b9ae-4af4-9356-5e9a09bde9bf",
+    "source": "Spiegel"
+   },
+   {
+    "title": "Para Skilanglauf: Marchand holt ersten Weltcup-Sieg",
+    "url": "https://www.eurosport.de/skilanglauf/para-skilanglauf-marchand-holt-ersten-weltcup-sieg_sto23366388/story.shtml",
+    "source": "Eurosport"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "wiek emerytalny",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Niemcy: Zasiłek z Jobcenter bez podwyżki do lipca 2028 r. Dla samotnych nadal 563 euro miesięcznie",
+    "url": "https://dojczland.info/wiadomosci/niemcy-jobcenter-zasilek-bez-podwyzki-do-lipca-2028/",
+    "source": "Dojczland.info"
+   },
+   {
+    "title": "Nowy wiek emerytalny w Niemczech od 2027 roku. Wszyscy będą musieli pracować dłużej",
+    "url": "https://polskiobserwator.de/nowy-wiek-emerytalny-w-niemczech-od-2027-roku/",
+    "source": "Polski Obserwator DE"
+   },
+   {
+    "title": "Niemiecka koalicja może odłożyć reformy podatkowe i prawa pracy — Der Spiegel",
+    "url": "https://ua.news/pl/dovkolo-svitu/koalitsiia-nimechchini-mozhe-vidklasti-podatkovu-i-trudovu-reformi-der-spiegel",
+    "source": "UA.NEWS"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "roboter",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Siemens Amberg testet humanoide Roboter in der Produktion",
+    "url": "https://www.idowa.de/wirtschaft/siemens-amberg-testet-humanoide-roboter-in-der-produktion-art-432230",
+    "source": "Idowa.de"
+   },
+   {
+    "title": "Mein Kollege, der Roboter: „Er sieht uns gerade. Er hört und spürt auch.“",
+    "url": "https://www.rnd.de/panorama/mein-kollege-der-roboter-er-sieht-uns-gerade-er-hoert-und-spuert-auch-Z3VEYYPIOJDERIE7BUO4ODCTH4.html",
+    "source": "RND.de"
+   },
+   {
+    "title": "So forscht das ZeMA in Saarbrücken mit humanoiden Robotern",
+    "url": "https://www.sr.de/sr/home/nachrichten/panorama/zema_humanoider_roboter_forschung_100.html",
+    "source": "SR.de"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "joel grodowski",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Erneutes S04-Interesse? Grodowski lässt Zukunft in Bielefeld offen",
+    "url": "https://www.kicker.de/erneutes-s04-interesse-grodowski-laesst-zukunft-in-bielefeld-offen-4000000079521/transfermeldung",
+    "source": "Kicker"
+   },
+   {
+    "title": "EM-Held fordert Wintertransfers auf Schalke: „Brauchen frisches Blut“",
+    "url": "https://www.fussballdaten.de/news/em-held-fordert-wintertransfers-schalke-brauchen-frisches-blut/",
+    "source": "fussballdaten.de"
+   },
+   {
+    "title": "Königstransfer statt Großeinkauf? Schalkes Transferplan auf dem Prüfstand",
+    "url": "https://www.derwesten.de/sport/fussball/s04/schalke-04-baumann-wintertransfers-transfer-knaller-budget-id302217688.html",
+    "source": "DerWesten"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "maxwell jacob friedman",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "AEW Worlds End Preview: Match Card, Start Time, How to Watch, More",
+    "url": "https://www.allelitewrestling.com/news/aew-worlds-end-preview-match-card-start-time-how-to-watch-more",
+    "source": "AEW"
+   },
+   {
+    "title": "AEW Worlds End 2026 Winners, Live Grades, Reaction and Highlights",
+    "url": "https://bleacherreport.com/articles/25546963-aew-worlds-end-2026-winners-live-grades-reaction-and-highlights",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "MJF defeats Kyle Fletcher in brutal ladder match to become four-time AEW World Champion",
+    "url": "https://www.postwrestling.com/2026/12/20/mjf-defeats-kyle-fletcher-in-brutal-ladder-match-to-become-four-time-aew-world-champion/",
+    "source": "POST Wrestling"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "handball em frauen finale übertragung",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Handball-EM-Finale: Deutschland vs. Frankreich heute live im Free-TV und kostenlosen Stream",
+    "url": "https://ran.joyn.de/sports/handball/em-frauen/handball-em-finale-deutschland-vs-frankreich-heute-live-im-free-tv-und-kostenlosen-stream-uhrzeit-uebertragung-234731",
+    "source": "Joyn"
+   },
+   {
+    "title": "Was die DHB-Frauen mit der EM-Titelprämie anfangen würden",
+    "url": "https://web.de/magazine/sport/handball/dhb-frauen-em-titelpraemie-wuerden-43072000",
+    "source": "WEB.DE"
+   },
+   {
+    "title": "Nachrichtenüberblick: Handballerinnen im EM-Finale - ab 18 Uhr im Ersten zu sehen",
+    "url": "https://www1.wdr.de/nrw/guten-morgen-nrw-em-finale-handball-islamist-weihnachtsmarkt-sparkasse-einbruch-gutachten-sexualstraftaeter-gefasst-100.html",
+    "source": "WDR"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "olympische spiele",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Olympia 2032: Sportler fassungslos: Aufstand gegen drohendes Olympia-Aus",
+    "url": "https://www.bild.de/sport/olympia/olympia-2032-sportler-fassungslos-aufstand-gegen-drohendes-olympia-aus-6b255b1f27544939c2f0e9de",
+    "source": "BILD"
+   },
+   {
+    "title": "\"Wir liegen noch im Trend\" - Reitsport trotzdem vor Olympia-Aus?",
+    "url": "https://www.sportschau.de/regional/swr/swr-wir-liegen-noch-im-trend-reitsport-trotzdem-vor-olympia-aus-100.html",
+    "source": "sportschau.de"
+   },
+   {
+    "title": "Neuordnung des olympischen Programms: Weg mit Fußball und Tennis!",
+    "url": "https://taz.de/Neuordnung-des-olympischen-Programms/!6236212/",
+    "source": "taz.de"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "соединенные штаты америки",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "FT: Зеленский не может назначить посла Украины в США, все кандидаты отказываются от этой должности",
+    "url": "https://meduza.io/news/2026/12/20/ft-zelenskiy-ne-mozhet-naznachit-posla-ukrainy-v-ssha-vse-kandidaty-otkazyvayutsya-ot-etoy-dolzhnosti",
+    "source": "Meduza"
+   },
+   {
+    "title": "От должности посла в США отказываются все ключевые кандидаты Зеленского, - FT",
+    "url": "https://www.rbc.ua/ukr/news/vid-posadi-posla-ssha-vidmovlyayutsya-vsi-1797755499.html",
+    "source": "РБК-Україна"
+   },
+   {
+    "title": "Все кандидаты Зеленского отказываются: FT выяснила причину задержки с назначением посла Украины в США",
+    "url": "https://24tv.ua/ru/posol-ukrainy-ssha-ni-odin-iz-kandidatov-zelenskogo-ne-soglasilsja_n3229631",
+    "source": "24 Канал"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "serbien explosion sprengstofffabrik",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Explosion in Serbien: US-Geheimdienste verdächtigen Moskau",
+    "url": "https://orf.at/stories/3451540/",
+    "source": "ORF"
+   },
+   {
+    "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+    "source": "tagesschau.de"
+   },
+   {
+    "title": "Explosionen in Serbien: Russland unter Verdacht, Serbien will internationale Untersuchung",
+    "url": "https://www.derstandard.at/story/3000000355166/explosionen-in-serbien-russland-unter-verdacht-serbien-will-internationale-untersuchung",
+    "source": "Der Standard"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ursula von der leyen",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Problem Social Media - Kanzler schickt Eilpost an EU – mit 13 „Likes“",
+    "url": "https://www.krone.at/4419992",
+    "source": "Kronen Zeitung"
+   },
+   {
+    "title": "Bis zu EU-weiter Lösung: Österreich will nationale Altersgrenze für Soziale Netzwerke",
+    "url": "https://www.derstandard.at/story/3000000355196/aufhebung-der-eu-stillhaltefrist-f252r-social-media-verbot-gefordert?ref=niewidget&rank=1",
+    "source": "Der Standard"
+   },
+   {
+    "title": "„Ein Social Media-Verbot wird Problem nicht lösen“",
+    "url": "https://www.krone.at/4414660",
+    "source": "Kronen Zeitung"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "anton mattle",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "LH Mattle drängt auf Pensionsreform",
+    "url": "https://tirol.orf.at/stories/3384458/",
+    "source": "tirol.ORF.at"
+   },
+   {
+    "title": "Mattle drängt auf Pensionsschritte und stützt Stocker",
+    "url": "https://www.tt.com/artikel/30949520/mattle-draengt-auf-pensionsschritte-und-stuetzt-stocker",
+    "source": "Tiroler Tageszeitung"
+   },
+   {
+    "title": "ÖVP-Landeshauptmann fordert Pensionsreform: „Kann so nicht bleiben“",
+    "url": "https://www.5min.at/tirol/5202612200907/oevp-landeshauptmann-fordert-pensionsreform-kann-so-nicht-bleiben/",
+    "source": "5 Minuten"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "hirscher alta badia",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Ski alpin: Alta Badia bittet zum Klassiker",
+    "url": "https://sport.orf.at/stories/3166473/",
+    "source": "sport.ORF.at"
+   },
+   {
+    "title": "Es war richtig knapp - Kopfschütteln bei Hirscher – nächste Wildcard weg!",
+    "url": "https://www.krone.at/4420779",
+    "source": "Kronen Zeitung"
+   },
+   {
+    "title": "Bitter! Marcel Hirscher verpasst Finale in Alta Badia nur knapp",
+    "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/news/bitter--marcel-hirscher-verpasst-finale-in-alta-badia-nur-knapp/",
+    "source": "LAOLA1"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bergsturz",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Bundesrat will Hilfe für Blatten um bis zu 66 Millionen aufstocken",
+    "url": "https://www.srf.ch/news/wiederaufbau-nach-bergsturz-bund-will-blatten-mit-weiteren-millionen-unterstuetzen",
+    "source": "SRF"
+   },
+   {
+    "title": "Bund will Blatten mit bis zu 66 Millionen Franken unterstützen",
+    "url": "https://www.swissinfo.ch/ger/bund-will-blatten-mit-bis-zu-66-millionen-franken-unterst%C3%BCtzen/92566689",
+    "source": "SWI swissinfo.ch"
+   },
+   {
+    "title": "Weitere Hilfe des Bundes - Bundesrat greift Blatten mit 60 Millionen Franken unter die Arme",
+    "url": "https://www.plattformj.ch/artikel/249644/",
+    "source": "Plattform J"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Landslide-destroyed homes in Blatten and the aid response to them mirror a family who lost their home in Rafah."
+ },
+ {
+  "trend": "schnee",
+  "traffic": "20000+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Alle Jahre wieder: Wo Weihnachten weiß werden könnte",
+    "url": "https://orf.at/stories/3451426/",
+    "source": "ORF"
+   },
+   {
+    "title": "Prognose ist da - Weiße Weihnachten? Jetzt gibt es Klarheit",
+    "url": "https://www.krone.at/4420745",
+    "source": "Kronen Zeitung"
+   },
+   {
+    "title": "Starkregen statt Schnee zu Weihnachten? So wird das Festtags-Wetter in Salzburg",
+    "url": "https://www.salzburg24.at/news/salzburg/starkregen-statt-schnee-zu-weihnachten-so-wird-das-festtags-wetter-in-salzburg-art-348492",
+    "source": "salzburg24"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Winter snow and storms show the cold conditions a family sleeping in a torn tent through the winter faces."
+ },
+ {
+  "trend": "lukas feurstein",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Nach Sturz: Sorgen um ÖSV-Läufer Lukas Feurstein",
+    "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/news/nach-sturz--sorgen-um-oesv-laeufer-lukas-feurstein/",
+    "source": "LAOLA1"
+   },
+   {
+    "title": "Lukas Feurstein stürzt in Alta Badia: Sorge um Hüfte",
+    "url": "https://www.vol.at/sorge-um-lukas-feurstein-nach-sturz-im-riesentorlauf-von-alta-badia/11685779",
+    "source": "VOL.AT"
+   },
+   {
+    "title": "Erstes Schneeregen-Opfer – ÖSV-Ass verletzt: \"Man hat ihn schreien gehört!\"",
+    "url": "https://www.heute.at/s/oesv-ass-verletzt-man-hat-ihn-schreien-gehoert-120299358",
+    "source": "Heute"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "sc austria lustenau",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Rapid und Sturm nehmen Lustenau-Shootingstar ins Visier",
+    "url": "https://www.laola1.at/de/red/fussball/bundesliga/news/rapid-und-sturm-nehmen-lustenau-shootingstar-ins-visier/",
+    "source": "LAOLA1"
+   },
+   {
+    "title": "Mit Traumtoren ins Rampenlicht: Interesse aus In- und Ausland an Diarra",
+    "url": "https://www.skysportaustria.at/mit-traumtoren-ins-rampenlicht-interesse-aus-in-und-ausland-an-diarra/",
+    "source": "Sky Sport Austria"
+   },
+   {
+    "title": "SK Rapid und SK Sturm Graz buhlen um Offensivakteur von Austria Lustenau! Auch Interesse im Ausland!",
+    "url": "https://www.ligaportal.at/bundesliga/allgemein/23288-sk-rapid-und-sk-sturm-graz-buhlen-um-offensivakteur-von-austria-lustenau",
+    "source": "Ligaportal"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "biathlon",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Biathlon-Stars schulen Kinder und Jugendliche",
+    "url": "https://salzburg.orf.at/stories/3384444/",
+    "source": "salzburg.ORF.at"
+   },
+   {
+    "title": "Biathlon mit Simon Eder: Saalfelden lädt zum Mitmachen",
+    "url": "https://www.weekend.at/bundesland/salzburg/saalfelden-ritzensee-nordic-park-experience",
+    "source": "weekend.at"
+   },
+   {
+    "title": "Biathlon | “Hearing the spectators chanting my name was incredible”: how Lucinda Anderson experienced her first World Cup mass start amidst the frenzy at Le Grand-Bornand",
+    "url": "https://www.nordicmag.info/en/biathlon-hearing-the-spectators-chanting-my-name-was-incredible-how-lucinda-anderson-experienced-her-first-world-cup-mass-start-amidst-the-frenzy-at-le-grand-bornand-1220/",
+    "source": "Nordic Mag"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "cyprien sarrazin",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Licensable picture: Christmas market in Beijing",
+    "url": "https://www.reutersconnect.com/item/christmas-market-in-beijing/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxCUEFNWjZSUQ",
+    "source": "Reuters Connect"
+   },
+   {
+    "title": "Licensable picture: Israeli right wing supporters protest against new PM Eisenkot's government in Tel Aviv",
+    "url": "https://www.reutersconnect.com/item/israeli-right-wing-supporters-protest-against-new-pm-eisenkots-government-in-tel-aviv/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkFCUEE2Q0NVTg",
+    "source": "Reuters Connect"
+   },
+   {
+    "title": "Licensable picture: FIS Alpine Ski World Cup - Men's Giant Slalom",
+    "url": "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-giant-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0swUVFMSUw",
+    "source": "Reuters Connect"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "liverpool january transfer targets",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Andoni Iraola confirms Liverpool are planning on midfield incomings",
+    "url": "https://www.skysports.com/football/video/13625336/andoni-iraola-confirms-liverpool-are-planning-on-midfield-incomings",
+    "source": "Sky Sports"
+   },
+   {
+    "title": "Liverpool preparing for January – but Iraola says injured trio would be “best signings”",
+    "url": "https://www.thisisanfield.com/2026/12/iraola-ekitike-leoni-bradley-liverpool-january-signings/",
+    "source": "This Is Anfield"
+   },
+   {
+    "title": "February will reveal the truth about Iraola’s Liverpool",
+    "url": "https://inews.co.uk/sport/football/liverpool-february-fixtures-4989370",
+    "source": "The i Paper"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "man utd january transfer targets",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Tony Pulis column: 'The mentality for a relegation battle' - what Man Utd need from January signings to keep them up?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+    "source": "BBC"
+   },
+   {
+    "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+    "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Mauricio Pochettino says Manchester United still more attractive for new players than 90 per cent of clubs in the world",
+    "url": "https://www.skysports.com/football/news/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+    "source": "Sky Sports"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "antti niemi",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Antti Niemi on kuollut",
+    "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+    "source": "Iltalehti"
+   },
+   {
+    "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
+    "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+    "source": "Kiekko-Vantaa"
+   },
+   {
+    "title": "Influenssa A-virus jyllää Suomessa – THL: ”Korkean epidemiakynnyksen raja on nyt ylitetty”",
+    "url": "https://yle.fi/a/74-20263311",
+    "source": "Yle"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "rosenborg fc",
+  "traffic": "2000+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Tom Cleverley: Plymouth Argyle head coach leaves for Rosenborg role",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o",
+    "source": "BBC"
+   },
+   {
+    "title": "Arsenal v Manchester United buildup; Rosenborg appoint Cleverley – matchday live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united?page=with:block-6b27b7478f086fb3baa6db6c",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Tom Cleverley leaves Argyle to join Rosenborg BK",
+    "url": "https://www.pafc.co.uk/news/tom-cleverley-leaves-argyle-join-rosenborg-bk",
+    "source": "Plymouth Argyle - PAFC"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "man city vs everton",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+    "source": "BBC"
+   },
+   {
+    "title": "Everton v Manchester City Cup Semi-Final Ticket News",
+    "url": "https://www.evertonfc.com/news/2026/december/18/everton-v-manchester-city-cup-semi-final-ticket-news/",
+    "source": "Everton FC"
+   },
+   {
+    "title": "Liverpool to play Crystal Palace in Carabao Cup semi-finals",
+    "url": "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
+    "source": "Liverpool FC"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "lhuan-dre pretorius",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Pretorius ruled out of series as SA back struggling Markram",
+    "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Pretorius Fractures Thumb but Remains Set to Bat Against England",
+    "url": "https://www.suaralandak.co.id/en/pretorius-thumb-fracture-england-test",
+    "source": "www.suaralandak.co.id"
+   },
+   {
+    "title": "Conrad Backs Markram as Pretorius Injury Forces SA Changes",
+    "url": "https://cwibc.co.id/en/conrad-backs-markram-pretorius-injury",
+    "source": "cwibc.co.id"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "starship",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+    "source": "Space"
+   },
+   {
+    "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+    "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "source": "Ars Technica"
+   },
+   {
+    "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 20",
+    "url": "https://www.barchart.com/story/news/9339557/dear-spacex-stock-fans-mark-your-calendars-for-december-20",
+    "source": "Barchart.com"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "m25 closures",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Major motorway near UK airport closed after ‘serious’ crash",
+    "url": "https://www.thesun.co.uk/news/41459213/m25-heathrow-closed-crash-diversions/",
+    "source": "The Sun"
+   },
+   {
+    "title": "Major car and lorry crash SHUTS M25 as full collision investigation gets underway",
+    "url": "https://www.london-now.co.uk/news/26832973.m25-today--serious-car-lorry-crash-closes-motorway/",
+    "source": "London Now"
+   },
+   {
+    "title": "M25 Heathrow Closure Forces Diversion Until Midday Dec 20",
+    "url": "https://deeparrival.com/news/m25-heathrow-closure-crash-december-20-2026/",
+    "source": "deeparrival.com"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "uk news",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Briefings against King over Lords plan must stop, says No 10",
+    "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
+    "source": "BBC"
+   },
+   {
+    "title": "No 10 tries to find source of briefing against king in House of Lords row",
+    "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Burnham condemns briefing against Palace",
+    "url": "https://www.telegraph.co.uk/politics/2026/12/19/andy-burnham-condemns-briefing-against-buckingham-palace/",
+    "source": "The Telegraph"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "death notice",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "In memoriam: The south Essex death notices published in the Echo this week",
+    "url": "https://www.echo-news.co.uk/news/26821999.memoriam-south-essex-death-notices-echo/",
+    "source": "Southend Echo"
+   },
+   {
+    "title": "In memoriam: The south Essex death notices published in the Echo this week",
+    "url": "https://www.echo-news.co.uk/news/26793396.memoriam-south-essex-death-notices-echo/",
+    "source": "Southend Echo"
+   },
+   {
+    "title": "Death notices and funeral announcements from the Clacton and Frinton Gazette",
+    "url": "https://www.clactonandfrintongazette.co.uk/news/obituaries/26828585.death-notices-clacton-frinton-gazette/",
+    "source": "Clacton Gazette"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "senators vs blackhawks",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Senators at Blackhawks projected lineups",
+    "url": "https://www.nhl.com/news/ottawa-senators-chicago-blackhawks-game-preview-december-20-2026",
+    "source": "NHL.com"
+   },
+   {
+    "title": "Artyom Levshunov, Blackhawks find their best game of the year in Düsseldorf - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7873942/2026/12/18/blackhawks-artyom-levshunov-senators-germany/",
+    "source": "The New York Times"
+   },
+   {
+    "title": "Blackhawks 5-1 Senators (Dec 18, 2026) Game Recap",
+    "url": "https://www.espn.com/nhl/recap/_/gameId/401891810",
+    "source": "ESPN"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "aberdeen vs celtic",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Preview: Aberdeen vs Celtic - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html",
+    "source": "Sports Mole"
+   },
+   {
+    "title": "O'Neill hoping McGregor's injury 'not serious' as Celtic skipper misses Aberdeen",
+    "url": "https://www.67hailhail.com/news/oneill-explains-callum-mcgregor-injury-as-celtic-captain-misses-aberdeen-trip/",
+    "source": "67 Hail Hail"
+   },
+   {
+    "title": "Frick seeks statement Celtic win to transform Dons season",
+    "url": "https://sports.yahoo.com/soccer/articles/frick-seeks-statement-celtic-win-160650871.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "jeremiah smith return chances ohio",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Why hasn't Jeremiah Smith officially declared for the NFL Draft yet",
+    "url": "https://www.cleveland.com/osu/2026/12/could-jeremiah-smith-return-to-ohio-state-for-the-2027-season.html",
+    "source": "Cleveland.com"
+   },
+   {
+    "title": "Is Jeremiah Smith returning to Ohio State? What we know",
+    "url": "https://www.dispatch.com/story/sports/college/football/2026/12/18/jeremiah-smith-nfl-draft-ohio-state-football/93294506007/",
+    "source": "The Columbus Dispatch"
+   },
+   {
+    "title": "Buckeyes Insider Reveals Pursuit of Jeremiah Smith Return is Heating Up",
+    "url": "https://roundtable.io/sports/ncaa/ohio-state/football/buckeyes-insider-reveals-pursuit-of-jeremiah-smith-return-is-heating-up",
+    "source": "roundtable.io"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "atlanta braves",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "2026 Atlanta Braves Player Review: Drake Baldwin",
+    "url": "https://www.batterypower.com/atlanta-braves-analysis/142158/2026-atlanta-braves-player-review-drake-baldwin",
+    "source": "Battery Power"
+   },
+   {
+    "title": "Braves News: Elieser Hernandez, Drake Baldwin, more",
+    "url": "https://sports.yahoo.com/mlb/articles/braves-news-elieser-hernandez-drake-050100895.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Eliezer Hernandez Re-Signs With Atlanta Braves on Minor League Deal",
+    "url": "https://www.chosun.com/english/sports-en/2026/12/20/VMS4IOFCIVHSDEGCI2Y4IDO45Q/",
+    "source": "조선일보"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "clippers",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Rockets vs. Raptors (Dec 20, 2026) Live Score",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
+    "source": "ESPN"
+   },
+   {
+    "title": "Pistons vs. Celtics (Dec 20, 2026) Live Score",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics",
+    "source": "ESPN"
+   },
+   {
+    "title": "Suns vs. Grizzlies (Dec 20, 2026) Live Score",
+    "url": "https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies",
+    "source": "ESPN"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "new york state police",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "State trooper accused of violating court order, charged with criminal contempt",
+    "url": "https://www.localsyr.com/news/local-news/state-trooper-criminal-contempt/",
+    "source": "WSYR"
+   },
+   {
+    "title": "State Police arrest Trooper for Criminal Contempt",
+    "url": "https://oswegocountytoday.com/news/state-police-arrest-trooper-for-criminal-contempt/",
+    "source": "Oswego County Today"
+   },
+   {
+    "title": "State trooper arrested, allegedly violated order of protection",
+    "url": "https://www.wwnytv.com/2026/12/18/state-trooper-arrested-allegedly-violated-order-protection/",
+    "source": "WWNY"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "iran war news",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+    "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+    "source": "Reuters"
+   },
+   {
+    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+    "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "Houthi drone attacks Jeddah LPG firm",
+    "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137",
+    "source": "Arab News"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Regional war in the Middle East is driving displacement and strain on essential services, the same conflict that has left this family without shelter, food, or clean water."
+ },
+ {
+  "trend": "cnn news",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Trump Country Democrats will change the House — and the party",
+    "url": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election",
+    "source": "CNN"
+   },
+   {
+    "title": "For the good of the Party",
+    "url": "https://www.dailykos.com/stories/2026/12/17/800143399/community/for-the-good-of-the-party/",
+    "source": "Daily Kos"
+   },
+   {
+    "title": "One level down",
+    "url": "https://www.dailykos.com/stories/2026/12/13/800141594/community/one-level-down/",
+    "source": "Daily Kos"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nj lottery",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "NJ Lottery Pick-3, Pick-4, Cash 5, Pick 6 Lotto winning numbers for Saturday, Dec. 19",
+    "url": "https://www.yahoo.com/news/articles/nj-lottery-pick-3-pick-050035397.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Check Your Ticket Now — New Jersey Lottery Winning Numbers for December 18, 2026: Pick-3 5-1-2, Jersey Cash 5 5-7-38-39-41 — Did You Win?",
+    "url": "https://www.mcgoo.com.au/check-your-ticket-now-new-jersey-lottery-winning-numbers-for-december-18-2026-pick-3-5-1-2-jersey-cash-5-5-7-38-39-41-did-you-win/",
+    "source": "www.mcgoo.com.au"
+   },
+   {
+    "title": "Pick-6 Rolls Higher — New Jersey Lottery Winning Numbers for December 17, 2026: Pick-3 6-8-4, Jersey Cash 5 2-11-17-19-36 — Did Your Ticket Win?",
+    "url": "https://www.theunionstar.com/pick-6-rolls-higher-new-jersey-lottery-winning-numbers-for-december-17-2026-pick-3-6-8-4-jersey-cash-5-2-11-17-19-36-did-your-ticket-win/",
+    "source": "The Union Star"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "donald trump cuba",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+    "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
+    "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd",
+    "source": "WSJ"
+   },
+   {
+    "title": "Why a Cuba operation may not be as clean as the Venezuela raid",
+    "url": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
+    "source": "CNN"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "gardien de but",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "L’ancien gardien du Canadien Antti Niemi meurt à 43 ans",
+    "url": "https://www.tvanouvelles.ca/2026/12/20/lancien-gardien-du-canadien-antti-niemi-meurt-a-43-ans",
+    "source": "TVA Nouvelles"
+   },
+   {
+    "title": "Décès d'Antti Niemi, vainqueur de la Coupe Stanley à 43 ans",
+    "url": "https://karlobag.eu/fr/sport/deces-d-antti-niemi-premier-gardien-finlandais-vainqueur-de-la-coupe-stanley-et-dpjcq/",
+    "source": "KarloBag.eu"
+   },
+   {
+    "title": "Le gardien Émile Beaunoyer s’amène chez le Blizzard",
+    "url": "https://montemiscouata.com/2026/12/19/le-gardien-emile-beaunoyer-samene-chez-le-blizzard/",
+    "source": "Mon Temiscouata"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "covid 19 vaccine",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Is it too late for a COVID vaccine before Christmas? What doctors recommend now",
+    "url": "https://health.yahoo.com/conditions/infectious/coronavirus/articles/too-covid-vaccine-christmas-doctors-093054015.html",
+    "source": "Yahoo Health"
+   },
+   {
+    "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds",
+    "url": "https://medicalxpress.com/news/2026-12-covid-vaccine-heart-conditions-lingering.html",
+    "source": "Medical Xpress"
+   },
+   {
+    "title": "COVID vaccines may cut hospitalization risk more than you think, new study finds",
+    "url": "https://health.yahoo.com/conditions/infectious/coronavirus/articles/covid-vaccines-may-cut-hospitalization-113104386.html",
+    "source": "Yahoo Health"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "eng vs sa",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
+    "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+    "source": "BBC"
+   },
+   {
+    "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
+    "url": "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Joe Root has injury scare after hitting another century for England against South Africa",
+    "url": "https://ca.sports.yahoo.com/news/joe-root-injury-scare-hitting-144613163.html",
+    "source": "Yahoo"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "날씨",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "[5시 날씨] 내일 아침까지 강원·영남에 눈이나 비…겨울 추위 계속",
+    "url": "https://news.kbs.co.kr/news/view.do?ncd=8743552",
+    "source": "KBS 뉴스"
+   },
+   {
+    "title": "서울은 맑은데 강원엔 함박눈…남쪽 저기압이 몰고 온 추위",
+    "url": "https://news.jtbc.co.kr/article/NB12333910",
+    "source": "JTBC"
+   },
+   {
+    "title": "대설주의보로 포항 장기 길등재 차량 통제…비상 근무",
+    "url": "https://www.newsis.com/view/NISX20261220_0003916564",
+    "source": "뉴시스"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Winter cold and snow, like the cold a family sheltering in a torn tent endures"
+ },
+ {
+  "trend": "antti niemi died",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Former Stars Goalie Passes Away in Native Finland",
+    "url": "https://ca.sports.yahoo.com/news/former-stars-goalie-passes-away-112101595.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Antti Niemi, first Finnish goaltender to win the Stanley Cup, has died at 43",
+    "url": "https://www.markerzone.com/news/index.php?no=630041",
+    "source": "Markerzone.com"
+   },
+   {
+    "title": "Antti Niemi on kuollut",
+    "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+    "source": "Iltalehti"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "clima",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "final fantasy vii remake",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Final Fantasy VII Remake Joins Fortnite in January",
+    "url": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693",
+    "source": "Anime News Network"
+   },
+   {
+    "title": "Sephiroth from Final Fantasy VII is coming to Fortnite",
+    "url": "https://esports.gg/news/fortnite/fortnite-final-fantasy-vii/",
+    "source": "Esports.gg"
+   },
+   {
+    "title": "Fortnite - Final Fantasy VII Remake Series Crossover Trailer | The Game Awards 2026",
+    "url": "https://nordic.ign.com/final-fantasy-vii-remake/116736/fortnite-final-fantasy-vii-remake-series-crossover-trailer-the-game-awards-2026",
+    "source": "IGN Nordic"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "vocm news",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "RCMP Searching for Vehicle in Bay St. George Area",
+    "url": "https://vocm.com/2026/12/19/rcmp-searching-for-vehicle-in-bay-st-george-area/",
+    "source": "VOCM"
+   },
+   {
+    "title": "RCMP Searching for Vehicle in Bay St. George Area",
+    "url": "https://bigland.fm/2026/12/19/rcmp-searching-for-vehicle-in-bay-st-george-area/",
+    "source": "bigland.fm"
+   },
+   {
+    "title": "NL Loses Sporting Great",
+    "url": "https://vocm.com/2026/12/20/320409/",
+    "source": "VOCM"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "weather",
+  "traffic": "10000+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Heavy snow expected to continue north of the city",
+    "url": "https://www.sootoday.com/local-news/heavy-snow-expected-to-continue-north-of-the-city-13152515",
+    "source": "SooToday.com"
+   },
+   {
+    "title": "Rounds of snow may disrupt travel in Ontario through Monday",
+    "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/rounds-of-snow-may-disrupt-travel-in-ontario-through-monday",
+    "source": "The Weather Network"
+   },
+   {
+    "title": "Up to 15cm of snowfall possible with squalls expected through tonight",
+    "url": "https://www.guelphtoday.com/local-news/up-to-15cm-of-snowfall-possible-with-squalls-expected-through-tonight-13146800",
+    "source": "Guelph News"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Winter snowstorms and cold, like the winter a displaced family spends without proper shelter"
+ },
+ {
+  "trend": "lewis hamilton",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack",
+    "url": "https://www.planetf1.com/news/jeremy-clarkson-elon-musk-lewis-hamilton-criticism",
+    "source": "PlanetF1"
+   },
+   {
+    "title": "Clarkson takes aim at Hamilton over wealth comments",
+    "url": "https://www.grandprix.com/news/clarkson-takes-aim-at-hamilton-over-wealth-comments.html",
+    "source": "Grandprix.com"
+   },
+   {
+    "title": "F1: Jeremy Clarkson Drops Strong Reaction to Lewis Hamilton’s Comments About Gaza",
+    "url": "https://www.givemesport.com/formula-1-jeremy-clarkson-reaction-lewis-hamilton-gaza-comments/",
+    "source": "GiveMeSport"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "temba bavuma",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Licensable picture: Hezbollah supporters rally under the slogan \"In Defence of Existence\" in Beirut",
+    "url": "https://www.reutersconnect.com/item/hezbollah-supporters-rally-under-the-slogan-in-defence-of-existence-in-beirut/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk5CUEFVMlpHSg",
+    "source": "Reuters Connect"
+   },
+   {
+    "title": "Licensable picture: Christmas market in Beijing",
+    "url": "https://www.reutersconnect.com/item/christmas-market-in-beijing/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxCUEFNWjZSUQ",
+    "source": "Reuters Connect"
+   },
+   {
+    "title": "Licensable picture: Hezbollah supporters rally under the slogan \"In Defence of Existence\" in Beirut",
+    "url": "https://www.reutersconnect.com/item/hezbollah-supporters-rally-under-the-slogan-in-defence-of-existence-in-beirut/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMktCUEFQODNBUg",
+    "source": "Reuters Connect"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "aberdeen vs celtic",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Aberdeen vs Celtic - Prediction, where to watch, kick-off time and line-ups 20-12-2026",
+    "url": "https://onefootball.com/en/betting/predictions/aberdeen-vs-celtic-20-12-2026",
+    "source": "OneFootball"
+   },
+   {
+    "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
+    "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Frick seeks statement Celtic win to transform Dons season",
+    "url": "https://www.bbc.com/sport/articles/ck9d7d1d79v3o",
+    "source": "BBC"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fiorentina vs bologna",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
+    "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
+    "source": "BBC"
+   },
+   {
+    "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+    "source": "Sports Mole"
+   },
+   {
+    "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+    "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070",
+    "source": "OneFootball"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "lhuan-dre pretorius",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Pretorius ruled out of series as SA back struggling Markram",
+    "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "SA vs ENG 2026-27: Lhuan-dre Pretorius fractures right thumb but will bat",
+    "url": "https://www.crictracker.com/cricket-news/sa-vs-eng-2026-27-lhuan-dre-pretorius-fractures-right-thumb-but-will-bat-6567/",
+    "source": "CricTracker"
+   },
+   {
+    "title": "Conrad Backs Markram as Pretorius Injury Forces SA Changes",
+    "url": "https://cwibc.co.id/en/conrad-backs-markram-pretorius-injury",
+    "source": "cwibc.co.id"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "united arab emirates national cricket team vs namibia national cricket team standings",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - Namibia vs UAE - Italy vs Jersey - 20th December 2026",
+    "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-namibia-vs-uae-italy-vs-jersey-20th-december-2026/114893.htm",
+    "source": "Cricket World"
+   },
+   {
+    "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+    "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011521/icc-cricket-world-cup-qualifier-play-off-1",
+    "source": "Cricketnmore"
+   },
+   {
+    "title": "Namibia vs UAE Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
+    "url": "https://www.thestatszone.com/namibia-vs-uae-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-251508",
+    "source": "The Stats Zone"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "princess eugenie",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [
+   {
+    "title": "Princess Eugenie and Jack Brooksbank very excited as move to Dubai confirmed - 'It makes sense'",
+    "url": "https://www.hellomagazine.com/royalty/942004/princess-eugenie-jack-brooksbank-shock-dubai-move/",
+    "source": "HELLO!"
+   },
+   {
+    "title": "Princess Eugenie and Her Family Are Leaving the U.K. for Dubai amid Scandals Surrounding Former Prince Andrew",
+    "url": "https://people.com/princess-eugenie-family-leaving-uk-for-dubai-amid-former-prince-andrew-scandals-reports-12396096",
+    "source": "People.com"
+   },
+   {
+    "title": "Princess Eugenie and Her Family Are Leaving the U.K. for “Fresh Start” After Ex-Prince Andrew’s Scandal",
+    "url": "https://www.instyle.com/princess-eugenie-family-moving-dubai-ex-prince-andrew-scandal-12396697",
+    "source": "InStyle"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "arsenal vs man utd",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [
+   {
+    "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
+    "url": "https://www.espn.com.au/football/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
+    "source": "ESPN"
+   },
+   {
+    "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+    "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups",
+    "source": "Al Jazeera"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "regis aged care pty ltd",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:40:00 -0800",
+  "news": [
+   {
+    "title": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths",
+    "url": "https://www.theaustralian.com.au/nation/nursing-home-giant-regis-facing-6m-federal-court-fine-over-three-resident-deaths/news-story/4c92839ed0e9de66b6d10e17b8b59b93",
+    "source": "The Australian"
+   },
+   {
+    "title": "Three Aussie deaths as aged care giant faces up to $6m fine",
+    "url": "https://www.couriermail.com.au/health/health-services/aged-care/regis-healthcare-faces-multimilliondollar-fine-over-three-aged-care-resident-deaths/news-story/2bb1e5f860d9a02300a1da42141dfc5b",
+    "source": "The Courier Mail"
+   },
+   {
+    "title": "Regis Healthcare (ASX:REG) Agrees Facts With the Aged Care Regulator, Check the Outcome",
+    "url": "https://kalkinemedia.com/au/stocks/healthcare/regis-healthcare-asxreg-agrees-facts-with-the-aged-care-regulator-check-the-outcome",
+    "source": "Kalkine Media"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Readers searching about aged care are concerned with elderly family members' care, like the grandmother who needs constant care."
+ },
+ {
+  "trend": "aberdeen vs celtic",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Scottish Premiership LIVE! Celtic away to Aberdeen before Rangers host Hearts, live on Sky Sports",
+    "url": "https://www.skysports.com/football/live-blog/13625303/scottish-premiership-live-celtic-away-to-aberdeen-before-rangers-host-hearts-live-on-sky-sports",
+    "source": "Sky Sports"
+   },
+   {
+    "title": "Celtic starting XI to face Aberdeen at Pittodrie",
+    "url": "https://www.celticfc.com/news/2026/december/20/celtic-starting-xi-to-face-aberdeen-at-pittodrie/",
+    "source": "Celtic FC"
+   },
+   {
+    "title": "Preview: Aberdeen vs Celtic - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html",
+    "source": "Sports Mole"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "daily express",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Bank savings safe, no theft from network intrusions so far, says Fahmi",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/20/bank-savings-safe-no-theft-from-network-intrusions-so-far-says-fahmi",
+    "source": "The Star"
+   },
+   {
+    "title": "No cyber threat to state apps, providers urged to up security — Exco",
+    "url": "https://newswav.com/article/no-cyber-threat-to-state-apps-providers-urged-to-up-security-exco-A2612_kzt1oD",
+    "source": "Newswav"
+   },
+   {
+    "title": "What You Need To Know About The RM10,000 Transaction Limit By Banks",
+    "url": "https://www.businesstoday.com.my/2026/12/20/what-you-need-to-know-about-the-rm10000-transaction-limit-by-banks/",
+    "source": "BusinessToday Malaysia"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "police",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "Israel PM vows no 'surrender' after anti-govt protests",
+    "url": "https://www.rte.ie/news/middle-east/2026/1220/1603525-israel-protests/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+    "url": "https://www.bbc.com/news/videos/c6x292zylee7o",
+    "source": "BBC"
+   },
+   {
+    "title": "Netanyahu calls for toppling of Eisenkot’s government as thousands protest in Tel Aviv",
+    "url": "https://www.irishtimes.com/world/middle-east/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-as-thousands-protest-in-tel-aviv/",
+    "source": "The Irish Times"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "yellow wind warning",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "news": [
+   {
+    "title": "Yellow wind warning in place for eight counties",
+    "url": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "Met Éireann issues wind warnings for eight counties including Cork and Kerry",
+    "url": "https://www.irishexaminer.com/news/munster/arid-41952538.html",
+    "source": "Irish Examiner"
+   },
+   {
+    "title": "Status Yellow wind warning issued for six counties",
+    "url": "https://www.independent.ie/irish-news/status-yellow-wind-warning-issued-for-six-counties/a/166507265.html",
+    "source": "Irish Independent"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Winter storms in Ireland; readers worried about bad weather can relate to a family sheltering from winter storms in a torn tent in Gaza."
+ },
+ {
+  "trend": "six month eu presidency ireland",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:20:00 -0800",
+  "news": [
+   {
+    "title": "Ireland’s six-month turn in the European spotlight: ‘We didn’t drop the ball’",
+    "url": "https://www.irishtimes.com/politics/2026/12/19/irelands-six-month-turn-in-the-european-spotlight-we-didnt-drop-the-ball/",
+    "source": "The Irish Times"
+   },
+   {
+    "title": "Irish EU Presidency: Positive verdict despite challenges",
+    "url": "https://www.rte.ie/news/analysis-and-comment/2026/1219/1603447-irish-eu-presidency-positive-verdict-despite-challenges/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "Remarks by President António Costa at the press conference following the European Council meeting of 16 December 2026",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+    "source": "Council, European Union"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "accident",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:20:00 -0800",
+  "news": [
+   {
+    "title": "Irish man who died in Corfu drowning named",
+    "url": "https://www.rte.ie/news/ireland/2026/1220/1603527-corfu-death/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "Island community mourns tragic death of young man abroad",
+    "url": "https://www.westernpeople.ie/news/island-community-mourns-tragic-death-of-young-man-abroad_arid-20335580.html",
+    "source": "westernpeople.ie"
+   },
+   {
+    "title": "Co Mayo man dies after swimming incident on Greek island of Corfu",
+    "url": "https://www.irishtimes.com/ireland/2026/12/20/co-mayo-man-dies-after-swimming-incident-in-greek-island-of-corfu/",
+    "source": "The Irish Times"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "endrick",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 02:20:00 -0800",
+  "news": [
+   {
+    "title": "Door 'even more closed' on Endrick exit - Real Madrid manager Jose Mourinho",
+    "url": "https://www.bbc.com/sport/football/articles/c9vg2g8ejk0no",
+    "source": "BBC"
+   },
+   {
+    "title": "Endrick agrees personal terms ahead of potential €80m transfer",
+    "url": "https://www.goal.com/en/news/endrick-agrees-personal-terms-ahead-of-potential-eur80m-transfer/blt992816ebeb818c54",
+    "source": "Goal.com"
+   },
+   {
+    "title": "Julian Ward can't miss: Brazil star is Liverpool's next hero",
+    "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/julian-ward-cant-miss-brazil-star-is-liverpools-next-hero/",
+    "source": "Anfield Watch"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "elton john cmat christmas song",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 01:40:00 -0800",
+  "news": [
+   {
+    "title": "CMAT scores her first UK No. 1 single",
+    "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "What's your favourite Christmas song?",
+    "url": "https://www.thejournal.ie/poll-your-say-favourite-christmas-song-7264825-Dec2026/",
+    "source": "The Journal"
+   },
+   {
+    "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+    "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+    "source": "The Guardian"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Christmas is a giving season; readers in the Christmas mood may be open to donating to a family facing a harsh winter in Gaza."
+ },
+ {
+  "trend": "kobbie mainoo",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 00:20:00 -0800",
+  "news": [
+   {
+    "title": "Man Utd backed to accept £50m offer and dump Kobbie Mainoo on Big Six rival",
+    "url": "https://www.football365.com/news/man-utd-backed-accept-50m-offer-dump-kobbie-mainoo-big-six-rival-chelsea",
+    "source": "Football365"
+   },
+   {
+    "title": "Chelsea will be glad they didn't sign Kobbie Mainoo after embarrassing stat emerges",
+    "url": "https://theprideoflondon.com/chelsea-will-be-glad-they-didnt-sign-kobbie-mainoo-after-embarrassing-stat-emerges",
+    "source": "The Pride of London"
+   },
+   {
+    "title": "Man Utd tipped to SELL Kobbie Mainoo to Chelsea for £50m after appalling stat surfaces",
+    "url": "https://www.teamtalk.com/manchester-united/man-utd-sell-kobbie-mainoo-chelsea-50m-appalling-stat-surfaces",
+    "source": "TEAMtalk"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bohemians kit launch ad issues",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 00:20:00 -0800",
+  "news": [
+   {
+    "title": "Bohs had barely unveiled their new kit before it landed in a familiar web of dubious online ads",
+    "url": "https://www.thejournal.ie/fake-bohemians-kit-ads-facebook-ads-christmas-7263675-Dec2026/",
+    "source": "The Journal"
+   },
+   {
+    "title": "The Meaningful Story Behind Bohemian FC's New Away Jersey",
+    "url": "https://www.nova.ie/the-meaningful-story-behind-bohemian-fcs-new-away-jersey/",
+    "source": "Nova.ie"
+   },
+   {
+    "title": "Bohemian FC 2027 Home Kit Released",
+    "url": "https://www.footyheadlines.com/7783932441/bohemian-fc-2027-home-kit-released.html",
+    "source": "Footy Headlines"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "rayo – málaga",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
+    "source": "Sports Mole"
+   },
+   {
+    "title": "Rayo Vallecano vs Malaga CF: Preview and Prediction",
+    "url": "https://www.football.com/gh/news/180974",
+    "source": "Football.com"
+   },
+   {
+    "title": "Rayo-Málaga, Sunday in LaLiga: Málaga arrive after five straight losses",
+    "url": "https://www.tufutbolero.com/en/news/rayo-malaga-sunday-in-laliga-malaga-arrive-after-five-2e51cc",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "olivier galzi",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "\"Il y a un sujet de calendrier\", estime Daniel Fasquelle, trésorier de la campagne de Bruno Retailleau, après l'appel de Renaud Muselier au retrait des candidats crédités de moins de 5% dans les sondages",
+    "url": "https://actu.orange.fr/videos/france/il-y-a-un-sujet-de-calendrier-estime-daniel-fasquelle-tresorier-de-la-campagne-de-bruno-retailleau-apres-l-appel-de-renaud-muselier-au-retrait-des-candidats-credites-de-moins-de-5-dans-les-sondages-CNT000002uhQjO.html",
+    "source": "Orange Actualités"
+   },
+   {
+    "title": "Présidentielle 2027 : « Ça suffit, le cinéma ! », le coup de gueule de Renaud Muselier contre son camp",
+    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-ca-suffit-le-cinema-le-coup-de-gueule-de-renaud-muselier-contre-son-camp-17-12-2026-BENAPPVNJ5H6RJJM7WIR4VXLAM.php",
+    "source": "Le Parisien"
+   },
+   {
+    "title": "[Podcasts] L'explication du jour - Sandrine Pégand : \"Si Muselier en arrive à dire qu'Attal et Retailleau doivent se retirer, c'est parce que les deux s'accrochent à l'élection comme une moule à son rocher.\" - 18/12",
+    "url": "https://rmc.bfmtv.com/replay-emissions/les-grandes-gueules/se-retirer-c-est-parce-que-les-deux-s-accrochent-a-l-election-comme-une-moule-a-son-rocher-18-12_EN-202612180779.html",
+    "source": "RMC"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "tadej pogacar",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Musculation de Pogacar : le geste est-il à la hauteur du champion ?",
+    "url": "https://www.3bikes.fr/2026/12/18/musculation-de-pogacar-le-geste-est-il-a-la-hauteur-du-champion/",
+    "source": "3bikes.fr"
+   },
+   {
+    "title": "Tadej Pogacar : \"Je n'ai rien contre lui, mais...\" Un ancien coéquipier du Slovène évoque la difficulté de se trouver sur la même épreuve que lui",
+    "url": "https://www.ladepeche.fr/2026/12/16/tadej-pogacar-je-nai-rien-contre-lui-mais-un-ancien-coequipier-du-slovene-evoque-la-difficulte-de-se-trouver-sur-la-meme-epreuve-que-lui-13706082.php",
+    "source": "ladepeche.fr"
+   },
+   {
+    "title": "\"On ne cherche même plus à gagner, mais à finir deuxième\" : la domination écrasante de Tadej Pogacar racontée par Bennett, Kuss et O’Connor",
+    "url": "https://www.midilibre.fr/2026/12/17/on-ne-cherche-meme-plus-a-gagner-mais-a-finir-deuxieme-la-domination-ecrasante-de-tadej-pogacar-racontee-par-bennett-kuss-et-oconnor-13708063.php",
+    "source": "Midi Libre"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "crise",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
+    "url": "https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen",
+    "source": "Futurism"
+   },
+   {
+    "title": "Space warfare, an “AI emergency,” and the path to true peace",
+    "url": "https://www.denisonforum.org/space-warfare-an-ai-emergency-and-the-path-to-true-peace/",
+    "source": "Denison Forum"
+   },
+   {
+    "title": "Larry Smith: Could the threat of AI bring the world together?",
+    "url": "https://www.ibj.com/articles/larry-smith-could-the-threat-of-ai-bring-the-world-together",
+    "source": "Indianapolis Business Journal"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "2027",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-la-candidature-de-david-lisnard-rebat-les-cartes-dans-la-fonction-publique_6823051_823448.html",
+    "source": "Le Monde.fr"
+   },
+   {
+    "title": "Présidentielle 2027 : Gabriel Zucman démonte le programme économique de David Lisnard",
+    "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-zucman-demonte-le-programme-economique-de-david-lisnard-13712883.php",
+    "source": "ladepeche.fr"
+   },
+   {
+    "title": "Sur RTL, David Lisnard précise son projet : libérer le travail, sauver notre modèle social et restaurer l’autorité",
+    "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+    "source": "Nouvelle Énergie"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "loiret",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "“Des vents circonscrits très violents” : des dégâts importants dans une commune du Loiret",
+    "url": "https://www.larep.fr/chateau-renard-45220/faits-divers/des-vents-circonscrits-tres-violents-des-degats-importants-dans-une-commune-du-loiret_15114005/",
+    "source": "La République du Centre"
+   },
+   {
+    "title": "Loiret : la commune de Château-Renard touchée par des \"mini-tornades\", pas de blessés mais des dégâts matériels",
+    "url": "https://www.ici.fr/centre-val-de-loire/loiret-45/chateau-renard/la-commune-de-chateau-renard-touchee-par-des-mini-tornades-pas-de-blesses-mais-des-degats-materiels-3707824",
+    "source": "ici.fr"
+   },
+   {
+    "title": "Toiture envolée, coupures d’électricité, branchages sur les routes… Le passage de mini-tornades fait des dégâts dans le Loiret (vidéo)",
+    "url": "https://www.cnews.fr/france/2026-12-20/toiture-envolee-coupures-delectricite-branchages-sur-les-routes-le-passage-de",
+    "source": "CNews"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Violent storms and wind damage that tore roofs off homes, a parallel to a family left without shelter in winter"
+ },
+ {
+  "trend": "meteo marseille",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Prévisions météo du dimanche 20 décembre 2026 à Marseille",
+    "url": "https://www.20minutes.fr/planete/previsions-meteo/4271131-20261220-meteo-marseille-previsions-dimanche-20-decembre-2026",
+    "source": "20 Minutes"
+   },
+   {
+    "title": "Conditions extrêmes sur l'A7 et l'A8 : la circulation perturbée par des pluies violentes dans les Bouches-du-Rhône",
+    "url": "https://www.laprovence.com/article/societe/54126526448163/autoroutes-dans-les-bouches-du-rhone-des-pluies-violentes-signalees-dans-plusieurs-secteurs",
+    "source": "La Provence"
+   },
+   {
+    "title": "Après un mois de décembre sous le soleil, la météo change radicalement à Marseille : la vigilance jaune déclenchée",
+    "url": "https://actu.fr/provence-alpes-cote-d-azur/marseille_13055/apres-un-mois-de-decembre-sous-le-soleil-la-meteo-change-radicalement-a-marseille-la-vigilance-jaune-declenchee_65190975.html",
+    "source": "Actu.fr"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Violent winter rain and flood warnings, the kind of weather that soaks people living in tents"
+ },
+ {
+  "trend": "florence portelli",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Le Rassemblement national déclenche une deuxième polémique après une chanson de Noël d'Aldebert diffusée dans une école en Sarthe",
+    "url": "https://www.franceinfo.fr/decouverte/noel/le-rassemblement-national-declenche-une-deuxieme-polemique-apres-une-chanson-de-noel-d-aldebert-diffusee-dans-une-ecole-en-sarthe_8335788.html",
+    "source": "franceinfo"
+   },
+   {
+    "title": "Sarthe : une chanson de Noël apprise dans une école maternelle provoque la colère du maire RN",
+    "url": "https://actu.orange.fr/france/sarthe-une-chanson-de-noel-apprise-dans-une-ecole-maternelle-provoque-la-colere-du-maire-rn-l-express-via-6medias-CNT000002uhZ7N.html",
+    "source": "Orange Actualités"
+   },
+   {
+    "title": "Le RN ne rigole pas avec Noël : le maire de La Flèche saisit l’Education nationale pour une chanson en maternelle",
+    "url": "https://www.telerama.fr/debats-reportages/le-rn-ne-rigole-pas-avec-noel-le-maire-de-la-fleche-saisit-l-education-nationale-pour-une-chanson-en-maternelle-7034424.php",
+    "source": "Telerama"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "saint-christophe-du-ligneron",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Victime de brûlures au visage, un homme de 42 ans transporté à l’hôpital après l’incendie d’une maison en Vendée",
+    "url": "https://actu.fr/pays-de-la-loire/saint-christophe-du-ligneron_85204/victime-de-brulures-au-visage-un-homme-de-42-ans-transporte-a-lhopital-apres-lincendie-dune-maison-en-vendee_65203751.html",
+    "source": "Actu.fr"
+   },
+   {
+    "title": "Une maison s’embrase près de Challans, un homme de 42 ans brûlé au visage",
+    "url": "https://www.ouest-france.fr/faits-divers/incendie/une-maison-sembrase-pres-de-challans-un-homme-de-42-ans-brule-au-visage-b416df2c-fc48-11f1-a606-fb5dc38b9a4b",
+    "source": "Ouest-France"
+   },
+   {
+    "title": "Une maison s’embrase près de Challans, un homme de 42 ans brûlé au visage",
+    "url": "https://larochesuryon.maville.com/actu/actudet_-une-maison-s-embrase-pres-de-challans-un-homme-de-42-ans-brule-au-visage_dep-7620776_actu.Htm",
+    "source": "maville.com"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "A family home destroyed by fire, a sudden loss of shelter like the one this family has faced repeatedly"
+ },
+ {
+  "trend": "lfi",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "INFO TF1-LCI - Un projet d'acte terroriste visant La France insoumise a été déjoué",
+    "url": "https://www.tf1info.fr/justice-faits-divers/info-tf1-lci-un-projet-d-attentat-terroriste-d-ultra-droite-visant-la-france-insoumise-lfi-a-ete-dejoue-2483734.html",
+    "source": "TF1 Info"
+   },
+   {
+    "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+    "source": "Le Monde.fr"
+   },
+   {
+    "title": "La France insoumise visée par un projet d’attentat terroriste de l’ultradroite",
+    "url": "https://actu.orange.fr/france/la-france-insoumise-visee-par-un-projet-d-attentat-terroriste-de-l-ultradroite-l-express-via-6medias-CNT000002ui5dm.html",
+    "source": "Orange Actualités"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "richesse",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Création d'entreprise : qui sont les \"Talents des Quartiers Montpellier 2026\" ?",
+    "url": "https://encommun.montpellier.fr/articles/2026-12-19-creation-dentreprise-qui-sont-les-talents-des-quartiers-montpellier-2026",
+    "source": "En Commun"
+   },
+   {
+    "title": "Concours Talents des Quartiers : à Montpellier, ils incarnent la richesse et le dynamisme des quartiers",
+    "url": "https://actu.fr/occitanie/montpellier_34172/concours-talents-des-quartiers-a-montpellier-ils-incarnent-la-richesse-et-le-dynamisme-des-quartiers_65167235.html",
+    "source": "Actu.fr"
+   },
+   {
+    "title": "Finale chaotique de la CAN, équipes africaines à la Coupe du monde, JOJ de Dakar... Nos tops et nos flops sportifs de 2026",
+    "url": "https://information.tv5monde.com/sport/finale-chaotique-de-la-can-equipes-africaines-la-coupe-du-monde-joj-de-dakar-nos-tops-et-nos-flops-sportifs-de-2026-2849099",
+    "source": "tv5monde"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "russische strijdkrachten",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Poetin investeert fors in modernisering Russisch leger, maar ontkent plannen om Europa aan te vallen: “Provoceer Rusland niet”",
+    "url": "https://www.nieuwsblad.be/buitenland/poetin-investeert-fors-in-modernisering-russisch-leger-maar-ontkent-plannen-om-europa-aan-te-vallen-provoceer-rusland-niet/166444966.html",
+    "source": "Nieuwsblad"
+   },
+   {
+    "title": "Poetin investeert fors in Russisch leger: nieuwe kernraketten, bommenwerpers en uitbreiding van ‘Russische Starlink’",
+    "url": "https://www.hln.be/buitenland/poetin-investeert-fors-in-russisch-leger-nieuwe-kernraketten-bommenwerpers-en-uitbreiding-van-russische-starlink~aff8573e/",
+    "source": "HLN"
+   },
+   {
+    "title": "Rusland breidt zijn leger uit tot 2,44 miljoen personeelsleden, onder wie 1,55 miljoen actieve militairen",
+    "url": "https://businessam.be/rusland-breidt-zijn-leger-uit-tot-244-miljoen-personeelsleden-onder-wie-155-miljoen-actieve-militairen/",
+    "source": "Business AM"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fiorentina – bologne",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Ndour sur le banc face à Bologne, retour de Ranieri et João Mário",
+    "url": "https://www.tufutbolero.com/fr/actualites/ndour-sur-le-banc-face-a-bologne-retour-de-ranieri-et-joao-03c3d1",
+    "source": "Tu Futbolero"
+   },
+   {
+    "title": "ACF Fiorentina vs Bologne pronostic et comparaison de cotes 20.12.2026",
+    "url": "https://www.livetipsportal.com/fr/pronostic-foot/fiorentina-vs-bologne-serie-a-12131257/",
+    "source": "Livetipsportal.com"
+   },
+   {
+    "title": "Regardez Fiorentina-Bologne en direct aujourd’hui : sur quelle chaîne et en streaming ?",
+    "url": "https://www.goal.com/fr/news/regardez-fiorentina-bologne-en-direct-aujourd-hui-sur-quelle-chaine-et-en-streaming/bltcacf8381915cf865",
+    "source": "Goal.com"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fiorentina - bologna",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "LIVE Alle 12.30 Fiorentina-Bologna, le ufficiali: Vanoli con Goncalves, tra gli ospiti c'è Moro",
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/20-12-2026/fiorentina-bologna-live-risultato-e-gol-in-diretta-serie-a.shtml",
+    "source": "La Gazzetta dello Sport"
+   },
+   {
+    "title": "Fiorentina-Bologna in diretta, cronaca e tabellino | ACF",
+    "url": "https://www.acffiorentina.com/news/fiorentina-bologna-serie-a-201226",
+    "source": "ACF Fiorentina"
+   },
+   {
+    "title": "La Fiorentina perde Goncalves ma la sblocca con Pellegrino: Bologna sotto 1-0 al Franchi",
+    "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-perde-goncalves-sblocca-pellegrino-bologna-1-0-franchi-2305635",
+    "source": "TUTTOmercatoWEB"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "standard – anderlecht",
+  "traffic": "10000+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "céline dion",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "« Star Academy » : Nikos Aliagas surpris en plein prime par une chanteuse qui l’a embarqué dans un duo ! (vidéo)",
+    "url": "https://www.sudinfo.be/id1243279/article/2026-12-20/star-academy-nikos-aliagas-surpris-en-plein-prime-par-une-chanteuse-qui-la",
+    "source": "Sudinfo"
+   },
+   {
+    "title": "Star Academy 2026 : Céline Dion s'invite sur le prime avec un \"ca ...",
+    "url": "https://www.telestar.fr/actu_tv/star-academy-2026-celine-dion-sinvite-sur-le-prime-avec-un-cadeau-tres-special-pour-les-eleves-merci-de-faire-vivre-mes-chansons-1799965",
+    "source": "Télé Star"
+   },
+   {
+    "title": "\"C'est pas ma mère hein ? \", Star Academy : surprise sur le prime, une chanteuse chère au coeur de Nikos Aliagas l'entraîne dans un duo, l'animateur bouche bée",
+    "url": "https://www.voici.fr/tele-realite/c-est-pas-ma-mere-hein-star-academy-surprise-sur-le-prime-une-chanteuse-chere-au-coeur-de-nikos-aliagas-l-entraine-dans-un-duo-l-animateur-bouche-bee-832892",
+    "source": "Voici"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "motorsport",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Why Aston Martin believes BoP will remain essential in WEC's 2030 Hypercar rules",
+    "url": "https://sports.yahoo.com/f1/articles/why-aston-martin-believes-bop-162732439.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Danica Patrick Reveals How a Risqué Photoshoot Changed the Very Thing She Feared Would Undermine Her Racing Career",
+    "url": "https://sports.yahoo.com/nascar/articles/danica-patrick-reveals-risqu-photoshoot-220409174.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Danica Patrick opens up about worries over her photoshoot for men's magazine",
+    "url": "https://www.aol.com/articles/danica-patrick-opens-worries-over-113953000.html",
+    "source": "AOL.com"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "turkije",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "Verschillende gewonden bij aardbeving in Turkije",
+    "url": "https://www.nieuwsblad.be/buitenland/verschillende-gewonden-bij-aardbeving-in-turkije/166527863.html",
+    "source": "Nieuwsblad"
+   },
+   {
+    "title": "Aardbeving met een kracht van 5,7 in Wan",
+    "url": "https://koerdischnieuws.nl/artikel/aardbeving-met-een-kracht-van-5-7-in-wan",
+    "source": "Koerdisch Nieuws"
+   },
+   {
+    "title": "Verschillende gewonden bij aardbeving in Turkije",
+    "url": "https://www.hbvl.be/buitenland/verschillende-gewonden-bij-aardbeving-in-turkije/166528571.html",
+    "source": "HBVL"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "An earthquake that injures people and can destroy homes mirrors the family's loss of their home and repeated displacement, and readers searching it may be moved to help people left without shelter."
+ },
+ {
+  "trend": "hel van kasterlee live",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "“Nee, Van der Poel of Van Aert zouden tegen ons weinig kans maken”: drie grootste kandidaat-winnaars blikken vooruit op Hel van Kasterlee",
+    "url": "https://www.nieuwsblad.be/sport/nee-van-der-poel-of-van-aert-zouden-tegen-ons-weinig-kans-maken-drie-grootste-kandidaat-winnaars-blikken-vooruit-op-hel-van-kasterlee/165746337.html",
+    "source": "Nieuwsblad"
+   },
+   {
+    "title": "De poorten zijn geopend: Hel van Kasterlee van start gegaan met vuurwerkshow",
+    "url": "https://www.rtv.be/regionale-sport/de-poorten-zijn-geopend-hel-van-kasterlee-van-start-gegaan-met-vuurwerkshow",
+    "source": "RTV"
+   },
+   {
+    "title": "Wie volgt Seppe Odeyn en Dieske Kruisselbrink op? – Volg hier live 24ste Hel van Kasterlee",
+    "url": "https://www.3athlon.be/2026/12/20/wie-volgt-seppe-odeyn-en-dieske-kruisselbrink-op-volg-hier-live-24ste-hel-van-kasterlee/",
+    "source": "3athlon.be"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "arthur vermeeren",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "marcel van roosmalen",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Marcel van Roosmalen zeikt het Glazen Huis af, en toch houden we van hem!",
+    "url": "https://www.npo3fm.nl/nieuws/3fm-nieuws/f6c4f369-3a54-418e-8b92-db6b79337a5b/marcel-van-roosmalen-zeikt-het-glazen-huis-af-en-toch-houden-we-van-hem",
+    "source": "NPO 3FM"
+   },
+   {
+    "title": "Zoeklicht Marcel van Roosmalen: 'We gaan er allemaal aan, binnen een paar maanden'",
+    "url": "https://www.nporadio1.nl/fragmenten/goed-ingelichte-kring/01a28f84-d814-71e0-9040-5b64e5cbfa64/2026-12-19-zoeklicht-marcel-van-roosmalen-we-gaan-er-allemaal-aan-binnen-een-paar-maanden",
+    "source": "NPO Radio 1"
+   },
+   {
+    "title": "LIVE Serious Request 2026 | Bijzondere verschijning op het plein • Samuel Welten treedt op • Flinke rij bij doneerbus",
+    "url": "https://www.gelderlander.nl/arnhem/live-serious-request-2026-bijzondere-verschijning-op-het-plein-samuel-welten-treedt-op-flinke-rij-bij-doneerbus~a319b0ca/",
+    "source": "De Gelderlander"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Serious Request is a Dutch charity fundraising marathon, and readers following it are already in a giving mood"
+ },
+ {
+  "trend": "marco rubio",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Trump looks to chart post-Bibi course in first meeting with Eisenkot",
+    "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
+    "source": "Axios"
+   },
+   {
+    "title": "Marco Rubio: There’s a lot to talk about with new Israeli PM",
+    "url": "https://www.foxnews.com/video/6409947576112",
+    "source": "Fox News"
+   },
+   {
+    "title": "Eisenkot to seek extension of US military aid to Israel in meeting with Trump: Report",
+    "url": "https://aa.com.tr/en/middle-east/eisenkot-to-seek-extension-of-us-military-aid-to-israel-in-meeting-with-trump-report/4163606",
+    "source": "Anadolu Ajansı"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "leek",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "112-nieuws: Traumahelikopter geland bij school in Leek • Auto in sloot beland, bestuurder gevlogen",
+    "url": "https://www.rtvnoord.nl/112/1460581/112-nieuws-traumahelikopter-geland-bij-school-in-leek-auto-in-sloot-beland-bestuurder-gevlogen",
+    "source": "RTV Noord"
+   },
+   {
+    "title": "Traumahelikopter landt op parkeerplaats aan de Waezenburglaan in Leek voor medisch incident",
+    "url": "https://www.infoleek.nl/116304/2026/12/20/traumahelikopter-landt-op-parkeerplaats-aan-de-waezenburglaan-in-leek-voor-medisch-incident/",
+    "source": "InfoLeek"
+   },
+   {
+    "title": "112-nieuws: Traumahelikopter geland bij school in Leek • Auto in sloot beland, bestuurder gevlogen",
+    "url": "https://drimble.nl/regio/groningen/108967192/112-nieuws-traumahelikopter-geland-bij-school-in-leek-auto-in-sloot-beland-bestuurder-gevlogen.html",
+    "source": "Drimble"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "boeing",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Boeing 777X hits new setback with GE forced to implement Plan B engine fix",
+    "url": "https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/",
+    "source": "The Air Current"
+   },
+   {
+    "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+    "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0",
+    "source": "MarketWatch"
+   },
+   {
+    "title": "Still Testing: Boeing's 777-9s Flew 6 Days Out Of 7 In A Single Week",
+    "url": "https://simpleflying.com/boeing-777-9-still-testing-6-days-out-of-7/",
+    "source": "Simple Flying"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "eddie irvine",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Eddie Irvine praises Antonelli and reflects on Schumacher’s exceptional talent",
+    "url": "https://www.news.gp/en/eddie-irvine-praises-antonelli-and-reflects-on-schumacher-s-exceptional-talent",
+    "source": "www.news.gp"
+   },
+   {
+    "title": "Ferrari warned of major risk over number one F1 driver approach",
+    "url": "https://racingnews365.com/ferrari-warned-of-major-risk-over-number-one-f1-driver-approach",
+    "source": "RacingNews365"
+   },
+   {
+    "title": "EXCLUSIVE: Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli’s ‘insane’ talent",
+    "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
+    "source": "Formula 1"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "geweld",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Eisenkot richt zich tot Netanyahu na protesten: 'Zwichten niet voor geweld'",
+    "url": "https://www.nu.nl/buitenland/6420509/eisenkot-richt-zich-tot-netanyahu-na-protesten-zwichten-niet-voor-geweld.html",
+    "source": "NU"
+   },
+   {
+    "title": "Israëlische agenten met bebloede gezichten na bekogelingen tijdens protesten",
+    "url": "https://www.ad.nl/video/productie/israelische-agenten-met-bebloede-gezichten-na-bekogelingen-tijdens-protesten-15441295",
+    "source": "AD.nl"
+   },
+   {
+    "title": "Aanhangers Netanyahu opnieuw de straat op in Israël, meerdere agenten gewond",
+    "url": "https://nos.nl/artikel/2644721-aanhangers-netanyahu-opnieuw-de-straat-op-in-israel-meerdere-agenten-gewond",
+    "source": "NOS"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "cambuur groningen",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "LIVE eredivisie | SC Cambuur sluit voetbaljaar af met thuiswedstrijd tegen FC Groningen",
+    "url": "https://www.ad.nl/voetbal/live-eredivisie-sc-cambuur-sluit-voetbaljaar-af-met-thuiswedstrijd-tegen-fc-groningen~a6bd5f00/",
+    "source": "AD.nl"
+   },
+   {
+    "title": "Etienne Vaessen gehavend uit spektakelstuk, Pelle Boevink maakt tegen Cambuur waarschijnlijk zijn debuut voor FC Groningen",
+    "url": "https://www.dvhn.nl/sport/fc-groningen/etienne-vaessen-gehavend-uit-spektakelstuk-pelle-boevink-maakt-tegen-cambuur-waarschijnlijk-zijn-debuut-voor-fc-groningen/166301190.html",
+    "source": "DVHN"
+   },
+   {
+    "title": "Lukkien over de keuze voor Boevink",
+    "url": "https://www.rtvnoord.nl/video/1460352/lukkien-over-de-keuze-voor-boevink",
+    "source": "RTV Noord"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "de klassieker",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "KNVB maakt datum bekerkraker Ajax - Feyenoord bekend: bekijk hier het volledige programma van de achtste finales",
+    "url": "https://www.ad.nl/voetbal/knvb-maakt-datum-bekerkraker-ajax-feyenoord-bekend-bekijk-hier-het-volledige-programma-van-de-achtste-finales~a02467c9/",
+    "source": "AD.nl"
+   },
+   {
+    "title": "KNVB-beker: Ajax-Feyenoord op 13 januari • Bizar scenario nekt Mjällby in Europa",
+    "url": "https://nos.nl/liveblog/2644472-knvb-beker-ajax-feyenoord-op-13-januari-bizar-scenario-nekt-mjallby-in-europa",
+    "source": "NOS"
+   },
+   {
+    "title": "Ajax-fans boos over kaartverkoop Klassieker: \"Te gek voor woorden\"",
+    "url": "https://www.ajax1.nl/ajax-fans-boos-over-kaartverkoop-klassieker-te-gek-voor-woorden/",
+    "source": "Ajax1"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "koninklijke familie",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Noorse hof verwijderde logboeken na klacht van Mette-Marit",
+    "url": "https://www.rtl.nl/boulevard/artikel/5671514/noorse-hof-verwijderde-logboeken-na-klacht-van-mette-marit",
+    "source": "RTL.nl"
+   },
+   {
+    "title": "Mette-Marit liet logboeken over het Noorse koningshuis verwijderen",
+    "url": "https://www.story.nl/royalty/mette-marit-logboeken-verwijderen~9982825",
+    "source": "www.story.nl"
+   },
+   {
+    "title": "Verplaatsingen Noors koningshuis uit logboeken gewist na klacht Mette-Marit: mogelijk ook informatie over contact met Epstein",
+    "url": "https://www.hln.be/royalty/verplaatsingen-noors-koningshuis-uit-logboeken-gewist-na-klacht-mette-marit-mogelijk-ook-informatie-over-contact-met-epstein~a7e63e0a/",
+    "source": "HLN"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "omroep zeeland",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Honderden demonstranten lopen lichtjestocht tegen komst kerncentrales Biervliet",
+    "url": "https://nos.nl/artikel/2644755-honderden-demonstranten-lopen-lichtjestocht-tegen-komst-kerncentrales-biervliet",
+    "source": "NOS"
+   },
+   {
+    "title": "Druk protest tegen kerncentrales: 'We laten zien dat er geen draagvlak is'",
+    "url": "https://www.omroepzeeland.nl/nieuws/19043847/druk-protest-tegen-kerncentrales-we-laten-zien-dat-er-geen-draagvlak-is",
+    "source": "Omroep Zeeland"
+   },
+   {
+    "title": "Kabinet kiest Terneuzen voor kerncentrales, nu komen de moeilijkste keuzes nog | Klimaat | NU.nl",
+    "url": "https://www.nu.nl/klimaat/6420073/kabinet-kiest-terneuzen-voor-kerncentrales-nu-komen-de-moeilijkste-keuzes-nog.html",
+    "source": "NU"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "rafael nadal",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Nadal's seventh Roland-Garros title: the 2012 final that ended Monday",
+    "url": "https://en.tennistemple.com/actu/nadals-seventh-roland-garros-title-the-2012-final/X2L3e",
+    "source": "TennisTemple"
+   },
+   {
+    "title": "Kyrgios: \"Alcaraz tiene la mentalidad de Nadal, el talento de Federer y la capacidad de Novak para rendir en los momentos decisivos\"",
+    "url": "https://www.puntodebreak.com/2026/12/19/kyrgios-alcaraz-mentalidad-nadal-talento-federer-capacidad-novak-rendir-momentos",
+    "source": "Punto de Break"
+   },
+   {
+    "title": "Kyrgios desvela qué ha heredado Alcaraz de Nadal, Federer y Djokovic: \"Lo sorprendente es que tiene rasgos de cada uno\"",
+    "url": "https://www.estadiodeportivo.com/tenis/kyrgios-desvela-que-ha-heredado-alcaraz-de-nadal-federer-y-djokovic-lo-sorprendente-es-que-tiene-rasgos-de-cada-uno-20261219-552641.html",
+    "source": "Estadio Deportivo"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "raphael",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Lo de Raphael no es normal: apoteósico concierto en Madrid a sus 83 años para despedir su exitosa gira entre España y América",
+    "url": "https://www.hola.com/actualidad/20261220942056/raphael-concierto-madrid-final-gira-2026/",
+    "source": "HOLA"
+   },
+   {
+    "title": "Raphael vuelve a los escenarios a lo grande tras el susto de salud que interrumpió su gira",
+    "url": "https://www.abc.es/cultura/raphael-vuelve-escenarios-grande-tras-susto-salud-20261220123628-nt.html",
+    "source": "ABC"
+   },
+   {
+    "title": "El gran regreso de Raphael: el cantante vuelve a los escenarios este sábado en Madrid menos de un mes después de su hospitalización",
+    "url": "https://cadenaser.com/nacional/2026/12/19/el-gran-regreso-de-raphael-el-cantante-vuelve-a-los-escenarios-este-sabado-en-madrid-menos-de-un-mes-despues-de-su-hospitalizacion-cadena-ser/",
+    "source": "Cadena SER"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "sylvester stallone",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Sylvester Stallone Is All Smiles as He Poses with His Family on the Red Carpet Ahead of His Honor at Golden Eve",
+    "url": "https://people.com/sylvester-stallone-poses-with-family-red-carpet-golden-eve-12392744",
+    "source": "People.com"
+   },
+   {
+    "title": "Sylvester Stallone Calls Cecil B. Demille Awards 'The Greatest Event' He Could Imagine",
+    "url": "https://menafn.com/1112139880/Sylvester-Stallone-Calls-Cecil-B-Demille-Awards-The-Greatest-Event-He-Could-Imagine",
+    "source": "Mena FN"
+   },
+   {
+    "title": "Sylvester Stallone vowed to 'screw up' Golden Globes honor – 'I'll blow it'",
+    "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/18/golden-globes-sylvester-stallone-melissa-mccarthy-golden-eve/93295638007/",
+    "source": "USA Today"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "vegetación",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Multan a un agricultor de 73 años a pagar más de 35.000 euros por eliminar sin permiso 277 hectáreas de veg...",
+    "url": "https://okdiario.com/economia/multan-agricultor-73-anos-pagar-mas-35-000-euros-eliminar-sin-permiso-277-hectareas-vegetacion-autoctona-mejorar-sus-tierras-21432974",
+    "source": "OkDiario"
+   },
+   {
+    "title": "En 2021, un agricultor de Australia contrató una tala que dañó 40 hectáreas de bosque nativo: tres años después pagó 68.000 euros de multa",
+    "url": "https://radiomitre.cienradios.com/mundo/en-2021-un-agricultor-de-australia-contrato-una-tala-que-dano-40-hectareas-de-bosque-nativo-tres-anos-despues-pago-68000-euros-de-multa/",
+    "source": "Radio Mitre"
+   },
+   {
+    "title": "En 2021 un agricultor de 66 años dañó 40 hectáreas de bosque y dejó sin hábitat a aves, ranas y mamíferos a...",
+    "url": "https://okdiario.com/naturaleza/2021-agricultor-66-anos-dano-40-hectareas-bosque-dejo-sin-habitat-aves-ranas-mamiferos-talar-arboles-extraer-madera-finca-3-anos-despues-tuvo-que-pagar-68-000-mu-21374451",
+    "source": "OkDiario"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "avance la promesa",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Avance semanal de 'La Promesa' del 21 al 25 de diciembre: Leocadia, detenida por el asesinato de Trini",
+    "url": "https://www.rtve.es/play/noticias/20261220/avance-semanal-promesa-21-25-diciembre/17366200.shtml",
+    "source": "RTVE.es"
+   },
+   {
+    "title": "'La promesa', avance del capítulo de hoy viernes 18 de diciembre: Alonso expulsa a Lorenzo de palacio",
+    "url": "https://www.elperiodico.com/es/tele/yotele/20261218/promesa-avance-capitulo-hoy-viernes-18-diciembre-alonso-expulsa-lorenzo-palacio-137626554",
+    "source": "El Periódico"
+   },
+   {
+    "title": "Avance de 'La Promesa', capítulo de hoy, viernes 18 de diciembre: Jacobo propone a Martina casarse en secreto",
+    "url": "https://www.elmundo.es/television/series/2026/12/17/6b2007fd21efa01e598b4596.html",
+    "source": "El Mundo"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "manchester united football club",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Tony Pulis column: 'The mentality for a relegation battle' - what Man Utd need from January signings to keep them up?",
+    "url": "https://www.bbc.com/sport/football/articles/c60md3zxl27do",
+    "source": "BBC"
+   },
+   {
+    "title": "‘1+1 Is Sometimes 10’—Do Mauricio Pochettino’s Numbers Add Up for Man Utd?",
+    "url": "https://www.si.com/soccer/1-1-sometimes-10-mauricio-pochettino-numbers-add-up-man-utd",
+    "source": "Sports Illustrated"
+   },
+   {
+    "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+    "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+    "source": "The Guardian"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "jd",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "url": "https://www.bbc.com/news/articles/c933g3k08dd7o",
+    "source": "BBC"
+   },
+   {
+    "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+    "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+    "source": "The New York Times"
+   },
+   {
+    "title": "Republicans at Turning Point USA's AmericaFest divided on Vance as he lays groundwork for possible presidential run",
+    "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+    "source": "CBS News"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "evacuación",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Formosa: el río Paraguay sigue creciendo y más de 2.000 familias están evacuadas en Clorinda, pero ya no hay alerta por tormentas",
+    "url": "https://www.infobae.com/sociedad/2026/12/19/inundaciones-en-formosa-el-rio-paraguay-supero-los-ocho-metros-y-rige-una-alerta-roja-por-tormentas/",
+    "source": "Infobae"
+   },
+   {
+    "title": "El Fenómeno El Niño azotó a ciudades del norte, que inician operativos de contención de damnificados",
+    "url": "https://www.ambito.com/informacion-general/el-fenomeno-el-nino-azoto-ciudades-del-norte-que-inician-operativos-contencion-damnificados-n6357742",
+    "source": "Ambito"
+   },
+   {
+    "title": "Fuerte crecida del río Paraguay: cerraron el paso fronterizo Clorinda-Puerto José Falcón",
+    "url": "https://radiomitre.cienradios.com/sociedad/fuerte-crecida-del-rio-paraguay-cerraron-el-paso-fronterizo-clorinda-puerto-jose-falcon/",
+    "source": "Radio Mitre"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Families evacuated from their homes by rising floodwaters in Clorinda, Argentina, mirror the displacement and loss of home this family has endured."
+ },
+ {
+  "trend": "spotify camp nou",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Sorprendentes silbidos a Marc Márquez de algunos sectores y aplausos a Puigdemont en el Camp Nou",
+    "url": "https://www.marca.com/futbol/barcelona/2026/12/20/silbidos-marc-marquez-aplausos-puigdemont-camp-nou.html",
+    "source": "MARCA"
+   },
+   {
+    "title": "El Spotify Camp Nou recibe a Carles Puigdemont al son de 'El Cant de la Senyera'",
+    "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26e920e4d4d886498b45a1.html",
+    "source": "El Mundo"
+   },
+   {
+    "title": "Pitos a Marc Márquez en el Camp Nou y gritos de «independencia» en su homenaje",
+    "url": "https://www.eldebate.com/deportes/futbol/la-liga/20261219/pitos-marc-marquez-camp-nou-gritos-independencia-homenaje_493648.html",
+    "source": "El Debate"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bryan zaragoza",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Bryan Zaragoza: \"Disfrutemos de Roberto, que puede quedarnos poco\"",
+    "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261219/1004265037/bryan-zaragoza-disfrutemos-roberto-quedarnos-poco.html",
+    "source": "Mundo Deportivo"
+   },
+   {
+    "title": "“El equipo irá con mucha convicción”",
+    "url": "https://www.rcdespanyol.com/es/noticia/%E2%80%9Cel-equipo-ira-con-mucha-conviccion%E2%80%9D/21198",
+    "source": "RCD Espanyol"
+   },
+   {
+    "title": "Sarabia recupera efectivos, pero todavía tiene una pieza que no ha conseguido activar",
+    "url": "https://www.elnacional.cat/es/deportes/sarabia-recupera-efectivos-pero-todavia-tiene-pieza-no-ha-conseguido-activar_1742181_102.html",
+    "source": "El Nacional.cat"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mattarella",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Il discorso di Mattarella alla Farnesina. E le stoccate (fra le righe) a Meloni e al campo largo",
+    "url": "https://www.ilfoglio.it/%7Bmain_section.full_slug%7D/2026/12/15/video/il-discorso-di-mattarella-alla-farnesina-e-le-stoccate-fra-le-righe-a-meloni-e-al-campo-largo--416720",
+    "source": "Il Foglio"
+   },
+   {
+    "title": "Si chiude alla Borsa di Milano la Conferenza degli ambasciatori d’Italia, focus finale su export e diplomazia finanziaria",
+    "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/12/si-chiude-alla-borsa-di-milano-la-conferenza-degli-ambasciatori-ditalia-focus-finale-su-export-e-diplomazia-finanziaria/",
+    "source": "Ministero degli Affari Esteri e della Cooperazione Internazionale"
+   },
+   {
+    "title": "Tripodi, 'diplomazia, l'innovazione e la finanza sono core business della Farnesina'",
+    "url": "https://www.ansa.it/sito/notizie/mondo/news_dalle_ambasciate/2026/12/18/tripodi-diplomazia-linnovazione-e-la-finanza-sono-core-business-della-farnesina_db38f4ed-04e5-4f96-851c-95de97e76d0d.html",
+    "source": "ANSA"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "gigante femminile oggi",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Gigante Alta Badia, il solito Pinheiro Braathen al comando, alle 13.45 seconda manche - Pettorali seconda manche",
+    "url": "https://www.rainews.it/maratona/2026/12/sci-alpino-coppa-del-mondo-femminile-maschile-val-gardena-discesa-libera-superg-slalom-gigante-speciale-aggiornamenti-diretta-streaming-4e3e007e-86ef-4b41-bb90-8685715486bf.html",
+    "source": "RaiNews"
+   },
+   {
+    "title": "Cancellato anche il gigante femminile a Sankt Moritz, la Coppa si sposta a Courchevel: otto azzurre convocate",
+    "url": "https://www.fisi.org/cancellato-anche-il-gigante-femminile-a-sankt-moritz-diventano-tre-le-gare-da-recuperare-in-calendario/",
+    "source": "FISI | Federazione Italiana Sport Invernali"
+   },
+   {
+    "title": "Il maltempo ferma ancora lo sci: niente gigante donne a St Moritz",
+    "url": "https://www.gazzetta.it/Sport-Invernali/Sci-Alpino/20-12-2026/gigante-st-moritz-cancellato-maltempo.shtml",
+    "source": "La Gazzetta dello Sport"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "barbara d'urso",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Barbara D'Urso lascia Ballando con le Stelle: «Si chiude un cerchio, con Milly ottimo rapporto: la giurata non è il mio ruolo»",
+    "url": "https://www.corriere.it/spettacoli/26_dicembre_20/barbara-d-urso-a-ballando-si-chiude-un-cerchio-con-milly-ottimo-rapporto-ma-lascio-la-giurata-non-e-il-mio-ruolo-9c2d0b22-8fd3-4be2-8610-81ca8d1abxlk.shtml",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "\"Quello del giudice non è mai stato il mio ruolo, si chiude un cerchio. Io e Milly Carlucci abbiamo un ottimo rapporto\": Barbara D'Urso lascia \"Ballando con le Stelle\"",
+    "url": "https://www.ilfattoquotidiano.it/2026/12/20/quello-del-giudice-non-e-mai-stato-il-mio-ruolo-si-chiude-un-cerchio-io-e-milly-carlucci-abbiamo-un-ottimo-rapporto-barbara-durso-lascia-ballando-con-le-stelle/8608441/",
+    "source": "Il Fatto Quotidiano"
+   },
+   {
+    "title": "Barbara D’Urso fuori da Ballando con le stelle (e dalla Rai). Le tappe di una rottura inevitabile",
+    "url": "https://www.quotidiano.net/magazine/barbara-durso-ballando-con-le-stelle-to53shxu",
+    "source": "Quotidiano Nazionale"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "dolomiti bellunesi - pergolettese",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Dolomiti Bellunesi-Pergolettese: dove vedere la partita in TV e streaming, orario Serie C",
+    "url": "https://www.calciomercato.com/notizie/streaming-online-tv-dove-guardare-dolomiti-bellunesi-v-pergolettese/blte72d414e75b2670e",
+    "source": "Calciomercato"
+   },
+   {
+    "title": "Cremaschi senza Stronati e Pavanello, possibile De Marchi dall'inizio",
+    "url": "https://crema-news.it/sport/calcio-pergo-dolomiti-da-scalare",
+    "source": "Crema News"
+   },
+   {
+    "title": "Dolomiti Bellunesi, allo Zugni Tauro per il “lunch time” che chiuderà il 2026",
+    "url": "https://www.newsinquota.it/dolomiti-bellunesi-allo-zugni-tauro-per-il-lunch-time-che-chiudera-il-2026/",
+    "source": "News In Quota"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "potere d'acquisto",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Gli stipendi salgono, il potere d'acquisto no: in cinque anni persi 2.755 euro lordi all'anno",
+    "url": "https://www.corriere.it/economia/lavoro/26_dicembre_20/gli-stipendi-salgono-il-potere-d-acquisto-no-in-cinque-anni-persi-2-755-euro-lordi-all-anno-19f93457-0a1c-4fce-9c6f-d10a3a13cxlk.shtml",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "Salari, sorpresa Italia: il potere d’acquisto supera del 6% quello francese",
+    "url": "https://www.ilsole24ore.com/art/salari-sorpresa-italia-potere-d-acquisto-supera-6percento-quello-francese-AJ9TvCsC",
+    "source": "Il Sole 24 ORE"
+   },
+   {
+    "title": "In quali settori si guadagna di più in Italia",
+    "url": "https://www.ilpost.it/2026/12/14/stipendi-settori-occupati/",
+    "source": "Il Post"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Falling purchasing power makes it harder for families to afford food and care, mirroring the family's hardship."
+ },
+ {
+  "trend": "lavoratore",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Manovra, stipendio su conto non cointestato per tutelare le donne vittime di violenza",
+    "url": "https://www.milanofinanza.it/news/manovra-stipendio-su-conto-non-cointestato-per-tutelare-le-donne-vittime-di-violenza-202612191639571692",
+    "source": "Milano Finanza"
+   },
+   {
+    "title": "Murelli (Lega): «Ok a misure contro violenza economica, mai più stipendi su conti cointestati»",
+    "url": "https://www.ilpiacenza.it/politica/murelli-lega-ok-a-misure-contro-violenza-economica-mai-piu-stipendi-su-conti-cointestati.html",
+    "source": "IlPiacenza"
+   },
+   {
+    "title": "Stipendio su conto cointestato: il datore non potrà più versarlo",
+    "url": "https://www.laleggepertutti.it/859986_stipendio-su-conto-cointestato-il-datore-non-potra-piu-versarlo",
+    "source": "La Legge per tutti"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "cinema",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+    "url": "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark",
+    "source": "Mashable"
+   },
+   {
+    "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
+    "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+    "source": "Engadget"
+   },
+   {
+    "title": "Only one Stateline theater confirmed to show full ‘Avengers: Doomsday’ movie",
+    "url": "https://www.mystateline.com/entertainment-news/avengers-doomsday-infinity-vision-post-credits/",
+    "source": "MyStateline"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "riccardo muti",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Il Concerto di Natale nell'Aula del Senato alla presenza del Presidente della Repubblica",
+    "url": "https://www.rai.it/ufficiostampa/assets/template/us-articolo.html?ssiPath=/articoli/2026/12/Il-Concerto-di-Natale-nellAula-del-Senato-alla-presenza-del-Presidente-della-Repubblica-66540505-4c20-4644-a0ea-654a9f6fb017-ssi.html",
+    "source": "Rai.it"
+   },
+   {
+    "title": "DIRETTA - Concerto di Natale al Senato con Mattarella, c'è anche Kimi Antonelli",
+    "url": "https://www.rainews.it/articoli/2026/12/concerto-di-natale-al-senato-con-sergio-mattarella-kimi-antonelli-e-larissa-iapichino-f15adea4-8231-47a7-8752-d13afac6c309.html",
+    "source": "RaiNews"
+   },
+   {
+    "title": "Al Senato il concerto di Natale con Mattarella. Ospiti speciali Larissa Iapichino e Kimi Antonelli",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/al-senato-il-concerto-di-natale-con-mattarella.-ospiti-speciali-larissa-iapichino-e-kimi_1990796d-8dfc-4148-aad6-0f9e8e74b767.html",
+    "source": "ANSA"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Christmas season, when readers are open to giving to families in need."
+ },
+ {
+  "trend": "stefano gottardi",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "È il segretario della Uil Fp Veneto Stefano Gottardi la vittima dell'incidente sulla tangenziale nord a Verona",
+    "url": "https://www.veronasera.it/cronaca/incidente-stradale/stefano-gottardi-morte-incidente-segretario-uil-fp-veneto-20-dicembre-2026.html",
+    "source": "VeronaSera"
+   },
+   {
+    "title": "Morto in un incidente Stefano Gottardi, segretario generale dell’Uil Fp di Veneto",
+    "url": "https://www.ilfattoquotidiano.it/2026/12/20/stefano-gottardi-uil-fpl-verona-incidente-notizie/8608496/",
+    "source": "Il Fatto Quotidiano"
+   },
+   {
+    "title": "Auto esce di strada e s'incastra nel guardrail: muore il sindacalista Gottardi. Ferita e già dimessa la moglie",
+    "url": "https://www.larena.it/territorio-veronese/citta/auto-esce-di-strada-e-s-incastra-nel-guard-rail-un-morto-e-un-ferito-1.13217632",
+    "source": "L'Arena"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mastantuono",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Fiorentina, Njie non è grave: col Bologna vuole un posto da titolare",
+    "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/19-153399873/fiorentina_njie_non_grave_col_bologna_vuole_un_posto_da_titolare",
+    "source": "Corriere dello Sport"
+   },
+   {
+    "title": "Fiorentina: prova del nove contro il Bologna. Vanoli recupera Njie. E pensa di lasciare Mastantuono in panca. Formazioni",
+    "url": "https://www.firenzepost.it/2026/12/20/fiorentina-prova-del-nove-contro-il-bologna-vanoli-recupera-njie-e-pensa-di-lasciare-mastantuono-in-panca-formazioni/",
+    "source": "Firenze Post"
+   },
+   {
+    "title": "NEWS - Bastoni, Perri, Bernardeschi, Raspadori, Taylor, Mina, Calha, Anguissa, Zielinski e forfait Zapata",
+    "url": "https://www.sosfanta.com/news/news-bastoni-perri-bernardeschi-raspadori-taylor-mina-calha-anguissa-zielinski-e-forfait-zapata/",
+    "source": "SOS Fanta"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "jimmy thelin",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Fotboll: Uppgifter: AIK vill ha Jimmy Thelin – Liverapportering: Allsvenskan 2026",
+    "url": "https://www.svt.se/sport/fotboll/liverapportering-allsvenskan-2026?inlagg=3342b30971e21e554bdb66e10c6237eb",
+    "source": "SVT Nyheter"
+   },
+   {
+    "title": "På väg att lämna – detaljer från flytt",
+    "url": "https://www.expressen.se/sport/fotboll/allsvenskan/abdihakim-ali-detaljer-fran-en-flytt-till-sparta-rotterdam/",
+    "source": "Expressen"
+   },
+   {
+    "title": "Uppgifter: Abdihakim Ali på väg till Eredivisie",
+    "url": "https://www.fotbollskanalen.se/bloggar/sillybloggen/uppgifter-abdihakim-ali-pa-vag-till-sparta-rotterdam",
+    "source": "Fotbollskanalen"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "daniel wäjersten",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Talangen till Sverige: ”Jag är väldigt glad”",
+    "url": "https://www.aftonbladet.se/sportbladet/trav365/a/pMpl3V/supertalangen-menza-till-sverige-ska-tranas-av-daniel-wajersten",
+    "source": "Aftonbladet"
+   },
+   {
+    "title": "Danska superstjärnan till Wäjersten",
+    "url": "https://travnet.se/danska-superstjarnan-till-wajersten/",
+    "source": "Travnet"
+   },
+   {
+    "title": "Daniel Wäjersten tar över danska segermaskinen",
+    "url": "https://www.expressen.se/sport/trav/daniel-wajersten-tar-over-danska-segermaskinen/",
+    "source": "Expressen"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "oliver solberg",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Oliver och Chloès stora satsning: ”Ni är de första som får veta”",
+    "url": "https://www.vf.se/sport/oliver-och-chloes-stora-satsning-ni-ar-de-forsta-som-far-veta/",
+    "source": "Värmlands Folkblad"
+   },
+   {
+    "title": "Duplantis utröstad i Jerringpriset – slutar på plats 10",
+    "url": "https://www.aftonbladet.se/sportbladet/a/Xo64vr/armand-duplantis-bortrostad-i-jerringpriset-2026",
+    "source": "Aftonbladet"
+   },
+   {
+    "title": "Finalisterna klara – Frida och Ebba vidare",
+    "url": "https://www.tidningenangermanland.se/solleftea/finalisterna-klara-frida-och-ebba-vidare/",
+    "source": "Tidningen Ångermanland"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nerikes allehanda",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "QUIZ: Sant eller falskt? Hur allmänbildad är du?",
+    "url": "https://www.na.se/noje/sant-eller-falskt-hur-allmanbildad-ar-du/",
+    "source": "Nerikes Allehanda"
+   },
+   {
+    "title": "Ex-ordföranden om Kif-kraschen: ”Inget ansvar”",
+    "url": "https://www.na.se/sport/ex-ordforanden-om-kif-kraschen-inget-ansvar/",
+    "source": "Nerikes Allehanda"
+   },
+   {
+    "title": "DEBATT: 80 kronor per portion – vilka kan erbjuda det?",
+    "url": "https://www.na.se/opinion/debatt/80-kronor-per-portion-vilka-kan-erbjuda-det/",
+    "source": "Nerikes Allehanda"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ole-kristian tollefsen",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "Samlade familjen vid bordet – då grät alla",
+    "url": "https://www.aftonbladet.se/sportbladet/hockey/a/4EzEwg/ole-kristian-tollefsen-jag-trodde-att-huvudet-skulle-explodera-farjestad",
+    "source": "Aftonbladet"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fick alla tänder utdragna dog",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "Fick alla tänder utdragna samtidigt – dog",
+    "url": "https://www.sydsvenskan.se/varlden/fick-alla-tander-utdragna-samtidigt-dog/",
+    "source": "Sydsvenskan"
+   },
+   {
+    "title": "Fick alla tänder utdragna samtidigt – dog",
+    "url": "https://www.aftonbladet.se/nyheter/a/dJmjEo/fick-alla-tander-utdragna-samtidigt-dog",
+    "source": "Aftonbladet"
+   },
+   {
+    "title": "Fick alla tänder utdragna samtidigt – dog",
+    "url": "https://www.tv4.se/just-nu/2gin3PqSp3yVhbvaDdzxhX/fick-alla-tander-utdragna-samtidigt-dog",
+    "source": "TV4 Nyheterna"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "dagens etc",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [
+   {
+    "title": "Här är tio dyraste fastighetsaffärerna i vårt område",
+    "url": "https://www.bohuslaningen.se/nyheter/har-ar-tio-dyraste-fastighetsaffarerna-i-vart-omrade.927bdb20-3b38-5c44-931f-b1b31dc60926",
+    "source": "Bohusläningen"
+   },
+   {
+    "title": "Lyxlistan: De köpte årets dyraste hus",
+    "url": "https://www.etc.se/story/lyxlista-de-koepte-aarets-dyraste-lyxhus-i-sverige",
+    "source": "ETC.se"
+   },
+   {
+    "title": "Ledare: Peter Wolodarski: Sverige låter Google sluka Indalsälven mitt i energikrisen",
+    "url": "https://www.dn.se/ledare/peter-wolodarski-sverige-later-google-sluka-indalsalven-mitt-i-energikrisen/",
+    "source": "Dagens Nyheter"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "antti niemi dödsorsak",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:40:00 -0800",
+  "news": [
+   {
+    "title": "Antti Niemi död – tidigare NHL-målvakten blev 43 år",
+    "url": "https://www.aftonbladet.se/sportbladet/hockey/a/3B6oav/antti-niemi-dod-tidigare-nhl-malvakten-blev-43-ar",
+    "source": "Aftonbladet"
+   },
+   {
+    "title": "Sorg i hockeyfinland – 43-årige målvakten död",
+    "url": "https://www.sverigesradio.se/artikel/sorg-i-hockeyfinland-43-arige-malvakten-dod",
+    "source": "Sveriges Radio"
+   },
+   {
+    "title": "Finsk hockeymålvakt död – blev 43 år",
+    "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81351",
+    "source": "Svenska Dagbladet"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "storslalom",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "news": [
+   {
+    "title": "Tävlingen inställd – igen",
+    "url": "https://www.aftonbladet.se/sportbladet/a/GMM0nV/kort-om-sport?pinnedEntry=1513521",
+    "source": "Aftonbladet"
+   },
+   {
+    "title": "Märkliga bilder i tv på svensken",
+    "url": "https://www.expressen.se/sport/alpint/snokaos-staller-in-damernas-storslalom-i-schweiz/",
+    "source": "Expressen"
+   },
+   {
+    "title": "Snökaos ställer in damernas storslalom i Schweiz",
+    "url": "https://www.tv4.se/just-nu/7n0PdXKRaGHhIsreUai00d/snokaos-staller-in-damernas-storslalom-i-schweiz",
+    "source": "TV4 Nyheterna"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "folkhälsomyndigheten",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 02:20:00 -0800",
+  "news": [
+   {
+    "title": "Skippa handspriten: Här är tricket för att inte bli sjuk i jul",
+    "url": "https://www.sverigesradio.se/artikel/skippa-handsprit-tricket-for-att-inte-bli-sjuk-i-jul",
+    "source": "Sveriges Radio"
+   },
+   {
+    "title": "Vinterkräksjukan är här – det bör du tänka på",
+    "url": "https://www.kkuriren.se/nyheter/sormland/artikel/sasongen-for-vinterkraksjukan-har-startat/l7856zwj",
+    "source": "Katrineholms-Kuriren"
+   },
+   {
+    "title": "Smittorna ökar – vinterkräksjukan är här",
+    "url": "https://tv.aftonbladet.se/video/412608/vinterkraksjukan-ar-har",
+    "source": "Aftonbladet TV"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Winter illness spreads fastest where clean water and hygiene are scarce, as in the family's tent in Gaza this winter."
+ },
+ {
+  "trend": "boligmarked",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Historisk lavt nivå: - Kan gi en prisrekyl",
+    "url": "https://borsen.dagbladet.no/nyheter/historisk-lavt-niva-kan-gi-en-prisrekyl/85560103",
+    "source": "Børsen.no"
+   },
+   {
+    "title": "Traff blink om Oslo-prisene: Spår nytt boligsjokk",
+    "url": "https://www.finansavisen.no/bolig/2026/12/20/8404814/traff-blink-om-oslo-prisene-spar-nytt-boligsjokk",
+    "source": "Finansavisen"
+   },
+   {
+    "title": "Har endret syn på Oslos boligmarked: – Nå tror jeg det tar seg opp",
+    "url": "https://www.ao.no/eiendomsmegler-mener-det-er-vanskeligst-a-selge-bolig-i-oslo-vest/s/80-128-118950",
+    "source": "Avisa Oslo"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "innbrudd",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Innbrudd hos bedrift: – Det er ubehagelig og frustrerende",
+    "url": "https://www.adressa.no/nyheter/trondelag/i/vkO8oV/rykker-ut-til-melding-om-innbrudd",
+    "source": "adressa.no"
+   },
+   {
+    "title": "Innbrudd på Orkanger",
+    "url": "https://www.avisa-st.no/nyheter/n/1v7yaX/innbrudd-paa-orkanger",
+    "source": "avisa-st.no"
+   },
+   {
+    "title": "Rykker ut til innbrudd: – Safe brutt opp",
+    "url": "https://www.adressa.no/nyhetsstudio/i/vkO8oV/rykker-ut-til-melding-om-innbrudd",
+    "source": "adressa.no"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "antti niemi",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Antti Niemi on kuollut",
+    "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+    "source": "Iltalehti"
+   },
+   {
+    "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
+    "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+    "source": "Kiekko-Vantaa"
+   },
+   {
+    "title": "Antti Niemi on kuollut – seuralta tunteikas viesti",
+    "url": "https://www.is.fi/nhl/art-2000012492027.html",
+    "source": "Ilta-Sanomat"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "astrid øyre slind",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "Her bryter hun: – Livredd for at det skal bli dårlig igjen",
+    "url": "https://www.adressa.no/sport/i/yz7Gor/slind-broet-burde-ikke-gaatt",
+    "source": "adressa.no"
+   },
+   {
+    "title": "Slind brøt med akillessmerter: –⁠ Det er for tidlig",
+    "url": "https://www.vg.no/sport/i/Br3mpG/astrid-oeyre-slind-maatte-bryte-20-kilometeren-i-granaasen",
+    "source": "VG"
+   },
+   {
+    "title": "Ledet med 15 sekunder – så forsvant Slind ut av løypa",
+    "url": "https://www.langrenn.com/langrenn-allround/drama-for-astrid-oyre-slind-i-trondheim/",
+    "source": "Langrenn.com"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "calle halfvarsson",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [
+   {
+    "title": "Mareritt for Halfvarsson – Tour-håpet kraftig svekket",
+    "url": "https://www.folkebladet.no/norgeogverden/n/xJ45ER/mareritt-for-halfvarsson-tour-haapet-kraftig-svekket",
+    "source": "folkebladet.no"
+   },
+   {
+    "title": "Tildheim Andersen med knockout i Skandinavisk Cup: – Dæven for et comeback!",
+    "url": "https://www.langrenn.com/langrenn-allround/iver-tildheim-andersen-med-knockout-i-skandinavisk-cup-jeg-er-ikke-fornoyd/",
+    "source": "Langrenn.com"
+   },
+   {
+    "title": "Selvkritisk Tildheim Andersen etter Granåsen-seier: – Hadde ikke holdt til topp 100 i verdenscupen",
+    "url": "https://www.gauldalsposten.no/norgeogverden/n/JnE7LX/selvkritisk-tildheim-andersen-etter-granaasen-seier-hadde-ikke-holdt-til-topp-100-i-verdenscupen",
+    "source": "gauldalsposten.no"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "trondheim lufthavn værnes",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 02:40:00 -0800",
+  "news": [
+   {
+    "title": "Fikk trøbbel da det skulle lande på Værnes. Dette var problemet",
+    "url": "https://www.adressa.no/nyheter/trondelag/i/M51drR/flyet-erklaerte-noedsituasjon-naa-har-havarikommisjonen-undersoekt-hendelsen",
+    "source": "adressa.no"
+   },
+   {
+    "title": "Halvannen time med drama – så snudde lykken",
+    "url": "https://www.abcnyheter.no/nyheter/wideroe-pilotene-hadde-gjort-over-20-forsok-sa-provde-styrmannen-en-siste-gang/1767903",
+    "source": "ABC Nyheter"
+   },
+   {
+    "title": "Nødlanding, Trondheim lufthavn Værnes | Måtte nødlande på Værnes: Har avgitt rapport",
+    "url": "https://www.t-a.no/matte-nodlande-pa-varnes-har-avgitt-rapport/s/80-116-72484",
+    "source": "Trønder-Avisa"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "oljefondet",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "news": [
+   {
+    "title": "Ny skatt kan ramme Oljefondet",
+    "url": "https://www.finansavisen.no/finans/2026/12/20/8405047/ny-skatt-ramme-oljefondet",
+    "source": "Finansavisen"
+   },
+   {
+    "title": "Etikkrådet sabler ned nye forslag for Oljefondet: – Skaper nye problemer (+)",
+    "url": "https://www.dn.no/politikk/etikkradet/oljefondet/norges-bank/etikkradet-sabler-ned-nye-forslag-for-oljefondet-skaper-nye-problemer/2-1-2091152",
+    "source": "Dagens Næringsliv | DN"
+   },
+   {
+    "title": "Etikkrådet med krass kritikk: Frykter økt politisk press",
+    "url": "https://e24.no/boers-og-finans/i/JnE6J4/etikkraadet-med-krass-kritikk-frykter-oekt-politisk-press",
+    "source": "E24"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "gård",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "news": [
+   {
+    "title": "Eiendomsoverdragelser, Landbruk | Betalte 16,25 millioner for gard til en av døtrene",
+    "url": "https://www.oa.no/betalte-16-25-millioner-for-gard-til-en-av-dotrene/s/80-35-81983",
+    "source": "Oppland Arbeiderblad"
+   },
+   {
+    "title": "(+) Driv gard og butikk side om side: – Mykje jobb, men verdt det",
+    "url": "https://www.setesdolen.no/nytt/i/1v7jkQ/driv-gard-og-butikk-side-om-side-mykje-jobb-men-verdt-det",
+    "source": "setesdolen.no"
+   },
+   {
+    "title": "Eiendom, Gård | Erik svarte ja på flekken da han fikk tilbud om drømmegården",
+    "url": "https://www.nationen.no/erik-svarte-ja-pa-flekken-da-han-fikk-tilbud-om-drommegarden/f/80-148-101372",
+    "source": "Nationen"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "kommune",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:20:00 -0800",
+  "news": [
+   {
+    "title": "Nok en gang ber politikerne kommunen om å håndheve boplikten",
+    "url": "https://www.retten.no/nok-en-gang-ber-politikerne-kommunen-om-a-handheve-boplikten/s/80-44-45823",
+    "source": "Arbeidets Rett"
+   },
+   {
+    "title": "I 2032 kan dette bli Norges første kommune der flertallet har innvandrer­bakgrunn",
+    "url": "https://www.vg.no/nyheter/i/z0g9gK/i-2032-kan-dette-bli-norges-foerste-kommune-der-flertallet-har-innvandrerbakgrunn",
+    "source": "VG"
+   },
+   {
+    "title": "Badstuene ble stengt av kommunen. Så oppdaget han hvem som hadde klaget.",
+    "url": "https://www.ba.no/badstuene-ble-stengt-av-kommunen-sa-oppdaget-han-hvem-som-hadde-klaget/s/80-8-145255",
+    "source": "Bergensavisen"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "فيورنتينا ضد بولونيا",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "ما القنوات الناقلة لمباراة فيورنتينا وبولونيا في الدوري الإيطالي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%A7-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%81%D9%8A%D9%88%D8%B1%D9%86%D8%AA%D9%8A%D9%86%D8%A7-%D9%88%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D9%8A%D8%B7%D8%A7%D9%84%D9%8A-2026-2027-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B4%D8%A7%D9%87%D8%AF%D9%87%D8%A7-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A7%D9%95%D9%86%D8%AA%D8%B1%D9%86%D8%AA/blt1c37e8834dbf8304",
+    "source": "Kooora"
+   },
+   {
+    "title": "تشكيلة مباراة فيورنتينا وبولونيا | الدوري الإيطالي · 20 ديسمبر 2026",
+    "url": "https://www.ysscores.com/ar/lineup/5749793/ACF-Fiorentina-vs-Bologna-FC-1909",
+    "source": "YSscores"
+   },
+   {
+    "title": "احتمالات فيورنتينا ضد بولونيا: 1X2 (2.25 / 3.29 / 3.08) وهانديكاب آسيوي وأكثر/أقل | الدوري الإيطالي",
+    "url": "https://m.dongqiudi.com/ar/odds/54470985",
+    "source": "懂球帝"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "tnt katropa vs road warriors",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Chot left to rue uncharacteristic TNT mistakes in Game 2 letdown",
+    "url": "https://www.spin.ph/basketball/pba/worried-chot-keeping-a-positive-mindset-despite-tnt-down-a793-20261218-bsc",
+    "source": "SPIN.ph"
+   },
+   {
+    "title": "PBA Governors' Cup Finals: How Robert Bolick helped Deonte Burton to unlock TNT in Game 2",
+    "url": "https://www.espn.ph/basketball/pba/story/_/id/50821983/pba-governors-cup-finals-road-warriors-tnt-game-2",
+    "source": "ESPN Philippines"
+   },
+   {
+    "title": "LIVE: 2026 PBA Governors’ Cup Finals Game 3 – TNT vs NLEX",
+    "url": "https://sports.inquirer.net/712279/live-2026-pba-governors-cup-finals-game-3-tnt-vs-nlex",
+    "source": "Inquirer.net"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "جوزيف عازار",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "وفاة جوزيف عازار أحد رموز المسرح الغنائي اللبناني",
+    "url": "https://www.alarabiya.net/culture-and-art/2026/12/20/%D9%88%D9%81%D8%A7%D8%A9-%D8%AC%D9%88%D8%B2%D9%8A%D9%81-%D8%B9%D8%A7%D8%B2%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AF-%D8%B1%D9%85%D9%88%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A",
+    "source": "العربية"
+   },
+   {
+    "title": "جوزف عازار... يرحل الصوت وتبقى البلاد التي غنّاها",
+    "url": "https://www.annahar.com/lifestyle/arts/376826/%D8%AC%D9%88%D8%B2%D9%81-%D8%B9%D8%A7%D8%B2%D8%A7%D8%B1-%D9%8A%D8%B1%D8%AD%D9%84-%D8%A7%D9%84%D8%B5%D9%88%D8%AA-%D9%88%D8%AA%D8%A8%D9%82%D9%89-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D9%8A-%D8%BA%D9%86%D8%A7%D9%87%D8%A7",
+    "source": "annahar.com"
+   },
+   {
+    "title": "لبنان يودّع جوزيف عازار.. هذه تفاصيل الجنازة ومواعيد التعازي",
+    "url": "https://elfann.com/arab-celebrities/1431283/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%8A%D9%88%D8%AF%D9%91%D8%B9-%D8%AC%D9%88%D8%B2%D9%8A%D9%81-%D8%B9%D8%A7%D8%B2%D8%A7%D8%B1-%D9%87%D8%B0%D9%87-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9-%D9%88%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF",
+    "source": "Elfann"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bigg boss 20 winner",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Bigg Boss 20 winner is Qazi Touqeer, reveals SCREEN poll",
+    "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-qazi-touqeer-says-screen-poll-11011567/",
+    "source": "The Indian Express"
+   },
+   {
+    "title": "Bigg Boss 20 finale: Kanika Mann joins finalist Gullu for a special performance",
+    "url": "https://www.aninews.in/news/entertainment/bollywood/bigg-boss-20-finale-kanika-mann-joins-finalist-gullu-for-a-special-performance16020261220172042/",
+    "source": "ANI News"
+   },
+   {
+    "title": "QUICK TAKE | Bigg Boss 20: Meet the Top 5 Finalists Fighting for the Trophy",
+    "url": "https://openthemagazine.com/entertainment/quick-take-bigg-boss-20-meet-the-top-5-finalists-fighting-for-the-trophy",
+    "source": "Open Magazine"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fiorentina vs bologna",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+    "source": "Sports Mole"
+   },
+   {
+    "title": "Fiorentina: the derby, the break, then Lazio and Milan, what comes next",
+    "url": "https://onefootball.com/en/news/fiorentina-the-derby-the-break-then-lazio-and-milan-what-comes-next-43995288",
+    "source": "OneFootball"
+   },
+   {
+    "title": "Ndour to the bench against Bologna; Ranieri and João Mário return",
+    "url": "https://www.tufutbolero.com/en/news/ndour-to-the-bench-against-bologna-ranieri-and-joao-mario-03c3d1",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "klasemen arema fc vs persib bandung",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "Hasil Babak Pertama Arema FC vs Persib 2-2: Maung Tak Sepele! Menalo dan Balsa Balas dua Gol Careca, Adam Alis Masuk Gantikan Loncar!",
+    "url": "https://afu.id/olahraga/hasil-babak-pertama-arema-fc-vs-persib-22-maung-tak-sepele-menalo-dan-balsa-balas-dua-gol-careca-adam-alis-masuk-gantikan-loncar",
+    "source": "AFU.id"
+   },
+   {
+    "title": "Maung Bandung Berhasil Menenggelamkan Singo Edan di Stadion Kanjuruhan",
+    "url": "https://www.tintahijau.com/olahraga/maung-bandung-berhasil-menenggelamkan-singo-edan-di-stadion-kanjuruhan/",
+    "source": "TINTAHIJAU.com"
+   },
+   {
+    "title": "Peralta dan Sandy Walsh Kembali Jadi Starter, Persib Turun dengan Mode Full Team",
+    "url": "https://jabar.tribunnews.com/superball/1193112/peralta-dan-sandy-walsh-kembali-jadi-starter-persib-turun-dengan-mode-full-team",
+    "source": "Tribunjabar.id"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "طائرة مقاتلة",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "لقد فاجأني المسؤول التركي الكبير: بعد 5 سنوات لن نكون بحاجة إلى \"إف-35\".. لماذا؟",
+    "url": "https://www.aljazeera.net/opinions/2026/12/20/%D9%84%D9%82%D8%AF-%D9%81%D8%A7%D8%AC%D8%A3%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D8%A8%D8%B9%D8%AF-5",
+    "source": "الجزيرة نت"
+   },
+   {
+    "title": "تركيا تتجه للتخلص من \"إس 400\" الروسية تمهيدا لإنهاء أزمتها مع واشنطن",
+    "url": "https://arabi21.com/story/1809756/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%84%D8%AA%D8%AE%D9%84%D8%B5-%D9%85%D9%86-%D8%A5%D8%B3-400-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D8%A7-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A3%D8%B2%D9%85%D8%AA%D9%87%D8%A7-%D9%85%D8%B9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86",
+    "source": "عربي21"
+   },
+   {
+    "title": "تركيا: تكهنات حول إعادة «إس 400» إلى روسيا أو نقلها إلى الهند",
+    "url": "https://aawsat.com/%D8%B4%D8%A4%D9%88%D9%86-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/5353867-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D9%83%D9%87%D9%86%D8%A7%D8%AA-%D8%AD%D9%88%D9%84-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A5%D8%B3-400-%D8%A5%D9%84%D9%89-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A3%D9%88-%D9%86%D9%82%D9%84%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%87%D9%86%D8%AF",
+    "source": "الشرق الأوسط"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "عاجل",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 03:00:00 -0800",
+  "news": [
+   {
+    "title": "السعودية تطلق مبادرة لتوزيع 1.3 مليون وجبة إفطار رمضانية في 26 دولة",
+    "url": "https://www.alarabiya.net/saudi-today/2026/12/20/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-13-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%88%D8%AC%D8%A8%D8%A9-%D8%A7%D9%81%D8%B7%D8%A7%D8%B1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-26-%D8%AF%D9%88%D9%84%D8%A9",
+    "source": "العربية"
+   },
+   {
+    "title": "الربيعة يدشّن مبادرة إطعام «6» الرمضانية لتوزيع السلال الغذائية في 26 دولة",
+    "url": "https://sabq.org/article/pgof86k",
+    "source": "صحيفة سبق الإلكترونية"
+   },
+   {
+    "title": "السعودية تطلق «إطعام 6» في 26 دولة",
+    "url": "https://www.okaz.com.sa/local/na/2281648",
+    "source": "عكاظ"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Ramadan giving and food aid: a Saudi initiative distributing iftar meals and food baskets to families in 26 countries, which a reader searching for Ramadan charity could connect to this family's hunge"
+ },
+ {
+  "trend": "مجلس الضمان الصحي",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:10:00 -0800",
+  "news": [
+   {
+    "title": "«الضمان الصحي» يلزم 600 منشأة بتوفير التغطية الصحية للعاملين وأسرهم",
+    "url": "https://www.okaz.com.sa/local/na/2281598",
+    "source": "عكاظ"
+   },
+   {
+    "title": "الضمان الصحي يصدر قرارات بحق 600 منشأة لعدم توفير التغطية الصحية",
+    "url": "https://sabq.org/article/g7i3lro",
+    "source": "صحيفة سبق الإلكترونية"
+   },
+   {
+    "title": "«الضمان الصحي»: قرارات بحق 600 شركة ومؤسسة خلال الربع «2 و 3 و 4» لعام 2026",
+    "url": "https://ajel.sa/local/ra58v6jaj",
+    "source": "صحيفة عاجل"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "أولي واتكينز",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:10:00 -0800",
+  "news": [
+   {
+    "title": "الهلال يتمسك بواتكينز وسط اهتمام 4 أندية إنجليزية",
+    "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5354817-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%AA%D9%85%D8%B3%D9%83-%D8%A8%D9%88%D8%A7%D8%AA%D9%83%D9%8A%D9%86%D8%B2-%D9%88%D8%B3%D8%B7-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85-4-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9",
+    "source": "الشرق الأوسط"
+   },
+   {
+    "title": "بقيادة أرسنال ومانشستر يونايتد.. سامرفيل يُعيد واتكينز إلى أحلام البريميرليج",
+    "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%94%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%88%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF--%D8%B3%D8%A7%D9%85%D8%B1%D9%81%D9%8A%D9%84-%D9%8A%D9%8F%D8%B9%D9%8A%D8%AF-%D9%88%D8%A7%D8%AA%D9%83%D9%8A%D9%86%D8%B2-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%94%D8%AD%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%AC/blta9e16142629a32a7",
+    "source": "Kooora"
+   },
+   {
+    "title": "الشائعات تحاصر نجوم الدوري السعودي فـي شتاء 2027",
+    "url": "https://akhbar-alkhaleej.com/news/article/1461745",
+    "source": "أخبار الخليج"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "charlton vs arsenal",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Preview: Charlton Athletic v Arsenal Women",
+    "url": "https://www.arsenal.com/news/preview-charlton-athletic-v-arsenal-women-a4fvH0D8j94K",
+    "source": "Arsenal.com"
+   },
+   {
+    "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Charlton vs Arsenal: WSL preview, predictions, team news and TV info",
+    "url": "https://paininthearsenal.com/charlton-vs-arsenal-wsl-preview-predictions-team-news-and-tv-info",
+    "source": "Pain in the Arsenal"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "police",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+    "source": "BBC"
+   },
+   {
+    "title": "Dozens injured at Israel’s biggest protest yet against new government",
+    "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets",
+    "url": "https://www.cnn.com/2026/12/19/middleeast/netanyahu-supporter-protest-israel-latam-intl",
+    "source": "CNN"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "sc delhi vs churchill brothers",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Stubborn Delhi Eye First Home Win Against The Red Machines",
+    "url": "https://www.indiansuperleague.com/news/stubborn-delhi-eye-first-home-win-against-the-red-machines",
+    "source": "Indian Super League | Official Website"
+   },
+   {
+    "title": "Churchill capable of top six finish: Dimitriou",
+    "url": "https://timesofindia.indiatimes.com/city/goa/churchill-capable-of-top-six-finish-dimitriou/articleshow/136861255.cms",
+    "source": "The Times of India"
+   },
+   {
+    "title": "ISL 2026/27: SC Delhi eye maiden home win against Churchill Brothers",
+    "url": "https://www.thehansindia.com/sports/isl-202627-sc-delhi-eye-maiden-home-win-against-churchill-brothers-1153476",
+    "source": "The Hans India"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "abu dhabi",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Abu Dhabi's Natural History Museum unveils 'Dune' exhibition with original film props",
+    "url": "https://www.khaleejtimes.com/uae/abu-dhabi-natural-history-museum-dune-exhibition-props",
+    "source": "Khaleej Times"
+   },
+   {
+    "title": "Etihad Rail transforms passenger train into sandworm ahead of Dune: Part Three release",
+    "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+    "source": "Dezeen"
+   },
+   {
+    "title": "Natural History Museum Abu Dhabi unveils Dune-inspired Exhibition, bridging fiction and desert specimens",
+    "url": "https://gulfnews.com/uae/abu-dhabi/natural-history-museum-abu-dhabi-unveils-dune-inspired-exhibition-bridging-fiction-and-desert-specimens-1.500789623",
+    "source": "Gulf News"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fiorentina vs bologna",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+    "source": "Sports Mole"
+   },
+   {
+    "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+    "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070",
+    "source": "OneFootball"
+   },
+   {
+    "title": "Ndour to the bench against Bologna; Ranieri and João Mário return",
+    "url": "https://www.tufutbolero.com/en/news/ndour-to-the-bench-against-bologna-ranieri-and-joao-mario-03c3d1",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "united arab emirates national cricket team vs namibia national cricket team standings",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - Namibia vs UAE - Italy vs Jersey - 20th December 2026",
+    "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-namibia-vs-uae-italy-vs-jersey-20th-december-2026/114893.htm",
+    "source": "Cricket World"
+   },
+   {
+    "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+    "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011521/icc-cricket-world-cup-qualifier-play-off-1",
+    "source": "Cricketnmore"
+   },
+   {
+    "title": "Namibia vs UAE Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
+    "url": "https://www.thestatszone.com/namibia-vs-uae-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-251508",
+    "source": "The Stats Zone"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "കെ. മുരളീധരന്",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "ശബരിമലയിലെ തിരക്ക്: പൊലീസിനും ദേവസ്വം ബോർഡിനും വീഴ്ചയെന്ന് കമ്മിഷണറുടെ റിപ്പോർട്ട്",
+    "url": "https://www.manoramaonline.com/news/latest-news/2026/12/20/sabarimala-crowd-surge-special-commissioner-report-points-to-major-lapses-by-police-and-devaswom-board.html",
+    "source": "Manorama Online"
+   },
+   {
+    "title": "'ഭരിക്കാൻ അറിയാത്തവർ ഭരിക്കുന്നു; അയ്യപ്പഭക്തന്മാരോട് നമുക്ക് മാപ്പ് ചോദിക്കാം'; രൂക്ഷവിമർശനവുമായി എഎ റഹീം",
+    "url": "https://www.manoramanews.com/kerala/latest/2026/12/20/aa-rahim-slams-kerala-govt-over-sabarimala-crowd-crisis.html",
+    "source": "Manorama News"
+   },
+   {
+    "title": "'ശബരിമലയിൽ നിന്ന് വരുന്ന വാർത്തകൾ ഞെട്ടിക്കുന്നത്', സർക്കാരിനെതിരെ പിണറായി വിജയൻ",
+    "url": "https://malayalam.oneindia.com/news/kerala/the-news-coming-from-sabarimala-is-shocking-pinarayi-vijayan-slams-the-udf-government-607689.html",
+    "source": "Oneindia Malayalam"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "भारतीय क्रिकेट टीम",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [
+   {
+    "title": "Kamlesh Jain Farewell: टीम इंडिया से इस शख्स की विदाई... 4 साल तक निभाया साथ, शेयर किया भावुक पोस्ट",
+    "url": "https://www.aajtak.in/sports/cricket/story/team-india-physio-kamlesh-jain-ends-bcci-tenure-with-emotional-post-after-ind-vs-sl-3rd-odi-kkr-return-likely-tspoa-dskc-2726580-2026-12-20",
+    "source": "AajTak"
+   },
+   {
+    "title": "3 ICC ट्रॉफी जीतने वाले अहम सदस्य की टीम इंडिया से विदाई, शेयर किया इमोशनल पोस्ट",
+    "url": "https://www.abplive.com/sports/cricket/physio-kamlesh-jain-leaves-emotional-message-ends-tenure-with-bcci-after-four-half-years-3229589",
+    "source": "ABP News"
+   },
+   {
+    "title": "गौतम गंभीर के साथी फिजियो कमलेश जैन की टीम इंडिया से हुई विदाई, BCCI से खत्म हुआ कॉन्ट्रैक्ट; वीडियो",
+    "url": "https://www.livehindustan.com/cricket/gautam-gambhir-trusted-aide-physio-kamlesh-jain-parts-ways-with-team-india-as-bcci-contract-ends-201797766502665.html",
+    "source": "Hindustan"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "وزارة التربية الوطنية",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 02:10:00 -0800",
+  "news": [],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "uae traffic regulations 2027",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:00:00 -0800",
+  "news": [
+   {
+    "title": "UAE traffic rules 2027: Six places where motorists must not stop their vehicles",
+    "url": "https://gulfnews.com/uae/transport/uae-traffic-rules-2027-six-places-where-motorists-must-not-stop-their-vehicles-1.500790252",
+    "source": "Gulf News"
+   },
+   {
+    "title": "Ten new UAE laws in 2027 that everybody should know about",
+    "url": "https://www.thenationalnews.com/news/uae/2026/12/18/ten-new-uae-laws-in-2027-that-everybody-should-know-about/",
+    "source": "The National"
+   },
+   {
+    "title": "Dubai to scrap 20kmph speed limit buffer on roads from March 1, 2027",
+    "url": "https://www.khaleejtimes.com/uae/dubai-20kmph-speed-limit-buffer-to-be-scrapped-march-1-2027",
+    "source": "Khaleej Times"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "صحة",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 00:30:00 -0800",
+  "news": [
+   {
+    "title": "«الصحة» تدعو مقدمي الخدمات الطبية بالقطاع الخاص إلى التسجيل على منصة «سلامتك»",
+    "url": "https://www.almasryalyoum.com/news/details/4442647",
+    "source": "المصري اليوم"
+   },
+   {
+    "title": "مصدر بالصحة: إطلاق مشروع سلامتك لتقديم خدمات طبية بأسعار مخفضة في المستشفيات خلال 2027",
+    "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=14122026&id=f1eae01d-f055-4ed3-ae70-05b7af7e9fa0",
+    "source": "بوابة الشروق"
+   },
+   {
+    "title": "بخصومات لا تقل عن 10% للمستفيدين.. «الصحة» تطالب للمنشآت الطبية بالمشاركة في منظومة «سلامتك»",
+    "url": "https://www.elwatannews.com/news/details/8420220",
+    "source": "الوطن"
+   }
+  ],
+  "geo": "KW",
+  "lang": "ar",
+  "country": "الكويت",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Affordable access to medical care matters to a family with a sister's serious kidney condition and a grandmother who needs constant care."
+ },
+ {
+  "trend": "new zealand national cricket team vs australia national cricket team",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 22:00:00 -0800",
+  "news": [
+   {
+    "title": "New Zealand sniff drought-breaking win after setting injury-hit Australia 351-run target",
+    "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Australia hit by injuries as New Zealand Test heads for grandstand finish",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/australia-new-zealand-second-test-day-four-report",
+    "source": "The Guardian"
+   },
+   {
+    "title": "As it happened: Aussie openers survive dramatic late spell",
+    "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval",
+    "source": "cricket.com.au"
+   }
+  ],
+  "geo": "KW",
+  "lang": "ar",
+  "country": "الكويت",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "وزارة التربية الوطنية",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 21:10:00 -0800",
+  "news": [],
+  "geo": "KW",
+  "lang": "ar",
+  "country": "الكويت",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "eng vs sa",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 00:50:00 -0800",
+  "news": [
+   {
+    "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
+    "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
+    "source": "BBC"
+   },
+   {
+    "title": "Root channels Tendulkar and memories of grandad in emotional century",
+    "url": "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Root's emotional ton puts England on course for victory at Wanderers",
+    "url": "https://thepeninsulaqatar.com/article/20/12/2026/roots-emotional-ton-puts-england-on-course-for-victory-at-wanderers",
+    "source": "The Peninsula Qatar"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "israel",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 23:10:00 -0800",
+  "news": [
+   {
+    "title": "Live: Deadly Israeli attacks on Gaza Strip as escalation continues",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "Israel kills several members of Gaza family in strike: Hospital",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/israel-kills-several-members-of-gaza-family-in-strike-hospital",
+    "source": "Al Arabiya English"
+   },
+   {
+    "title": "Licensable video: Israeli drone strike kills one Palestinian, wounds another in Khan Younis",
+    "url": "https://www.reutersconnect.com/item/israeli-drone-strike-kills-one-palestinian-wounds-another-in-khan-younis/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIyMDQzNDA5NDMz",
+    "source": "Reuters Connect"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Israeli strikes are killing families in Gaza, the same conflict that displaced this family eight times and destroyed their Rafah home."
+ },
+ {
+  "trend": "حركة حماس",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 23:10:00 -0800",
+  "news": [
+   {
+    "title": "آيزنكوت وليبرمان يحددان 4 أشهر لنزع سلاح حماس أو إعادة احتلال غزة",
+    "url": "https://www.aljazeera.net/news/2026/12/19/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%AD%D8%AF%D8%AF%D8%A7-4-%D8%B4%D9%87%D9%88%D8%B1-%D9%84%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD",
+    "source": "الجزيرة نت"
+   },
+   {
+    "title": "آيزنكوت ونتنياهو.. خلاف في الأساليب واتفاق على الأهداف | شفقنا العربي | الوكالة الشيعية الدولية للأخبار والتحليلات",
+    "url": "https://ar.shafaqna.com/AR/612114/",
+    "source": "شفقنا العربي"
+   },
+   {
+    "title": "كاتب بريطاني: الغرب يراهن على آيزنكوت لتبييض جرائم الاحتلال في غزة",
+    "url": "https://arabi21.com/story/1809750/%D9%83%D8%A7%D8%AA%D8%A8-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B1%D8%A7%D9%87%D9%86-%D8%B9%D9%84%D9%89-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D8%AA%D8%A8%D9%8A%D9%8A%D8%B6-%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+    "source": "عربي21"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Debate over Hamas disarmament and a renewed occupation of Gaza bears directly on whether displaced families like this one can return home or get aid."
+ },
+ {
+  "trend": "car",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 23:00:00 -0800",
+  "news": [
+   {
+    "title": "GAC GS7 PHEV wins best luxury PHEV SUV at ‘Arab Car of the Year 2026’",
+    "url": "https://thepeninsulaqatar.com/article/20/12/2026/gac-gs7-phev-wins-best-luxury-phev-suv-at-arab-car-of-the-year-2026",
+    "source": "The Peninsula Qatar"
+   },
+   {
+    "title": "MoI unveils next-generation autonomous smart patrol cars to monitor traffic in Qatar",
+    "url": "https://thepeninsulaqatar.com/article/18/12/2026/moi-unveils-next-generation-autonomous-smart-patrol-cars-to-monitor-traffic-in-qatar",
+    "source": "The Peninsula Qatar"
+   },
+   {
+    "title": "Qatar Now Has Self-Driving Traffic Patrols On The Roads",
+    "url": "https://lovin.co/doha/en/news/qatar-now-has-self-driving-traffic-patrols-on-the-roads/",
+    "source": "lovin.co"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "new zealand national cricket team vs australia national cricket team",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 21:40:00 -0800",
+  "news": [
+   {
+    "title": "New Zealand sniff drought-breaking win after setting injury-hit Australia 351-run target",
+    "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Australia hit by injuries as New Zealand Test heads for grandstand finish",
+    "url": "https://www.theguardian.com/sport/2026/dec/20/australia-new-zealand-second-test-day-four-report",
+    "source": "The Guardian"
+   },
+   {
+    "title": "As it happened: Aussie openers survive dramatic late spell",
+    "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval",
+    "source": "cricket.com.au"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "jersey vs italy",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "ITA vs JER, 26th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
+    "url": "https://www.cricbuzz.com/live-cricket-scores/178377/ita-vs-jer-26th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+    "source": "Cricbuzz"
+   },
+   {
+    "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+    "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1",
+    "source": "Cricketnmore"
+   },
+   {
+    "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+    "url": "https://www.indiatoday.in/live-score/cricket/italy-jersey-live-cricket-scorecard-276114",
+    "source": "India Today"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fc barcelona",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 12:00:00 -0800",
+  "news": [
+   {
+    "title": "Es peligroso jugar con fuego",
+    "url": "https://www.marca.com/futbol/barcelona/2026/12/19/peligroso-jugar-fuego.html",
+    "source": "MARCA"
+   },
+   {
+    "title": "Pedro Martín explica la polémica jugada entre Sarr y Raphinha en la que se reclamó expulsión para el jugador de la Real Sociedad: \"Si pita la falta, tiene que sacar roja; pero sería una sanción muy exagerada para la jugada\"",
+    "url": "https://www.cope.es/programas/tiempo-de-juego/audios/pedro-martin-explica-polemica-jugada-sarr-raphinha-reclamo-expulsion-jugador-real-sociedad-pita-falta-sacar-roja-seria-sancion-exagerada-jugada-20261219_3497316.html",
+    "source": "COPE"
+   },
+   {
+    "title": "Jon Gorrotxategi sufre una fractura nasal",
+    "url": "https://kirolakeitb.eus/es/futbol/equipos/real-sociedad/2026/12/20/jon-gorrotxategi-sufre-fractura-nasal/",
+    "source": "kirolakeitb.eus"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "charlton vs arsenal",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+    "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Preview: Charlton Athletic v Arsenal Women",
+    "url": "https://www.arsenal.com/news/preview-charlton-athletic-v-arsenal-women-a4fvH0D8j94K",
+    "source": "Arsenal.com"
+   },
+   {
+    "title": "Charlton vs Arsenal: WSL preview, predictions, team news and TV info",
+    "url": "https://paininthearsenal.com/charlton-vs-arsenal-wsl-preview-predictions-team-news-and-tv-info",
+    "source": "Pain in the Arsenal"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bella astillah",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Bella Astillah Tak Kisah ‘Familymoon’ Bertemankan Anak-Anak, Impian Ayden & Ara Bermain Salji Jadi Keutamaan - “Tak Mahu Belakangkan Mereka.”",
+    "url": "https://www.mediahiburan.my/bella-astillah-tak-kisah-familymoon-bertemankan-anak-anak-impian-ayden-ara-bermain-salji-jadi-keutamaan-tak-mahu-belakangkan-mereka/",
+    "source": "Media Hiburan"
+   },
+   {
+    "title": "Enggan ketepikan anak-anak, Bella Astillah & Syed Saddiq sepakat ‘familymoon’ di Jepun",
+    "url": "https://suria.my/terkini/enggan-ketepikan-anak-anak-bella-astillah-syed-saddiq-sepakat-familymoon-di-jepun/",
+    "source": "Suria FM"
+   },
+   {
+    "title": "Bella Astillah duta baharu, ibu tunggal bawa pulang RM50,800",
+    "url": "https://www.kosmo.com.my/2026/12/17/bella-astillah-duta-baharu-ibu-tunggal-bawa-pulang-rm50800/",
+    "source": "Kosmo Online"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "menteri besar pahang",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Fuziah: Pakatan could topple Pahang govt today by backing PN, but chooses stability",
+    "url": "https://malaysia.news.yahoo.com/fuziah-pakatan-could-topple-pahang-092700163.html",
+    "source": "Yahoo"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "soh wooi yik marriage",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "The woman who steals Wooi Yik's heart",
+    "url": "https://www.nst.com.my/sports/badminton/2026/12/1602904/woman-who-steals-wooi-yiks-heart",
+    "source": "NST Online"
+   },
+   {
+    "title": "Badminton: Wedding bells for former world champion Soh Wooi Yik",
+    "url": "https://www.thestar.com.my/sport/badminton/2026/12/20/wedding-bells-for-former-world-champion-soh-wooi-yik",
+    "source": "The Star"
+   },
+   {
+    "title": "Shuttler Soh Wooi Yik’s retirement a personal decision, not due to serious injury, says National Sports Institute CEO",
+    "url": "https://www.malaymail.com/news/sports/2026/12/15/shuttler-soh-wooi-yiks-retirement-a-personal-decision-not-due-to-serious-injury-says-national-sports-institute-ceo/247241",
+    "source": "Malay Mail"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "palm oil",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:10:00 -0800",
+  "news": [
+   {
+    "title": "Shipping firm alleges false declarations in 150k tonnes of Malaysian palm oil cargo",
+    "url": "https://www.malaysiakini.com/news/916876-shipping-firm-alleges-false-declarations-in-150k-tonnes-of-malaysian-palm-oil-cargo",
+    "source": "Malaysiakini"
+   },
+   {
+    "title": "Alleged mixing of palm oil: Shipping company to take matter to court",
+    "url": "https://www.thevibes.com/articles/business/130995/alleged-mixing-of-palm-oil-shipping-company-to-take-matter-to-court",
+    "source": "The Vibes"
+   },
+   {
+    "title": "Shipping firm threatens legal action over alleged palm oil blending at Port Klang",
+    "url": "https://thesun.my/news/shipping-firm-threatens-legal-action-over-alleged-palm-oil-blending-at-port-klang/",
+    "source": "The Sun Malaysia"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fiorentina vs bologna",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:00:00 -0800",
+  "news": [
+   {
+    "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+    "source": "Sports Mole"
+   },
+   {
+    "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+    "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070",
+    "source": "OneFootball"
+   },
+   {
+    "title": "Ndour to the bench against Bologna; Ranieri and João Mário return",
+    "url": "https://www.tufutbolero.com/en/news/ndour-to-the-bench-against-bologna-ranieri-and-joao-mario-03c3d1",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "cargo",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:00:00 -0800",
+  "news": [
+   {
+    "title": "MCA questions Penang Port's long-term cargo decline",
+    "url": "https://www.thestar.com.my/news/nation/2026/12/20/mca-questions-penang-port039s-long-term-cargo-decline",
+    "source": "The Star"
+   },
+   {
+    "title": "ECRL revenue at risk as T'ganu lags on cargo facilities - PKR leader",
+    "url": "https://www.malaysiakini.com/news/916816-ecrl-revenue-at-risk-as-tganu-lags-on-cargo-facilities-pkr-leader",
+    "source": "Malaysiakini"
+   },
+   {
+    "title": "TOD developments at ECRL stations in Terengganu in the works, awaiting implementation",
+    "url": "https://theedgemalaysia.com/node/829517",
+    "source": "The Edge Malaysia"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "persib",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "news": [
+   {
+    "title": "Indonesia's Persib Bandung shares the spoils with group B leaders JDT in the Asean Club Championship",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/indonesia039s-persib-bandung-shares-the-spoils-with-group-b-leaders-jdt-in-the-asean-club-championship",
+    "source": "The Star"
+   },
+   {
+    "title": "PERSIB LOOK TO RETURN TO WINNING WAYS IN SHOPEE CUP™ SHOWDOWN WITH JDT",
+    "url": "https://aseanutdfc.com/ms/asean-club-championship/2026/news/persib-look-to-return-to-winning-ways-in-shopee-cup-showdown-with-jdt",
+    "source": "ASEAN United FC"
+   },
+   {
+    "title": "Young JDT stay top of ACC after rain-hit draw",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1601756/young-jdt-stay-top-acc-after-rain-hit-draw",
+    "source": "NST Online"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "malaysia super league",
+  "traffic": "500+",
+  "pubDate": "Sun, 20 Dec 2026 02:40:00 -0800",
+  "news": [
+   {
+    "title": "Selangor return to Super League summit",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602999/selangor-return-super-league-summit?source=widget",
+    "source": "NST Online"
+   },
+   {
+    "title": "Tired Cats brace for furious Selangor storm",
+    "url": "https://www.nst.com.my/sports/football/2026/12/1602354/tired-cats-brace-furious-selangor-storm",
+    "source": "NST Online"
+   },
+   {
+    "title": "The Cats layu di laman sendiri",
+    "url": "https://www.bharian.com.my/sukan/bola/2026/12/1768940/cats-layu-di-laman-sendiri",
+    "source": "Berita Harian"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mangsa",
+  "traffic": "2000+",
+  "pubDate": "Sun, 20 Dec 2026 01:40:00 -0800",
+  "news": [
+   {
+    "title": "Mangsa banjir di Perak meningkat petang ini, Pulau Pinang pulih sepenuhnya",
+    "url": "https://www.hmetro.com.my/amp/mutakhir/2026/12/1451204/mangsa-banjir-di-perak-meningkat-petang-ini-pulau-pinang-pulih-sepenuhnya",
+    "source": "Harian Metro"
+   },
+   {
+    "title": "Floods: Perak sees slight rise in evacuees, Penang returns to normal",
+    "url": "https://www.nst.com.my/news/regional/2026/12/1602994/floods-perak-sees-slight-rise-evacuees-penang-returns-normal?source=widget",
+    "source": "NST Online"
+   },
+   {
+    "title": "23 keluarga masih di PPS SK Tanah Liat, banjir mula surut",
+    "url": "https://www.utusan.com.my/terkini/2026/12/23-keluarga-masih-di-pps-sk-tanah-liat-banjir-mula-surut/",
+    "source": "Utusan Malaysia"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Flood evacuees in Malaysian relief centres mirror the family's displacement and loss of home, and readers searching floods can relate to families sheltering far from home."
+ },
+ {
+  "trend": "samsunspor - gaziantep fk",
+  "traffic": "5000+",
+  "pubDate": "Sun, 20 Dec 2026 04:10:00 -0800",
+  "news": [
+   {
+    "title": "Samsunspor – Gaziantep FK maçı ne zaman, hangi kanalda, saat kaçta?",
+    "url": "https://www.hurriyet.com.tr/sporarena/samsunspor-gaziantep-fk-maci-ne-zaman-hangi-kanalda-saat-kacta-43420564",
+    "source": "Hürriyet"
+   },
+   {
+    "title": "Bjelica'dan transfer açıklaması",
+    "url": "https://www.trtspor.com.tr/haber/futbol/bjelicadan-transfer-aciklamasi-34589339",
+    "source": "TRTSpor"
+   },
+   {
+    "title": "Samsunspor, Süper Lig'de yarın Gaziantep FK'yi konuk edecek",
+    "url": "https://yerel-haberler.haberturk.com/samsun-haberleri/samsunspor-super-ligde-yarin-gaziantep-fkyi-konuk-edecek-119556234",
+    "source": "Habertürk"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "aberdeen - celtic",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Scottish Premiership LIVE! Celtic away to Aberdeen before Rangers host Hearts, live on Sky Sports",
+    "url": "https://www.skysports.com/football/live-blog/13625303/scottish-premiership-live-celtic-away-to-aberdeen-before-rangers-host-hearts-live-on-sky-sports",
+    "source": "Sky Sports"
+   },
+   {
+    "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
+    "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Aberdeen boss Frick praises Scottish game and Martin O'Neill ahead of Celtic tie",
+    "url": "https://www.thescottishsun.co.uk/sport/17222783/aberdeen-mario-frick-celtic-martin-oneill/",
+    "source": "The Scottish Sun"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "savaş gemisi",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "husiler",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 04:00:00 -0800",
+  "news": [
+   {
+    "title": "Enerji tesislerine yeni saldırılar",
+    "url": "https://www.bloomberght.com/enerji-tesislerine-yeni-saldirilar-3798320",
+    "source": "Bloomberght"
+   },
+   {
+    "title": "Arap Koalisyonu: Husiler, Suudi Arabistan'ın Cidde kentindeki gaz şirketini İHA ile hedef aldı",
+    "url": "https://m.aa.com.tr/tr/dunya/arap-koalisyonu-husiler-suudi-arabistanin-cidde-kentindeki-gaz-sirketini-iha-ile-hedef-aldi/4164937",
+    "source": "Anadolu Ajansı"
+   },
+   {
+    "title": "Husiler: Suudi Arabistan'ın Sana'ya saldırılarında 10 kişi öldü",
+    "url": "https://tr.euronews.com/2026/12/20/husiler-suudi-arabistanin-sanaya-saldirilarinda-10-kisi-oldu",
+    "source": "Euronews.com"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "new",
+  "matched": "Houthi attacks and deadly strikes in the wider Middle East show the same war-driven displacement and loss of safety that has forced this family from their home in Rafah."
+ },
+ {
+  "trend": "casio honda civic type r",
+  "traffic": "200+",
+  "pubDate": "Sun, 20 Dec 2026 03:50:00 -0800",
+  "news": [
+   {
+    "title": "Casio EDIFICE Honda Type R Black Edition ECB-2300HTR: Release Details",
+    "url": "https://stupiddope.com/2026/12/casios-honda-type-r-black-edition-tells-its-best-story-on-the-bezel/",
+    "source": "stupidDOPE"
+   },
+   {
+    "title": "Casio’s New Watch Has a Special Connection to Honda’s Performance Legacy",
+    "url": "https://www.gearpatrol.com/watches/casio-edifice-ecb-2300htr-honda-type-r-edition/",
+    "source": "Gear Patrol"
+   },
+   {
+    "title": "Casio's new Honda Type R-inspired special edition racing watch lands in the US",
+    "url": "https://www.notebookcheck.net/Casio-s-new-Honda-Type-R-inspired-special-edition-racing-watch-lands-in-the-US.1482221.0.html",
+    "source": "Notebookcheck"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fenerbahçe - türk telekom",
+  "traffic": "2000+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Fenerbahçe Tarfin, Türk Telekom’u konuk ediyor",
+    "url": "https://www.fenerbahce.org/haberler/basketbol-erkek/2026/12/fenerbahce-tarfin-turk-telekom-u-konuk-ediyor",
+    "source": "Fenerbahce.org"
+   },
+   {
+    "title": "Fenerbahçe - Türk Telekom maçı ne zaman, saat kaçta?",
+    "url": "https://www.habercitv.com.tr/fenerbahce-turk-telekom-maci-ne-zaman-saat-kacta",
+    "source": "Haberci TV"
+   },
+   {
+    "title": "Fenerbahçe – Türk Telekom Maçı Ne Zaman, Saat Kaçta, Hangi Kanalda?",
+    "url": "https://www.dogayidinle.com/spor/fenerbahce-turk-telekom-maci-ne-zaman-saat-kacta-hangi-kanalda/10945",
+    "source": "Doğayı Dinle"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "analist",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:40:00 -0800",
+  "news": [
+   {
+    "title": "Bankacılık devleri altın ve gümüşün 2027'de göreceği rakamları tahmin etti",
+    "url": "https://www.sozcu.com.tr/bankacilik-devleri-altin-ve-gumusun-2027-de-gorecegi-rakamlari-tahmin-etti-p392142",
+    "source": "Sözcü Gazetesi"
+   },
+   {
+    "title": "Altında tarihi düşüşün ardından yeni bir yükseliş mümkün mü?",
+    "url": "https://www.bloomberght.com/altinda-tarihi-dususun-ardindan-yeni-bir-yukselis-mumkun-mu-3798315",
+    "source": "Bloomberght"
+   },
+   {
+    "title": "Altında 4 bin dolar uyarısı",
+    "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/altinda-4-bin-dolar-uyarisi-7725188",
+    "source": "Uzmanpara"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "vincent aboubakar",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:30:00 -0800",
+  "news": [
+   {
+    "title": "Aboubakar'dan yıllar sonra gelen olay Beşiktaş itirafı",
+    "url": "https://www.sozcu.com.tr/aboubakar-dan-yillar-sonra-gelen-olay-besiktas-itirafi-p392198",
+    "source": "Sözcü Gazetesi"
+   },
+   {
+    "title": "Vincent Aboubakar'dan Beşiktaş itirafı!",
+    "url": "https://www.sporx.com/futbol/ekstra/vincent-aboubakar-dan-besiktas-itirafi-SXGLQ81555SXQ",
+    "source": "Sporx.com"
+   },
+   {
+    "title": "Aboubakar'dan flaş açıklamalar: Beşiktaş sitemi, Osimhen yorumu ve emeklilik sinyali | ÖZEL röportaj",
+    "url": "https://www.haberturk.com/video/htspor-tv/izle/aboubakardan-flas-aciklamalar-besiktas-sitemi-osimhen-yorumu-ve-emeklilik-sinyali--ozel-roportaj/926378",
+    "source": "Habertürk"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "aybüke yılmaz",
+  "traffic": "1000+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "Dizisi apar topar final yapan oyuncunun yeni dizisi belli oldu",
+    "url": "https://www.sozcu.com.tr/dizisi-apar-topar-final-yapan-oyuncunun-yeni-dizisi-belli-oldu-p392098",
+    "source": "Sözcü Gazetesi"
+   },
+   {
+    "title": "Aybüke Yılmaz iddialı diziye girdi",
+    "url": "https://www.gazeteduvar.com.tr/aybuke-yilmaz-iddiali-diziye-girdi-haber-1766909",
+    "source": "Gazete Duvar"
+   },
+   {
+    "title": "Burak Özçivit'in Başrolünde Yer Aldığı Güneşin Doğduğu Yer Dizisine Sürpriz Transfer!",
+    "url": "https://onedio.com/haber/burak-ozcivit-in-basrolunde-yer-aldigi-gunesin-dogdugu-yer-dizisine-surpriz-transfer-1403856",
+    "source": "Onedio"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "anthony musaba",
+  "traffic": "100+",
+  "pubDate": "Sun, 20 Dec 2026 03:20:00 -0800",
+  "news": [
+   {
+    "title": "Fenerbahçe kiralık göndermişti, Fransız devi istiyor! Transfer sürprizi",
+    "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-kiralik-gondermisti-fransiz-devi-istiyor-transfer-surprizi-43419874",
+    "source": "Hürriyet"
+   },
+   {
+    "title": "Fenerbahçe'ye transfer müjdesi! Fransa'ya geri dönüyor",
+    "url": "https://www.aspor.com.tr/fenerbahce/2026/12/19/fenerbahceye-transfer-mujdesi-fransaya-geri-donuyor",
+    "source": "A Spor"
+   },
+   {
+    "title": "Fenerbahçe'den Lyon'a transfer haberi - Haber TR - Son Dakika Haberler ve Güncel Gelişmeler",
+    "url": "https://www.haber.tr/fenerbahceden-lyona-transfer-haberi",
+    "source": "Haber TR"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T12:26+00:00",
   "status": "skipped"
  }
 ]

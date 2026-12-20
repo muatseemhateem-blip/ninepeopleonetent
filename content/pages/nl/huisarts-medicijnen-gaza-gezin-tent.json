@@ -1,0 +1,64 @@
+{
+ "slug": "nl/huisarts-medicijnen-gaza-gezin-tent",
+ "group": "huisarts-gezondheid-2026-12",
+ "lang": "nl",
+ "geo": "NL",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-20",
+ "trend": "huisarts",
+ "title": "Huisarts in het nieuws: inzamelingsactie van een gezin van negen in een gescheurde tent in Gaza",
+ "description": "Dit is de inzamelingspagina van een Palestijns gezin in Gaza. Terwijl veel mensen in Nederland over de huisarts en gezondheid lezen, woont een gezin van negen in een kapotte tent. De zus heeft één nier en heeft medicijnen nodig die moeilijk te krijgen zijn. U kunt het gezin rechtstreeks helpen.",
+ "h1": "Terwijl we het over de huisarts hebben: een zus met één nier, in een gescheurde tent in Gaza",
+ "lead": "Veel mensen lezen deze dagen over een huisarts en een medisch noodgeval. Deze pagina gaat niet over dat verhaal, maar over gezondheid en zorg in een heel andere situatie. De zus van Muatsem leeft met één nier en een ernstige nieraandoening, en heeft doorlopend medicijnen nodig die moeilijk te krijgen zijn. Het gezin, negen mensen onder wie de grootmoeder, deelt één beschadigde tent in Gaza en vreest de winter.",
+ "urgency": "Het is winter en de gescheurde tent beschermt negen mensen, onder wie hun grootmoeder, nauwelijks tegen regen en kou.",
+ "sticky_text": "Negen mensen in een gescheurde tent",
+ "sticky_cta": "Doneer nu",
+ "cta": "Help het gezin rechtstreeks",
+ "cta2": "Naar de GoFundMe-pagina",
+ "trust": "Donaties lopen via de eigen GoFundMe-campagne van het gezin.",
+ "news": {
+  "heading": "Wat er in het nieuws is",
+  "summary": "Volgens de kop van AD.nl vindt de huisarts niets bij Maike (45), stort ze even later neer en wordt ze gereanimeerd. Ze zegt: 'Ik heb echt twee dagen volledig gemist.'",
+  "source_label": "Bron",
+  "source": "AD.nl",
+  "url": "https://www.ad.nl/beuningen/huisarts-vindt-niks-bij-maike-45-even-later-stort-ze-neer-en-wordt-ze-gereanimeerd-ik-heb-echt-twee-dagen-volledig-gemist~a4b5f994/",
+  "date": "18 december 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "mensen in één tent"
+  ],
+  [
+   "8",
+   "keer ontheemd"
+  ],
+  [
+   "6 uur",
+   "per dag soms nodig om water te halen"
+  ]
+ ],
+ "story_heading": "Het verhaal van Muatsem en zijn gezin",
+ "story": [
+  "Voor de oorlog had het gezin een huis met twee verdiepingen in de wijk Saudi Neighborhood 2 in Rafah, met bomen die ze zelf hadden geplant. Dat huis bestaat niet meer.",
+  "Het gezin is acht keer ontheemd geraakt. Bij de laatste vlucht uit Rafah moesten ze 's nachts zonder waarschuwing weg. Ze liepen meer dan zes uur en namen mee wat ze konden dragen.",
+  "Nu wonen acht gezinsleden en hun grootmoeder in één gescheurde, zwaar beschadigde tent. Die beschermt hen nauwelijks tegen regen en kou, en ze zien op tegen de winter. Er is geen elektriciteit en geen koelkast. Water halen kan ongeveer zes uur per dag kosten. Er waren dagen zonder brood. Muatsem leende ooit geld om 2 kg bloem en 1 kg pasta te kopen.",
+  "Zijn zus leeft met één nier, heeft een ernstige nieraandoening en heeft doorlopend medicijnen nodig die moeilijk te krijgen zijn. De grootmoeder heeft voortdurend zorg nodig. Muatsem is de oudste broer."
+ ],
+ "quote": "Wij vragen geen luxe. Wij vragen om eten, medicijnen, schoon water en een veilig onderkomen dat negen mensen tegen de winter beschermt.",
+ "needs_heading": "Waar uw donatie voor bedoeld is",
+ "needs": [
+  "Eten voor negen mensen",
+  "Schoon water",
+  "Medicijnen voor Muatsems zus",
+  "De tent repareren of vervangen",
+  "Winterspullen tegen regen en kou",
+  "Onderzoeken of er een veilige en legale manier is om Gaza te verlaten (niet gegarandeerd)"
+ ],
+ "share_label": "Kunt u niet doneren? Delen helpt ook.",
+ "share_text": "Negen mensen in een gescheurde tent in Gaza, en de winter is begonnen. Wilt u dit delen?",
+ "footer": "Deze pagina is gemaakt door het gezin en zijn steuners. Het is geen nieuwswebsite en de pagina is niet verbonden aan een goed doel of officiële instantie. De campagne wordt ondersteund door DelgadoSilva uit Spanje, die helpt om donaties te verzamelen en door te sturen naar het gezin.",
+ "tears_heading": "Zo ziet onze tent er van binnen uit",
+ "tears_caption": "Door het gezin gefilmd in januari 2026: scheuren in het tentdak waar regen en kou doorheen komen."
+}
