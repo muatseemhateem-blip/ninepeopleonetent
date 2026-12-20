@@ -11165,8 +11165,9 @@
   "lang": "en",
   "country": "United States",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Searchers looking up cold-weather forecasts and winter snow can be moved by a family sheltering through winter in a torn tent with no protection from the cold."
+  "status": "rejected",
+  "matched": "Searchers looking up cold-weather forecasts and winter snow can be moved by a family sheltering through winter in a torn tent with no protection from the cold.",
+  "reason": "An English page on the same winter/cold-weather topic already exists (en/winter-gaza-family-tent.json), so its news block should be updated instead of creating a new page. The trend is also Korean-language weather news, which is a weak fit for US readers."
  },
  {
   "trend": "marvel secret wars release date",
@@ -11436,8 +11437,9 @@
   "lang": "en",
   "country": "Canada",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Winter cold and storms; a reader following this forecast can picture what a torn tent through a Gaza winter means"
+  "status": "rejected",
+  "matched": "Winter cold and storms; a reader following this forecast can picture what a torn tent through a Gaza winter means",
+  "reason": "An English page on the same winter/cold-weather topic already exists (en/winter-gaza-family-tent.json), so its news block should be updated instead of creating a new page."
  },
  {
   "trend": "spiderman",
@@ -11518,8 +11520,9 @@
   "lang": "en",
   "country": "Canada",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Heavy winter snowfall and stranded trucks; the same cold and storm conditions that make a winter in a torn tent so dangerous"
+  "status": "written",
+  "matched": "Heavy winter snowfall and stranded trucks; the same cold and storm conditions that make a winter in a torn tent so dangerous",
+  "page": "en/coquihalla-snow-gaza-family-tent"
  },
  {
   "trend": "ralph priso",
@@ -12000,8 +12003,9 @@
   "lang": "en",
   "country": "Ireland",
   "found_at": "2026-12-19T05:19+00:00",
-  "status": "new",
-  "matched": "Winter wind and storm warnings show the cold, exposed conditions a family sleeping in a torn tent through the winter faces."
+  "status": "rejected",
+  "matched": "Winter wind and storm warnings show the cold, exposed conditions a family sleeping in a torn tent through the winter faces.",
+  "reason": "A page for this topic and language already exists (en/ireland-wind-warning-gaza-family-tent.json). Under rule 6, its news block should be updated instead of creating a new page."
  },
  {
   "trend": "grant",
@@ -29859,6 +29863,4063 @@
   "lang": "tr",
   "country": "Türkiye",
   "found_at": "2026-12-19T23:05+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "afd sachsen-anhalt",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "AfD in Sachsen-Anhalt: AfD in Sachsen-Anhalt ändert Vorgaben zur Verfassungstreue für Beamte",
+    "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-beamte-belehrung-verfassungstreue-matthias-buettner-gxe",
+    "source": "DIE ZEIT"
+   },
+   {
+    "title": "Einfallstor für Rechtsextremisten? AfD-Landesregierung bestätigt Änderung an der Pflicht-Erklärung für Staatsbedienstete",
+    "url": "https://www.tagesspiegel.de/politik/einfallstor-fur-rechtsextremistenafd-landesregierung-bestatigt-anderung-an-der-pflicht-erklarung-fur-staatsbedienstete-16428250.html",
+    "source": "Tagesspiegel"
+   },
+   {
+    "title": "Sachsen-Anhalt: AfD-Regierung verwässert Verfassungstreue-Prüfung für Staatsbedienstete",
+    "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-regierung-verwaessert-verfassungstreue-pruefung-fuer-staatsbedienstete-a-73ac8b9c-f247-4cda-ad10-69c6032fc7f4",
+    "source": "Spiegel"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "pietro lombardi",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "„Die Tinte ist trocken!“ Pietro Lombardi hat Grund zur Freude",
+    "url": "https://www.rtl.de/incoming/die-tinte-ist-trocken-pietro-lombardi-hat-grund-zur-freude-id31664295.html",
+    "source": "RTL.de"
+   },
+   {
+    "title": "Pietro Lombardi verlängert sein Engagement am Ballermann",
+    "url": "https://www.stern.de/kultur/pietro-lombardi--vertragsverlaengerung-am-ballermann-auf-mallorca-38722220.html",
+    "source": "STERN.de"
+   },
+   {
+    "title": "Bis 2028: Pietro Lombardi besiegelt seine Megapark-Zukunft",
+    "url": "https://www.promiflash.de/news/2026/12/19/bis-2028-pietro-lombardi-besiegelt-seine-megapark-zukunft.html",
+    "source": "Promiflash"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "betrug",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Betrugsmaschen: So schützen sich Rentner vor gefälschten E-Mails",
+    "url": "https://web.de/magazine/ratgeber/finanzen-verbraucher/betrugsmaschen-schuetzen-rentner-gefaelschten-e-mails-42893564",
+    "source": "WEB.DE"
+   },
+   {
+    "title": "Verbraucherzentrale warnt alle Rentner vor 2.847,36 Euro Rente im Postfach",
+    "url": "https://www.ruhr24.de/service/rente/verbraucherzentrale-warnt-alle-rentner-vor-2847-36-euro-rente-im-postfach-94641155.html",
+    "source": "RUHR24"
+   },
+   {
+    "title": "Rentenversicherung: Vorsicht bei diesem \"aktuellen Rentenbescheid\"",
+    "url": "https://www.teltarif.de/rentenversicherung-rentenbescheid-phishing-betrug/news/108484.html",
+    "source": "Teltarif"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "германия",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Федеральные земли Германии проголосовали за создание комиссии для изучения возможности запрета партии АдГ",
+    "url": "https://www.bbc.com/russian/articles/c5zjrjym09g2o",
+    "source": "BBC"
+   },
+   {
+    "title": "Бундесрат в ФРГ дал зеленый свет рассмотрению вопроса о запрете \"Альтернативы для Германии\"",
+    "url": "https://rus.err.ee/1610228963/bundesrat-v-frg-dal-zelenyj-svet-rassmotreniju-voprosa-o-zaprete-alternativy-dlja-germanii",
+    "source": "ERR"
+   },
+   {
+    "title": "АдГ пришла к власти в Саксонии-Анхальт, а бундесрат ФРГ поддержал создание группы по ее запрету",
+    "url": "https://www.dw.com/ru/v-germanii-sozdadut-rabocuu-gruppu-dla-izucenia-zapreta-adg/a-80261886",
+    "source": "DW.com"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "tierkreiszeichen",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "Chinesisches Neujahr: Wann beginnt das Jahr der Feuerziege?",
+    "url": "https://home.1und1.de/magazine/ratgeber/videos/chinesisches-neujahr-beginnt-jahr-feuerziege-43068438",
+    "source": "1&1"
+   },
+   {
+    "title": "Longines begrüßt das Jahr der Ziege mit zwei Sondereditionen aus der Master-Kollektion",
+    "url": "https://www.watchtime.net/brands/automatikuhren/longines-begruesst-das-jahr-der-ziege-mit-zwei-sondereditionen-aus-der-master-kollektion",
+    "source": "www.watchtime.net"
+   },
+   {
+    "title": "Blancpain begrüßt das Jahr der Feuerziege mit der 16. Ausgabe seiner Uhr mit chinesischem Kalender",
+    "url": "https://hypebeast.com/de/2026/12/blancpain-2027-villeret-calendrier-chinois-traditionnel-year-of-the-goat-watch-ref-0888-3446b-55b-release-info",
+    "source": "Hypebeast"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "lebensmittel",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "Schlechte Ernten: Diese Lebensmittel werden 2027 teurer",
+    "url": "https://www.capital.de/wirtschaft-politik/schlechte-ernten--diese-lebensmittel-werden-2027-teurer-38670206.html",
+    "source": "Capital.de"
+   },
+   {
+    "title": "Agrarpreise fallen heftig für Milch und Fleisch - Mehr Geld für Getreide, Kartoffeln",
+    "url": "https://www.agrarheute.com/markt/tiere/agrarpreise-fallen-heftig-fuer-milch-fleisch-mehr-geld-fuer-getreide-kartoffeln-644535",
+    "source": "agrarheute.com"
+   },
+   {
+    "title": "Kosten der Bauern: Diesel, Futter und Dünger bis zu 40 % teurer als im Vorjahr",
+    "url": "https://www.wochenblatt-dlv.de/feld-stall/betriebsfuehrung/kosten-bauern-diesel-futter-duenger-40-teurer-vorjahr-587429",
+    "source": "Bayerisches Landwirtschaftliches Wochenblatt"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Rising food prices bring the family's hunger and scarce food closer to what German readers already face, making the cost of feeding nine people in Gaza easier to grasp."
+ },
+ {
+  "trend": "verkaufsoffener sonntag nrw",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "marvel avengers doomsday",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [
+   {
+    "title": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' ★★★☆☆",
+    "url": "https://www.bbc.com/culture/article/20261215-avengers-doomsday-review",
+    "source": "BBC"
+   },
+   {
+    "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+    "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+    "source": "IndieWire"
+   },
+   {
+    "title": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
+    "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
+    "source": "The Guardian"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "melania trump",
+  "traffic": "5000+",
+  "pubDate": "Sat, 19 Dec 2026 18:50:00 -0800",
+  "news": [
+   {
+    "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+    "url": "https://www.zdfheute.de/politik/ausland/melania-trump-spekulation-epstein-100.html",
+    "source": "ZDFheute"
+   },
+   {
+    "title": "Melania Trump wehrt sich im Epstein-Fall",
+    "url": "https://web.de/magazine/politik/videos/us-politik/melania-trump-wehrt-spekulationen-republikaners-43071162",
+    "source": "WEB.DE"
+   },
+   {
+    "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+    "url": "https://www.gn-online.de/deutschland-und-welt/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein-632016.html",
+    "source": "GN-Online"
+   }
+  ],
+  "geo": "DE",
+  "lang": "de",
+  "country": "Deutschland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "feuerwehr",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Feuerwehr befreit Storch aus misslicher Lage",
+    "url": "https://burgenland.orf.at/stories/3384422/",
+    "source": "burgenland.ORF.at"
+   },
+   {
+    "title": "Storch im Burgenland aus misslicher Lage gerettet",
+    "url": "https://www.derstandard.at/story/3000000355151/storch-im-burgenland-aus-misslicher-lage-gerettet",
+    "source": "Der Standard"
+   },
+   {
+    "title": "Ein Traktor und ein Storch forderten die Feuerwehr in Neusiedl am See",
+    "url": "https://www.bvz.at/Nachrichten/Ein-Traktor-und-ein-Storch-forderten-die-Feuerwehr-in-Neusiedl-am-See-271427.html",
+    "source": "BVZ.at"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "serbien",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Explosion in Serbien: US-Geheimdienste verdächtigen Moskau",
+    "url": "https://orf.at/stories/3451540/",
+    "source": "ORF"
+   },
+   {
+    "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+    "source": "tagesschau.de"
+   },
+   {
+    "title": "Die katastrophale Detonation von Barič hallt in Serbien nach – und in Europa",
+    "url": "https://www.derstandard.at/story/3000000354819/die-katastrophale-detonation-von-baric-hallt-in-serbien-nach-und-in-europa",
+    "source": "Der Standard"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "snipping tool",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 17:50:00 -0800",
+  "news": [
+   {
+    "title": "Windows 11: Microsoft spendiert Snipping Tool lang überfällige Funktion",
+    "url": "https://winfuture.de/news,163429.html",
+    "source": "WinFuture"
+   },
+   {
+    "title": "Windows 11: Win+Umschalt+T erkennt Text aus nicht kopierbaren Meldungen",
+    "url": "https://borncity.com/news/windows-11-winumschaltt-erkennt-text-aus-nicht-kopierbaren-meldungen/",
+    "source": "BornCity"
+   },
+   {
+    "title": "Kaum zu glauben, dass das bislang fehlte: Microsoft bessert bei Windows 11 nach",
+    "url": "https://www.chip.de/news/software/kaum-zu-glauben-dass-das-bislang-fehlte-microsoft-bessert-bei-windows-11-nach_a669e673-c3e5-4a4c-986b-425aa402cd30.html",
+    "source": "CHIP"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "geneviève bujold",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 16:50:00 -0800",
+  "news": [
+   {
+    "title": "Iconic, Beloved Canadian Actress Geneviève Bujold Passes",
+    "url": "https://www.prnewswire.com/news-releases/iconic-beloved-canadian-actress-genevieve-bujold-passes-302971859.html",
+    "source": "PR Newswire"
+   },
+   {
+    "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+    "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+    "source": "The New York Times"
+   },
+   {
+    "title": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84",
+    "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/genevieve-bujold-oscar-nominated-star-anne-thousand-days-dies-84-rcna615505",
+    "source": "NBC News"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nfl",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 16:40:00 -0800",
+  "news": [
+   {
+    "title": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+    "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
+    "source": "ESPN"
+   },
+   {
+    "title": "Buffalo Bills clinch 2026 AFC East title",
+    "url": "https://www.buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title",
+    "source": "Buffalo Bills"
+   },
+   {
+    "title": "How to Watch Bears vs Bills for Free: NFL Week 15, TV Channel, Live Stream",
+    "url": "https://sports.yahoo.com/nfl/articles/watch-bears-vs-bills-free-002005886.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "jimi blue ochsenknecht",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 13:20:00 -0800",
+  "news": [
+   {
+    "title": "Nach Beauty-Eingriff: Fiese Haar-Witze über Jimi Blue bei „Schlag den Star“",
+    "url": "https://www.bild.de/unterhaltung/nach-beauty-eingriff-fiese-haar-witze-ueber-jimi-blue-bei-schlag-den-star-6b27219ab95cbfb855acca0a",
+    "source": "BILD"
+   },
+   {
+    "title": "Duell der Reality-Stars: »Schlag den Star«",
+    "url": "https://www.oe24.at/a/duell-der-reality-stars-schlag-den-star-900142835",
+    "source": "oe24"
+   },
+   {
+    "title": "Kurioses Hindernis bei \"Schlag den Star\": Ausgerechnet Mike Heiters Hintern wird für Leyla zur Hürde",
+    "url": "https://www.tag24.de/unterhaltung/kurioses-hindernis-bei-schlag-den-star-ausgerechnet-mike-heiters-hintern-wird-fuer-leyla-zur-huerde-3558694",
+    "source": "TAG24"
+   }
+  ],
+  "geo": "AT",
+  "lang": "de",
+  "country": "Österreich",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "cooper flagg",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "Mavericks 128-107 Bulls (20 Dec, 2026) Game Recap",
+    "url": "https://www.espn.co.uk/nba/recap/_/gameId/401910147",
+    "source": "ESPN"
+   },
+   {
+    "title": "Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday",
+    "url": "https://bleacherreport.com/articles/25547192-cooper-flagg-breaks-lebron-james-nba-record-48-point-game-mavs-20th-birthday",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Flagg drops season-high 48 points vs. Chicago",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/flagg-drops-season-high-48-points-vs-chicago",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "stock market today",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+    "source": "Yahoo Finance"
+   },
+   {
+    "title": "MARKETS LIVE: Wall Street pauses after rally as Micron warning weighs on technology stocks",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103799/markets-live-wall-street-pauses-after-rally-as-micron-warning-weighs-on-technology-stocks-1103799.html",
+    "source": "Proactive financial news"
+   },
+   {
+    "title": "US stocks are drifting in mixed trading after Wall Street's euphoria fades",
+    "url": "http://www.reflector.com/news/national/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/article_bfdc0161-2b31-5562-9257-3cecfd0a9ff9.html",
+    "source": "reflector.com"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "free spins no deposit",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "New Casino No Deposit Bonus Codes | Best Free Welcome Bonus No Deposit Required Real Money Casino USA (December 2026)",
+    "url": "https://www.actionnetwork.com/news/new-casino-no-deposit-bonus-codes-best-free-welcome-bonus-no-deposit-required-real-money-casino-usa-december-2026",
+    "source": "Action Network"
+   },
+   {
+    "title": "Best 500 Free Spins Bonuses At US Casinos In December 2026",
+    "url": "https://bookies.com/news/promo/500-free-spins-bonuses-from-us-casinos-december-17th-2026",
+    "source": "Bookies.com"
+   },
+   {
+    "title": "No-deposit Casino Extra Rules & Promos For 2026",
+    "url": "https://radioinfinitagoya.com.ar/v1/2026/12/17/no-deposit-casino-extra-rules-promos-for-2026/",
+    "source": "Radio Infinita Goya"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "government migrant crime data",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "news": [
+   {
+    "title": "Government publishes data on foreign national convictions after legal challenge",
+    "url": "https://www.bbc.com/news/articles/c6jd7d52y3v5o",
+    "source": "BBC"
+   },
+   {
+    "title": "Conviction data by nationality: fact sheet",
+    "url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet",
+    "source": "GOV.UK"
+   },
+   {
+    "title": "Crime data links foreign nationals to 1 in 4 rape convictions",
+    "url": "https://www.thetimes.com/uk/crime/article/foreign-nationals-crime-figures-rape-w0s32fgh6",
+    "source": "The Times"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "james marsden",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 18:20:00 -0800",
+  "news": [
+   {
+    "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+    "url": "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm",
+    "source": "IMDb"
+   },
+   {
+    "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
+    "url": "https://www.cbr.com/original-x-men-star-says-goodbye-to-marvel-after-avengers-doomsday/",
+    "source": "Comic Book Resources"
+   },
+   {
+    "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
+    "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
+    "source": "People.com"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets vs lakers",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 17:50:00 -0800",
+  "news": [
+   {
+    "title": "LA Lakers vs Denver Nuggets Prediction, Picks & Odds | NBA Saturday",
+    "url": "https://www.sportsgambler.com/betting-tips/basketball/la-lakers-vs-denver-nuggets-prediction-odds-6019952/",
+    "source": "Sportsgambler"
+   },
+   {
+    "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+    "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "car",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 17:30:00 -0800",
+  "news": [
+   {
+    "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
+    "url": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff",
+    "source": "WSJ"
+   },
+   {
+    "title": "Tesla Begins Taking Orders For Personal Cybercabs",
+    "url": "https://www.legal500.com/intelligence/united-states/technology/tesla-begins-taking-orders-for-personal-cybercabs",
+    "source": "Legal 500"
+   },
+   {
+    "title": "Touring a car that cannot be driven in over a dozen cities, what is Tesla fighting for?",
+    "url": "https://autonews.gasgoo.com/articles/news/touring-a-car-that-cannot-be-driven-in-over-a-dozen-cities-what-is-tesla-fighting-for-2131426694069936129",
+    "source": "Gasgoo"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "aew worlds end 2026",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 17:30:00 -0800",
+  "news": [
+   {
+    "title": "Catch the AEW Worlds End Buy-In LIVE on WatchAEW This Saturday!",
+    "url": "https://www.allelitewrestling.com/news/watch-the-aew-worlds-end-buy-in-live-on-watchaew-this-saturday",
+    "source": "AEW"
+   },
+   {
+    "title": "MJF Eyes History at AEW Worlds End and Reflects on Wrestling's 'Difficult' Losses in 2026 (Exclusive)",
+    "url": "https://www.mensjournal.com/sports/mjf-aew-worlds-end-wrestling-losses-2026-interview-exclusive",
+    "source": "Men's Journal"
+   },
+   {
+    "title": "AEW Worlds End 2026 results, live match coverage",
+    "url": "https://www.cagesideseats.com/aew/492695/aew-worlds-end-2026-results-live-match-coverage",
+    "source": "Cageside Seats"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "chicago bears",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 17:00:00 -0800",
+  "news": [
+   {
+    "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/",
+    "source": "The New York Times"
+   },
+   {
+    "title": "What would a Week 15 win mean for the Bears? | 'GMFB'",
+    "url": "https://www.nfl.com/videos/what-would-a-week-15-win-mean-for-the-bears-gmfb",
+    "source": "NFL.com"
+   },
+   {
+    "title": "Playoff-clinching scenarios for Bears-Bills Saturday game",
+    "url": "https://cardswire.usatoday.com/story/sports/nfl/cardinals/2026/12/19/playoff-clinching-scenarios-for-bears-bills-saturday-game/93313168007/",
+    "source": "USA Today"
+   }
+  ],
+  "geo": "GB",
+  "lang": "en",
+  "country": "United Kingdom",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nfl score",
+  "traffic": "20000+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+    "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL Week 15 picks: Upset and score predictions, matchup breakdowns for every game",
+    "url": "https://www.nfl.com/news/nfl-picks-week-15-2026-nfl-season",
+    "source": "NFL.com"
+   },
+   {
+    "title": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+    "source": "CBS Sports"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "kylie jenner",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Kylie Jenner Is “Feeling Alive” as She Unveils Her Shortest Hair Transformation in Years",
+    "url": "https://www.eonline.com/news/1438960/kylie-jenner-unveils-shortest-hair-transformation-in-years",
+    "source": "E! News"
+   },
+   {
+    "title": "Kylie Jenner Is Getting a Head Start on Her New Year Haircut",
+    "url": "https://www.vogue.com/article/kylie-jenner-is-getting-a-head-start-on-her-new-year-haircut-2026-12-19",
+    "source": "Vogue"
+   },
+   {
+    "title": "Kylie Jenner Debuted a New Haircut During a Night Out With Jordyn Woods",
+    "url": "https://www.elle.com/culture/celebrities/a74749528/kylie-jenner-haircut-jordyn-woods-night-out-december-2026/",
+    "source": "ELLE"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bears nfl standings",
+  "traffic": "50000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Saturday Week 15 Doubleheader: What We Learned from Seahawks-Eagles, Bears-Bills",
+    "url": "https://www.nfl.com/news/saturday-week-15-doubleheader-what-we-learned-from-seahawks-eagles-bears-bills",
+    "source": "NFL.com"
+   },
+   {
+    "title": "Fantasy football Week 15 inactives: Who's in and who's out?",
+    "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+    "source": "ESPN"
+   },
+   {
+    "title": "Hansen's Hints: 2026 NFL Week 15 Fantasy Breakdown",
+    "url": "https://www.fantasypoints.com/nfl/articles/2026/hansens-hints-2026-nfl-week-15-fantasy-breakdown",
+    "source": "Fantasy Points"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nfl playoff picture",
+  "traffic": "10000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+    "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+    "source": "ESPN"
+   },
+   {
+    "title": "Were the Patriots eliminated from the AFC East race on Saturday?",
+    "url": "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Four division titles could be clinched, with three weeks left",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "sports",
+  "traffic": "5000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Dear College Football Playoff: Please give us more on-campus games, because they are the peak of this sport",
+    "url": "https://sports.yahoo.com/college-football/article/dear-college-football-playoff-please-give-us-more-on-campus-games-because-they-are-the-peak-of-this-sport-011247252.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "The Largest College Football Stadiums In America",
+    "url": "https://www.worldatlas.com/sports/the-largest-college-football-stadiums-in-america.html",
+    "source": "WorldAtlas"
+   },
+   {
+    "title": "Ranking the 15 toughest college football home playoff atmospheres imaginable in a 24-team College Football Playoff",
+    "url": "https://atozsports.com/college-football/ranking-the-15-toughest-college-football-home-playoff-atmospheres-imaginable-in-a-24-team-college-football-playoff/",
+    "source": "A to Z Sports"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "lions schedule",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions",
+    "url": "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+    "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+    "source": "ESPN"
+   },
+   {
+    "title": "How Bobby Wagner has been 'tremendous' in short time with Lions",
+    "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/",
+    "source": "The Detroit News"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ben roberts",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Ben Roberts-Smith living in Rinehart-owned luxury home",
+    "url": "https://www.smh.com.au/national/ben-roberts-smith-living-in-rinehart-owned-luxury-home-20261219-p61n8b.html",
+    "source": "SMH.com.au"
+   },
+   {
+    "title": "Accused War Criminal Ben Roberts-Smith's New Brisbane Address Is a Rinehart-Owned Mansion — Trial Due in March",
+    "url": "https://www.mcgoo.com.au/accused-war-criminal-ben-roberts-smiths-new-brisbane-address-is-a-rinehart-owned-mansion-trial-due-in-march/",
+    "source": "www.mcgoo.com.au"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "denver broncos schedule",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Broncos elevate WR Lil’Jordan Humphrey ahead of Week 15 game vs. Raiders",
+    "url": "https://www.denverbroncos.com/news/broncos-elevate-wr-lil-jordan-humphrey-ahead-of-week-15-game-vs-raiders",
+    "source": "Denver Broncos"
+   },
+   {
+    "title": "Recapping the 2 roster moves Broncos made ahead of Raiders game",
+    "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/19/denver-broncos-news-2-roster-moves-before-raiders-game/93089187007/",
+    "source": "Broncos Wire"
+   },
+   {
+    "title": "Broncos' Lil'Jordan Humphrey: Elevated to 53-man roster",
+    "url": "https://www.cbssports.com/fantasy/football/news/broncos-liljordan-humphrey-elevated-to-53-man-roster/",
+    "source": "CBS Sports"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "michael b jordan",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Michael B. Jordan’s ‘The Thomas Crown Affair’ Getting Imax 70MM Release",
+    "url": "https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/",
+    "source": "Deadline"
+   },
+   {
+    "title": "Watch: Michael B. Jordan Teaches Students for 'Thomas Crown Affair'",
+    "url": "https://www.firstshowing.net/2026/watch-michael-b-jordan-meets-students-for-the-thomas-crown-affair/",
+    "source": "FirstShowing.net"
+   },
+   {
+    "title": "Next Movie to Get IMAX 70mm Release After Dune 3 & The Odyssey Isn’t What You’re Expecting",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/next-movie-imax-70mm-release-213508305.html",
+    "source": "Yahoo"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bills schedule",
+  "traffic": "10000+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "Buffalo Bills inactives vs. Bears | Week 15",
+    "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15",
+    "source": "Buffalo Bills"
+   },
+   {
+    "title": "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "NFL news roundup: Greg Rousseau questionable for Bears-Bills; Joe Burrow limited with ribs injury",
+    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17",
+    "source": "NFL.com"
+   }
+  ],
+  "geo": "US",
+  "lang": "en",
+  "country": "United States",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "derrick jones jr.",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 21:00:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets’ Rui Hachimura, Derrick Jones Jr., Kris Dunn inactive for first game after Aaron Gordon trade",
+    "url": "https://www.denverpost.com/2026/12/17/nuggets-trade-rui-hachimura-derrick-jones-kris-dunn-status/",
+    "source": "The Denver Post"
+   },
+   {
+    "title": "What happened to Derrick Jones Jr.? Live injury updates for Lakers vs. Nuggets on Saturday, 12/19/26",
+    "url": "https://dknetwork.draftkings.com/2026/12/19/what-happened-to-derrick-jones-jr-live-injury-updates-for-lakers-vs-nuggets-on-saturday-12-19-26/",
+    "source": "DraftKings Network"
+   },
+   {
+    "title": "New Nuggets trade acquisitions get expected injury designation vs Hawks",
+    "url": "https://sports.yahoo.com/nba/articles/nuggets-trade-acquisitions-expected-injury-232629140.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "malachi toney",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 21:00:00 -0800",
+  "news": [
+   {
+    "title": "Malachi Toney becomes Miami's all-time receptions leader",
+    "url": "https://www.espn.com/college-football/story/_/id/50833806/malachi-toney-becomes-miami-all-receptions-leader",
+    "source": "ESPN"
+   },
+   {
+    "title": "Inside Toney’s startlingly quick recovery",
+    "url": "https://www.tsn.ca/ncaa/article/inside-toneys-startlingly-quick-recovery-n1-50798923/",
+    "source": "TSN"
+   },
+   {
+    "title": "Malachi Toney stands alone in Hurricanes record book in a key career category",
+    "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318617546.html",
+    "source": "Miami Herald"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "chicago bears standings",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic",
+    "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/",
+    "source": "The New York Times"
+   },
+   {
+    "title": "15 NFL Betting Trends for Week 15: Why the Chicago Bears' Flawless Underdog Streak is a Must-Play Angle",
+    "url": "https://www.sportsbettingdime.com/news/nfl/15-betting-trends-week-15-chicago-bears-flawless-underdog-streak/",
+    "source": "Sports Betting Dime"
+   },
+   {
+    "title": "How Bears' Loss to Bills Impacts NFC North Standings & Week 15 Playoff-Clinching Scenario",
+    "url": "https://www.si.com/nfl/bears/onsi/bears-loss-bills-nfc-north-standings-week-15-playoff-clinching-scenario",
+    "source": "Sports Illustrated"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nfl playoff picture",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+    "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+    "source": "ESPN"
+   },
+   {
+    "title": "Four division titles could be clinched, with three weeks left",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "NFL Playoff Bracket Picture 2026-27, Standings, Scenarios After 49ers' Win vs. Chargers",
+    "url": "https://bleacherreport.com/articles/25546490-nfl-playoff-bracket-picture-2026-27-standings-scenarios-after-49ers-win-vs-chargers",
+    "source": "Bleacher Report"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "quentin grimes",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Lakers' Quentin Grimes Sends Clear Message About Team's Blown Leads",
+    "url": "https://ca.sports.yahoo.com/news/lakers-quentin-grimes-sends-clear-191135385.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Lakers Struggle to Protect Leads After Narrow Timberwolves Win",
+    "url": "https://demokratis.co.id/en/lakers-blown-leads-timberwolves-win",
+    "source": "Demokratis.co.id"
+   },
+   {
+    "title": "The Lakers' biggest opponent has been themselves",
+    "url": "https://www.thesportingtribune.com/2026/12/12/the-lakers-biggest-opponent-has-been-themselves",
+    "source": "The Sporting Tribune"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "kylie jenner",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Kylie Jenner Is “Feeling Alive” as She Unveils Her Shortest Hair Transformation in Years",
+    "url": "https://www.eonline.com/ca/news/1438960/kylie-jenner-unveils-shortest-hair-transformation-in-years",
+    "source": "E! News"
+   },
+   {
+    "title": "Kylie Jenner unveils new haircut with pictures in NYC",
+    "url": "https://www.hellomagazine.com/us/942018/kylie-jenner-chops-trademark-mermaid-hair-in-transformation/",
+    "source": "HELLO!"
+   },
+   {
+    "title": "Kylie Jenner Is Getting a Head Start on Her New Year Haircut",
+    "url": "https://www.vogue.com/article/kylie-jenner-is-getting-a-head-start-on-her-new-year-haircut-2026-12-19",
+    "source": "Vogue"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "jason momoa",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Look of the Week: Would Jane Birkin approve of Jason Momoa’s man bag?",
+    "url": "https://www.cnn.com/2026/12/19/style/look-of-the-week-jason-momoa-birkin-style-carhartt-bag",
+    "source": "CNN"
+   },
+   {
+    "title": "Where Did Jason Momoa Get a Carhartt Birkin?",
+    "url": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
+    "source": "GQ"
+   },
+   {
+    "title": "Jason Momoa Carries Carhartt Birkin-Style Tote in NYC",
+    "url": "https://socialitelife.com/jason-momoa-carhartt-birkin-tote-nyc/",
+    "source": "Socialite Life"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "miami",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Paint issue causes Miami to paint extra green line around sideline in CFP vs. Texas Tech",
+    "url": "https://sports.yahoo.com/college-football/articles/paint-issue-causes-miami-paint-011638356.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Why there's dark green strip of paint on Texas Tech-Miami sideline",
+    "url": "https://ftw.usatoday.com/story/sports/ncaaf/2026/12/19/why-is-there-a-dark-green-line-of-paint-on-texas-tech-miami-sideline/93314978007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Miami loses sack fumble after quarterback ruled down in controversial call",
+    "url": "https://www.sportsnet.ca/video/miami-loses-sack-fumble-after-quarterback-ruled-down-in-controversial-call/",
+    "source": "Sportsnet.ca"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "luke schenn",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Schenn evens the score",
+    "url": "https://www.nhl.com/video/van-sjs-schenn-scores-goal-against-yaroslav-askarov-6409718870112",
+    "source": "NHL.com"
+   },
+   {
+    "title": "Canucks' Luke Schenn: Tallies again in loss",
+    "url": "https://www.cbssports.com/fantasy/hockey/news/canucks-luke-schenn-tallies-again-in-loss/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Canucks’ Schenn throws the body then scores with point shot vs. Sharks",
+    "url": "https://www.sportsnet.ca/nhl/video/canucks-schenn-throws-the-body-then-scores-with-point-shot-vs-sharks/",
+    "source": "Sportsnet.ca"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "alice huang",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Where Is Alice Huang?",
+    "url": "https://www.cnn.com/2026/12/19/business/video/where-is-alice-huang-will-ripley-digvid-hnk",
+    "source": "CNN"
+   },
+   {
+    "title": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes",
+    "url": "https://www.thestandard.com.hk/world/article/351845/Former-Megaspeed-CEO-tied-to-Nvidia-boss-surfaces-in-Shanghai-amid-legal-woes",
+    "source": "The Standard (HK)"
+   },
+   {
+    "title": "Alice Huang resurfaces in Shanghai, trying to rebuild business empire; barred from leaving China - report",
+    "url": "https://timesofindia.indiatimes.com/world/us/alice-huang-resurfaces-in-shanghai-trying-to-rebuild-business-empire-barred-from-leaving-china-report/articleshow/136866982.cms",
+    "source": "The Times of India"
+   }
+  ],
+  "geo": "CA",
+  "lang": "en",
+  "country": "Canada",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "tropical cyclone forecast",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Christmas Day to bring Australia hot weather, showers and monsoonal conditions – depending on where you live",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/19/christmas-day-weather-sydney-melbourne-adelaide-perth-darwin-hobart-canberra-brisbane",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Outdoor Christmas plans up in the air, with wet weather on the way",
+    "url": "https://www.brisbanetimes.com.au/national/queensland/outdoor-christmas-plans-up-in-the-air-with-wet-weather-on-the-way-20261220-p61nrp.html",
+    "source": "Brisbane Times"
+   },
+   {
+    "title": "Perth’s official Christmas Day weather forecast revealed",
+    "url": "https://www.perthnow.com.au/news/christmas/christmas-day-weather-in-perth-official-bureau-of-meteorology-forecast-tips-38c-sunny-conditions-c-23317417",
+    "source": "PerthNow"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Storms and heavy rain over Christmas are dangerous for a family sheltering in a torn tent with no protection from the weather."
+ },
+ {
+  "trend": "buffalo bills standings",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+    "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+    "source": "ESPN"
+   },
+   {
+    "title": "The Bills have clinched the AFC East and are in the driver’s seat for the 1 seed",
+    "url": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148149/bills-playoff-picture-buffalo-clinches-afc-east-standings",
+    "source": "Buffalo Rumblings"
+   },
+   {
+    "title": "Four division titles could be clinched, with three weeks left",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nikola jokić",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "New Nikola Jokic Rumors Reveal Warriors' Stance on Potential Steph Curry Partnership",
+    "url": "https://bleacherreport.com/articles/25547047-new-nikola-jokic-rumors-reveal-warriors-stance-potential-steph-curry-partnership",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "‘Most Deluded Franchise,’ ‘Literally Have Not Landed a Single Role Player or Star in Over 4 Years’ — NBA Fans Mock Warriors’ Nikola Jokić Pipe Dream",
+    "url": "https://www.aol.com/articles/most-deluded-franchise-literally-not-015243000.html",
+    "source": "AOL.com"
+   },
+   {
+    "title": "Warriors' Nikola Jokic arrogance is going to waste another Stephen Curry season",
+    "url": "https://bluemanhoop.com/warriors-nikola-jokic-arrogance-is-going-waste-another-stephen-curry-season",
+    "source": "Blue Man Hoop"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "cfb",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Sarkisian: Manning's toughness personified in win over Boise",
+    "url": "https://www.espn.com.au/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+    "source": "ESPN"
+   },
+   {
+    "title": "Boise State Broncos vs. Texas Longhorns Live Score and Stats - December 19, 2026 Gametracker",
+    "url": "https://www.cbssports.com/college-football/gametracker/recap/NCAAF_20261219_BOISE@TEXAS/",
+    "source": "CBS Sports"
+   },
+   {
+    "title": "Arch Manning, Texas make easy work of Boise State in CFP",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/arch-manning-texas-make-easy-work-of-boise-state-in-cfp",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "australia vs sri lanka",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "Garth returns as Australia seek ODI series win in Dambulla",
+    "url": "https://www.cricket.com.au/news/4626437/australia-sri-lanka-third-odi-dambulla-toss-teams-selection-garth-schutt-knott-learoyd",
+    "source": "cricket.com.au"
+   },
+   {
+    "title": "SL-W vs AUS-W, 2nd ODI: Rain voids Australia's stronghold in Dambulla damp squib",
+    "url": "https://www.cricbuzz.com/cricket-news/141348/sl-w-vs-aus-w-2nd-odi-rain-voids-australias-stronghold-in-dambulla-damp-squib-cricbuzzcom",
+    "source": "Cricbuzz"
+   },
+   {
+    "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+    "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report",
+    "source": "Cricinfo"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "au-w vs sl-w",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "VIDEO: Anti-government protesters clash with police in Tel Aviv",
+    "url": "https://www.abc.net.au/news/2026-12-20/anti-government-protesters-clash-with-police-in-tel-aviv/107521056",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+   },
+   {
+    "title": "VIDEO: Roger Cook faced a series of challenges in 2026 but remains optimistic.",
+    "url": "https://www.abc.net.au/news/2026-12-20/roger-cook-end-of-year-interview/107518932",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+   },
+   {
+    "title": "VIDEO: Is there an appetite for lab-grown meat?",
+    "url": "https://www.abc.net.au/news/2026-12-19/lab-grown-meat/107498062",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "santa claus rally",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January.",
+    "url": "https://news.futunn.com/en/post/1007855028/the-stronger-the-santa-claus-rally-in-us-stocks-the",
+    "source": "富途牛牛"
+   },
+   {
+    "title": "Too Much to Bear: McElligott on a Market Fighting Three Fires at Once",
+    "url": "https://thedarksideoftheboom.substack.com/p/too-much-to-bear-mcelligott-on-a",
+    "source": "The Dark Side Of The Boom"
+   },
+   {
+    "title": "A Rally Without Participation: Goldman Sachs Trading Desk Chief Notes Current Move Resembles Oversold Bounce, With Bond Market as the True Litmus Test",
+    "url": "https://news.futunn.com/en/post/1007675846/a-rally-without-participation-goldman-sachs-trading-desk-chief-notes",
+    "source": "富途牛牛"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "daryl mitchell",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer",
+    "url": "https://www.cricinfo.com/story/ipl-vs-psl-michael-bracewell-signs-psl-deal-harry-brook-turns-down-multan-sultans-offer-1567079",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "NZ’s Bracewell signs PSL deal despite being on IPL auction list | How is PSL luring foreign players away from IPL? | Inshorts",
+    "url": "https://inshorts.com/en/news/nz-s-bracewell-signs-psl-deal-despite-being-on-ipl-auction-list-1797335637430",
+    "source": "Inshorts"
+   },
+   {
+    "title": "Now, New Zealand all-rounder signs Pakistan Super League deal despite being listed for IPL 2027 auction",
+    "url": "https://sports.yahoo.com/cricket/articles/now-zealand-rounder-signs-pakistan-180300976.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "devon conway",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "Carey’s brilliance helps Aussies remove Nicholls",
+    "url": "https://www.theaustralian.com.au/sport/cricket/careys-brilliance-helps-aussies-remove-nicholls/video/ef09700952442cb9bdd4acd8e08d82b8",
+    "source": "The Australian"
+   },
+   {
+    "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
+    "url": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+   },
+   {
+    "title": "‘Bro, you are sick': Rival's epic stump mic reaction as 'stunning' Aussie star leaves greats in awe",
+    "url": "https://www.foxsports.com.au/en-AU/news/cricket/alex-carey-devon-conway-exchange-interview-video-day-one-second-test-australia-new-zealand/10n0betjbp30j1dx4rhuuladgz",
+    "source": "Fox Sports"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "milwaukee bucks",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "NBA finds Bucks guilty of circumventing cap with Gary Trent Jr.'s deal",
+    "url": "https://www.espn.com.au/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+    "source": "ESPN"
+   },
+   {
+    "title": "BREAKING: NBA team stripped TWO first round picks, GM banned for illegal contract",
+    "url": "https://www.foxsports.com.au/en-AU/news/basketball/nba-2026-milwaukee-bucks-stripped-two-first-round-picks-after-salary-cap-circumvention-gary-trent-jr-contract-what-punishment/1vsq2qiveg0w01teucktx0oe8w",
+    "source": "Fox Sports"
+   },
+   {
+    "title": "NBA announces penalties and findings arising from investigation of Milwaukee Bucks and Gary Trent Jr.",
+    "url": "https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks",
+    "source": "NBA.com"
+   }
+  ],
+  "geo": "AU",
+  "lang": "en",
+  "country": "Australia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ai",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [
+   {
+    "title": "Second Google engineer resigns publicly amid AI concerns",
+    "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+    "source": "AP News"
+   },
+   {
+    "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+    "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+    "source": "Axios"
+   },
+   {
+    "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+    "source": "The Guardian"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "yellow wind warning ireland",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "Yellow wind warning in place for eight counties",
+    "url": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "Met Éireann issues strong wind warnings for western counties throughout weekend",
+    "url": "https://www.irishtimes.com/environment/2026/12/18/met-eireann-issues-strong-wind-warnings-for-western-counties-throughout-weekend/",
+    "source": "The Irish Times"
+   },
+   {
+    "title": "Status Yellow wind warning extended to Cork and Waterford",
+    "url": "https://www.agriland.ie/farming-news/status-yellow-wind-warning-extended-to-cork-and-waterford/",
+    "source": "Agriland"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Winter storms and cold weather, with a family sheltering in a torn tent exposed to the same conditions"
+ },
+ {
+  "trend": "ronan o'gara la rochelle defeat",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 18:30:00 -0800",
+  "news": [
+   {
+    "title": "'Christmas is ruined' - Ronan O'Gara fumes at 'lack of respect' after La Rochelle thumped at home",
+    "url": "https://www.irishexaminer.com/sport/rugby/arid-41952592.html",
+    "source": "Irish Examiner"
+   },
+   {
+    "title": "Replay: La Rochelle vs Castres | Dec 19 @ 4 PM",
+    "url": "https://www.florugby.com/video/16670799-replay-la-rochelle-vs-castres-dec-19-4-pm",
+    "source": "FloRugby"
+   },
+   {
+    "title": "Stade Francais down champions Toulouse in Top 14 classico",
+    "url": "https://www.france24.com/en/live-news/20261219-stade-francais-down-champions-toulouse-in-top-14-classico",
+    "source": "France 24"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "micheal martin son wedding kerry",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 18:00:00 -0800",
+  "news": [
+   {
+    "title": "Micheál Martin’s son marries his college sweetheart, but happy couple will have to wait to go on honeymoon",
+    "url": "https://www.independent.ie/irish-news/micheal-martins-son-marries-his-college-sweetheart-but-happy-couple-will-have-to-wait-to-go-on-honeymoon/a/166499267.html",
+    "source": "Irish Independent"
+   },
+   {
+    "title": "Micheál Martin's son marries long-term partner in Dingle",
+    "url": "https://www.thejournal.ie/micheal-martin-son-marriage-7264525-Dec2026/",
+    "source": "The Journal"
+   },
+   {
+    "title": "Taoiseach Micheál Martin's son marries college sweetheart in Co Kerry",
+    "url": "https://www.irishexaminer.com/news/politics/arid-41952574.html",
+    "source": "Irish Examiner"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "death notice",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 15:10:00 -0800",
+  "news": [
+   {
+    "title": "Death Notice of Sean Moloney (Knocknacarra, Galway)",
+    "url": "https://rip.ie/death-notice/sean-moloney-galway-knocknacarra-652003",
+    "source": "RIP.ie"
+   },
+   {
+    "title": "Death Notice of Carmel WALSH (née Cahalan) (Kilkenny City, Kilkenny)",
+    "url": "https://rip.ie/death-notice/carmel-walsh-kilkenny-kilkenny-city-652016",
+    "source": "RIP.ie"
+   },
+   {
+    "title": "Carmel Walsh (née Cahalan)",
+    "url": "https://kclr96fm.com/bereavement/carmel-walsh-nee-cahalan/",
+    "source": "KCLR 96FM"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "daily mirror",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 15:00:00 -0800",
+  "news": [
+   {
+    "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+    "url": "https://www.yahoo.com/news/politics/articles/melania-trump-accuses-republican-lawmaker-200841411.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "'Learn to tell the truth': Melania Trump hits back at Epstein files claim",
+    "url": "https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+   },
+   {
+    "title": "Melania Trump fires back at Massie over Epstein files insinuation",
+    "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+    "source": "The Hill"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nick ball",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 14:40:00 -0800",
+  "news": [
+   {
+    "title": "Cacace defeats Ball to retain world title in Belfast",
+    "url": "https://www.rte.ie/sport/boxing/2026/1219/1603522-cacace-overpowers-ball-to-retain-world-title-in-belfast/",
+    "source": "RTE.ie"
+   },
+   {
+    "title": "Anthony Cacace wins unanimous decision over Nick Ball to retain world title in Belfast",
+    "url": "https://www.breakingnews.ie/sport/anthony-cacace-wins-unanimous-decision-over-nick-ball-to-retain-world-title-in-belfast-1803479110.html",
+    "source": "BreakingNews.ie"
+   },
+   {
+    "title": "Already a modern-day Irish boxing great, Anthony Cacace seeks to break yet another British heart",
+    "url": "https://www.the42.ie/anthony-cacace-8-7264027-Dec2026/",
+    "source": "The 42"
+   }
+  ],
+  "geo": "IE",
+  "lang": "en",
+  "country": "Ireland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "sondages présidentielle 2027 lisnard",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage",
+    "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-la-victoire-de-david-lisnard-satisferait-de-plus-en-plus-de-francais-selon-un-sondage-20261219",
+    "source": "Le Figaro"
+   },
+   {
+    "title": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
+    "url": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html",
+    "source": "Le Monde.fr"
+   },
+   {
+    "title": "BAROMÈTRE. Lisnard poursuit sa percée, Glucksmann progresse",
+    "url": "https://www.latribune.fr/article/la-tribune-dimanche/politique/21629500609646/barometre-lisnard-poursuit-sa-percee-glucksmann-progresse",
+    "source": "La Tribune"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "lakers",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Lakers Top Nuggets, Box Score Stats, Highlights for Jokic, Reaves, Top Players with Luka Out Injured",
+    "url": "https://bleacherreport.com/articles/25547209-lakers-top-nuggets-box-score-stats-highlights-jokic-reaves-top-players-luka-out-injured",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Luka Doncic sits out Lakers' game in Denver after scoring 42 in back-to-back games",
+    "url": "https://www.bozemandailychronicle.com/wire/sports/luka-doncic-sits-out-lakers-game-in-denver-after-scoring-42-in-back-to-back/article_aa0840a1-3381-56f9-be5e-a3fb79605004.html",
+    "source": "Bozeman Daily Chronicle"
+   },
+   {
+    "title": "Lakers will be short-handed against Nuggets on Saturday",
+    "url": "https://sports.yahoo.com/nba/articles/lakers-short-handed-against-nuggets-014746027.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "el niño",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "Las inundaciones provocadas por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador",
+    "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
+    "source": "RFI"
+   },
+   {
+    "title": "Emergencia en Ecuador por el fenómeno de El Niño",
+    "url": "https://www.france24.com/es/video/20261219-emergencia-en-ecuador-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
+    "source": "France 24"
+   },
+   {
+    "title": "Noboa detalla ayuda por El Niño en provincias y activa 53 centros de acopio en el país",
+    "url": "https://www.teleamazonas.com/actualidad/reportajes-24horas/noboa-ayuda-nino-centros-acopio-136427/",
+    "source": "Teleamazonas"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Floods displacing families and emergency aid appeals in Ecuador connect to a family displaced repeatedly and needing shelter, food and water in Gaza."
+ },
+ {
+  "trend": "news",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
+    "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
+    "source": "CNN"
+   },
+   {
+    "title": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
+    "url": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
+    "source": "The Washington Post"
+   },
+   {
+    "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+    "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+    "source": "PBS"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "sfr",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "news": [
+   {
+    "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+    "source": "Le Monde.fr"
+   },
+   {
+    "title": "Salariés, abonnés, tarifs… Tout ce qu’il faut savoir après le rachat historique de SFR",
+    "url": "https://www.lepoint.fr/high-tech-internet/salaries-abonnes-tarifs-tout-ce-quil-faut-savoir-apres-le-rachat-historique-de-sfr-NJNJKWCS4JBZDHHJOISRJQCNKU/",
+    "source": "Le Point"
+   },
+   {
+    "title": "Vente de SFR : un pas de plus vers la cession, avec un \"accord engageant\" entre les parties",
+    "url": "https://www.boursorama.com/bourse/actualites/vente-de-sfr-un-pas-de-plus-vers-la-cession-avec-un-accord-engageant-entre-les-parties-545b92a10b7a9698924eb8aed73d5bb1",
+    "source": "Boursorama"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "epic games store",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:10:00 -0800",
+  "news": [
+   {
+    "title": "Epic Games Store : le troisième jeu gratuit de Noël dispo et les joueurs l'adorent",
+    "url": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2026-3-728954",
+    "source": "Gameblog"
+   },
+   {
+    "title": "Calendrier de l’avent Epic Games du vendredi 18 décembre : découvrez le jeu offert du jour",
+    "url": "https://www.frandroid.com/services/jeux-video/3371485_calendrier-de-lavent-epic-games-du-vendredi-18-decembre-decouvrez-le-jeu-offert-du-jour",
+    "source": "Frandroid"
+   },
+   {
+    "title": "Jeu gratuit du jour : My Time at Sandrock offert jusqu’à 17h aujourd’hui",
+    "url": "https://www.bhmag.fr/actualites/gaming-retrogaming/jeu-gratuit-du-jour-my-time-at-sandrock-offert-jusqua-17h-aujourdhui-91823",
+    "source": "Bhmag"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets – lakers",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 17:50:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+    "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Lakers Nuggets Basketball",
+    "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_1945aa7e-a5a7-5806-9213-336fabaf2263.html",
+    "source": "Idaho State Journal"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "hawks – magic",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 17:40:00 -0800",
+  "news": [
+   {
+    "title": "Hawks 99-91 Magic (Dec 19, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap?gameId=401910146",
+    "source": "ESPN"
+   },
+   {
+    "title": "Beede’s Breakdown: Magic fall short in testy battle with Hawks",
+    "url": "https://www.orlandosentinel.com/2026/12/19/orlando-magic-atlanta-hawks-jalen-suggs-desmond-bane-anthony-black-wendell-carter-lu-dort-nba-game-recap-state-farm-arena-sean-sweeney/",
+    "source": "Orlando Sentinel"
+   },
+   {
+    "title": "NAW scores game-high 24 points vs. Orlando",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/naw-scores-game-high-24-points-vs-orlando",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "chris evans",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 17:40:00 -0800",
+  "news": [
+   {
+    "title": "Chris Evans’ Dystopian Sci-Fi Masterpiece Is Leaving Free Streaming",
+    "url": "https://collider.com/chris-evans-snowpiercer-leaving-tubi-january-2027/",
+    "source": "Collider"
+   },
+   {
+    "title": "Chris Evans Wife: Who Is Alba Baptista, the Actress Married to the 'Avengers: Doomsday' Star?",
+    "url": "https://www.yahoo.com/entertainment/celebrity/articles/chris-evans-wife-alba-baptista-203005043.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Alba Baptista Builds Acting Career While Raising Family With Chris Evans",
+    "url": "https://cwibc.co.id/en/alba-baptista-chris-evans-family",
+    "source": "cwibc.co.id"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fondation brigitte bardot",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 17:30:00 -0800",
+  "news": [
+   {
+    "title": "Bernard d’Ormale assigne en référé la Fondation Brigitte Bardot",
+    "url": "https://www.parismatch.com/info-paris-match-bernard-dormale-assigne-en-refere-fondation-brigitte-bardot-2uK0BZPcr2gDunGuL9grO7",
+    "source": "Paris Match"
+   },
+   {
+    "title": "Bernard d’Ormale assigne la Fondation Brigitte Bardot en justice pour récupérer ses affaires à la Madrague",
+    "url": "https://www.lefigaro.fr/flash-actu/pres-d-un-an-apres-la-mort-de-brigitte-bardot-son-dernier-compagnon-saisit-la-justice-pour-recuperer-ses-affaires-a-la-madrague-20261219",
+    "source": "Le Figaro"
+   },
+   {
+    "title": "La Fondation Brigitte Bardot assignée au tribunal par l'ex-compagnon de la star pour récupérer \"des effets personnels\"",
+    "url": "https://www.bfmtv.com/police-justice/la-fondation-brigitte-bardot-assignee-au-tribunal-par-l-ex-compagnon-de-la-star-pour-recuperer-des-effets-personnels_AD-202612190385.html",
+    "source": "BFM"
+   }
+  ],
+  "geo": "FR",
+  "lang": "fr",
+  "country": "France",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "viva for life",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "La police intervient dans le cube de Viva for Life après une bourde de Martin Charlier",
+    "url": "https://www.rtbf.be/article/la-police-intervient-dans-le-cube-de-viva-for-life-apres-une-bourde-de-martin-charlier-11832852",
+    "source": "RTBF"
+   },
+   {
+    "title": "Surprise à Viva for Life : un animateur quitte le cube après seulement quelques minutes",
+    "url": "https://www.rtbf.be/article/surprise-a-viva-for-life-un-animateur-quitte-le-cube-apres-seulement-quelques-minutes-11831901",
+    "source": "RTBF"
+   },
+   {
+    "title": "« Viva for Life » : Sara de Paduwa émue aux larmes suite au témoignage d’une auditrice qui a dédié son don à son mari décédé",
+    "url": "https://www.sudinfo.be/id1243047/article/2026-12-19/viva-life-sara-de-paduwa-emue-aux-larmes-suite-au-temoignage-dune-auditrice-qui",
+    "source": "Sudinfo"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Viva for Life is Belgium's annual charity telethon, so readers searching it are already looking to give to people in need."
+ },
+ {
+  "trend": "star academy 2026",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 15:40:00 -0800",
+  "news": [
+   {
+    "title": "\"Star Academy\" : \"Pauvre Leeloo\"… Qui de Félix ou Mélina a quitté l'aventure ? Retour sur un prime entre hommage, buzz et bad buzz",
+    "url": "https://www.dhnet.be/medias/television/2026/12/20/star-academy-pauvre-leeloo-qui-de-felix-ou-melina-a-quitte-laventure-retour-sur-un-prime-entre-hommage-buzz-et-bad-buzz-3UIDAHAWZJALDEAEXDEWJPOICE/",
+    "source": "DHnet"
+   },
+   {
+    "title": "Star Academy 2026 - Prime 11 (Partie 2) du 19 décembre 2026",
+    "url": "https://www.tf1.fr/fr-be/tf1/star-academy/videos/star-academy-2026-prime-11-partie-2-du-19-decembre-2026_ep-20261203-8937.html",
+    "source": "TF1+"
+   },
+   {
+    "title": "Défis d’exception, nommés, artistes invités… ce qui vous attend lors du prime de la « Star Academy » de ce samedi soir",
+    "url": "https://soirmag.lesoir.be/789414/article/2026-12-19/defis-dexception-nommes-artistes-invites-ce-qui-vous-attend-lors-du-prime-de-la",
+    "source": "Soirmag"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "munitiefabriek",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 14:20:00 -0800",
+  "news": [
+   {
+    "title": "Russische spionnen zaten volgens VS achter explosie Servië, meldt ‘The New York Times’",
+    "url": "https://www.hln.be/buitenland/russische-spionnen-zaten-volgens-vs-achter-explosie-servie-meldt-the-new-york-times~a4d695b2/",
+    "source": "HLN"
+   },
+   {
+    "title": "Amerikaanse inlichtingendiensten wijzen Rusland aan als verantwoordelijke voor ramp in Servië, schrijft NYT",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/19/vs-verenigde-staten-servie-ontploffing-fabriek-prva-iskra-ruslan/",
+    "source": "VRT"
+   },
+   {
+    "title": "Dodelijke explosie in Servische wapenfabriek was werk van Russische spionnen, volgens The New York Times",
+    "url": "https://www.nieuwsblad.be/buitenland/dodelijke-explosie-in-servische-wapenfabriek-was-werk-van-russische-spionnen-volgens-the-new-york-times/166520696.html",
+    "source": "Nieuwsblad"
+   }
+  ],
+  "geo": "BE",
+  "lang": "fr",
+  "country": "Belgique",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ajax nieuws",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 20:30:00 -0800",
+  "news": [
+   {
+    "title": "'Het lijkt me mooi om nog eens voor Ajax te spelen, ik zou nooit 'nee' zeggen'",
+    "url": "https://www.ajaxshowtime.com/bijzaken-en-geruchten/het-lijkt-me-mooi-om-nog-eens-voor-ajax-te-spelen-ik-zou-nooit-nee-zeggen",
+    "source": "Ajax Showtime"
+   },
+   {
+    "title": "Oud-Ajacied ziet terugkeer zitten: 'Zou nooit nee zeggen tegen Ajax'",
+    "url": "https://www.voetbalprimeur.nl/nieuws/2171891/jurgen-ekkelenkamp-staat-open-voor-terugkeer-bij-ajax.html",
+    "source": "VoetbalPrimeur"
+   },
+   {
+    "title": "Oud-Ajacied ziet terugkeer zitten: 'Zou nooit nee zeggen tegen Ajax'",
+    "url": "https://voetbal.headliner.nl/item/ik-denk-dat-ik-nooit-nee-zou-zeggen-tegen-een-terugkeer-naar-ajax-voetbalprimeur-722590",
+    "source": "Headliner.nl"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "explosie servie rusland",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "'Inlichtingendiensten VS beschuldigen Rusland van sabotage munitiedepot Servië'",
+    "url": "https://nos.nl/artikel/2644704-inlichtingendiensten-vs-beschuldigen-rusland-van-sabotage-munitiedepot-servie",
+    "source": "NOS"
+   },
+   {
+    "title": "Russische geheime dienst in beeld als brein achter explosie in fabriek Servië",
+    "url": "https://www.nu.nl/buitenland/6420490/russische-geheime-dienst-in-beeld-als-brein-achter-explosie-in-fabriek-servie.html",
+    "source": "NU"
+   },
+   {
+    "title": "‘Russische spionnen zaten volgens VS achter dodelijke explosie in fabriek Servië’",
+    "url": "https://www.ad.nl/buitenland/russische-spionnen-zaten-volgens-vs-achter-dodelijke-explosie-in-fabriek-servie~a4d695b2/",
+    "source": "AD.nl"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mc donalds",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 17:10:00 -0800",
+  "news": [
+   {
+    "title": "McDonald’s-medewerker Femmy stopt op haar tachtigste na 35 jaar",
+    "url": "https://www.telegraaf.nl/binnenland/de-bijna-80-jarige-mcdonalds-medewerker-femmy-houdt-het-na-35-jaar-hamburgers-bakken-voor-gezien-zelf-eet-ik-ze-nooit/166296115.html",
+    "source": "De Telegraaf"
+   },
+   {
+    "title": "Heel veel hamburgers heeft Femmy (bijna 80) met liefde gebakken bij McDonald's. Maar nu is het mooi geweest, ze stopt. ’Zelf eet ik ze nooit’",
+    "url": "https://www.nieuwskoerier.nl/artikel/1e6af60f793c-heel-veel-hamburgers-heeft-femmy-bijna-80-met-liefde-gebakken-bij-mcdo/",
+    "source": "Nieuwskoerier.nl"
+   },
+   {
+    "title": "Nee, McDonald’s verkoopt geen broodjes mensenvlees",
+    "url": "https://www.rd.nl/artikel/nee-mc-donald-s-verkoopt-geen-broodjes-mensenvlees",
+    "source": "Reformatorisch Dagblad"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nfl",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 16:50:00 -0800",
+  "news": [
+   {
+    "title": "Buffalo Bills vs. Chicago Bears | Where to watch, stream and listen | Week 15",
+    "url": "https://www.buffalobills.com/news/buffalo-bills-vs-chicago-bears-where-to-watch-stream-and-listen-week-15",
+    "source": "Buffalo Bills"
+   },
+   {
+    "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Fantasy Football Start or Sit Week 15: Monangai, Burden, Odunze, Williams, Swift",
+    "url": "https://www.si.com/nfl/bears/onsi/fantasy-football-start-sit-week-15-monangai-burden-odunze-williams-swift",
+    "source": "Sports Illustrated"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "avengers secret wars",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 15:50:00 -0800",
+  "news": [
+   {
+    "title": "AVENGERS: DOOMSDAY’s Ending May Have Just Unleashed the Fantastic Four’s Most Dangerous Member",
+    "url": "https://geektyrant.com/news/avengers-doomsdays-ending-may-have-just-unleashed-the-fantastic-fours-most-dangerous-member",
+    "source": "GeekTyrant"
+   },
+   {
+    "title": "Vanessa Kirby Discusses Sue Storms Dark Side in the MCU",
+    "url": "https://www.suaralandak.co.id/en/vanessa-kirby-sue-storm-malice",
+    "source": "www.suaralandak.co.id"
+   },
+   {
+    "title": "Vanessa Kirby’s Doom Confession Makes Avengers: Doomsday Worthy of a Rewatch",
+    "url": "https://fandomwire.com/vanessa-kirby-sue-storm-doctor-doom-dynamic-avengers-doomsday-rewatch/",
+    "source": "FandomWire"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "gianpiero lambiase",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 15:20:00 -0800",
+  "news": [
+   {
+    "title": "Lambiase baalt nog altijd van mislopen F1-titel met Verstappen",
+    "url": "https://racingnews365.nl/lambiase-baalt-nog-altijd-van-mislopen-f1-titel-met-verstappen",
+    "source": "RacingNews365"
+   },
+   {
+    "title": "Max Verstappen in tranen bij emotionele terugblik op samenwerking met Gianpiero Lambiase",
+    "url": "https://www.formule1.nl/nieuws/verstappen-in-tranen-na-terugblik-op-samenwerking-met-lambiase/",
+    "source": "Formule1.nl"
+   },
+   {
+    "title": "Max Verstappen deelt bij vertrek trouwe rechterhand plaagstoot uit aan McLaren: 'Ze moeten onthouden wie de beste is'",
+    "url": "https://sportnieuws.nl/formule-1/nieuws/max-verstappen-deelt-bij-vertrek-trouwe-rechterhand-plaagstoot-uit-aan-mclaren-ze-moeten-onthouden-wie-de-beste-is-2026121811004667337/",
+    "source": "Sportnieuws.nl"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "luke woodhouse",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 15:10:00 -0800",
+  "news": [
+   {
+    "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+    "url": "https://www.pdc.tv/news/2026/december/19/Emotional-Aspinall-produces-stellar-display-day-nine",
+    "source": "PDC"
+   },
+   {
+    "title": "World Darts Championship LIVE: Nitin Kumar, Nathan Aspinall and Luke Woodhouse all in first-round action at Alexandra Palace",
+    "url": "https://www.skysports.com/darts/live-blog/13623768/world-darts-championship-dave-chisnall-danny-noppert-and-nathan-aspinall-all-in-first-round-action-at-alexandra-palace",
+    "source": "Sky Sports"
+   },
+   {
+    "title": "PDC World Darts Championship 2027: Predictions, betting tips, acca, order of play and TV time for Saturday December 19",
+    "url": "https://www.sportinglife.com/darts/news/pdc-world-darts-championship-2027-predictions-betting-tips-acca-order-of-play-and-tv-time-for-saturday-december-19/236130",
+    "source": "Sporting Life"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "viaplay darts",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 15:10:00 -0800",
+  "news": [
+   {
+    "title": "Speelschema WK darts | Bekijk hier het programma van de eerste en tweede ronde in Ally Pally",
+    "url": "https://www.ad.nl/darts/speelschema-wk-darts-bekijk-hier-het-programma-van-de-eerste-en-tweede-ronde-in-ally-pally~a67d3fee/",
+    "source": "AD.nl"
+   },
+   {
+    "title": "Speelschema WK darten: vandaag is het de beurt aan Michael van Gerwen",
+    "url": "https://www.telegraaf.nl/sport/darts/speelschema-wk-darten-vandaag-is-het-de-beurt-aan-michael-van-gerwen/165305898.html",
+    "source": "De Telegraaf"
+   },
+   {
+    "title": "'Goed bezig!' 🤑 Het prijzengeld voor de winnaar van het ...",
+    "url": "https://sportnieuws.nl/short/goed-bezig-het-prijzengeld-voor-de-winnaar-van-het-wk-darts-staat-al-op-het-astronomische-bedrag-van-17992234787885052/",
+    "source": "Sportnieuws.nl"
+   }
+  ],
+  "geo": "NL",
+  "lang": "nl",
+  "country": "Nederland",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets - lakers",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 17:50:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+    "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Lakers Nuggets Basketball",
+    "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_1945aa7e-a5a7-5806-9213-336fabaf2263.html",
+    "source": "Idaho State Journal"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mavericks - bulls",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 17:20:00 -0800",
+  "news": [
+   {
+    "title": "Cooper Flagg Ties LeBron James’ Record In Final Teenage Game",
+    "url": "https://dallassportsjournal.com/cooper-flagg-lebron-james-teenage-scoring-record-mavericks/",
+    "source": "Dallas Hoops Journal"
+   },
+   {
+    "title": "Bulls Get ROCKED in Dallas! Chicago's Defense COLLAPSES in 21-Point Loss | LIVE Postgame",
+    "url": "https://bvmsports.com/2026/12/19/bulls-get-rocked-in-dallas-chicagos-defense-collapses-in-21-point-loss-live-postgame/",
+    "source": "BVM Sports"
+   },
+   {
+    "title": "Chicago Bulls at Dallas Mavericks - NBA Game Summary - Dec 19, 2026",
+    "url": "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
+    "source": "USA Today"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nicole kidman",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 17:20:00 -0800",
+  "news": [
+   {
+    "title": "Nicole Kidman Shares Her Love of Christmas in Rare Glimpse of Her Holiday Decorations",
+    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/nicole-kidman-shares-her-love-231419269.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Nicole Kidman Shares Her Love of Christmas in Rare Glimpse of Her Holiday Decorations",
+    "url": "https://parade.com/celebrities/nicole-kidman-shares-her-love-of-christmas-in-rare-glimpse-of-her-holiday-decorations",
+    "source": "Parade Magazine"
+   },
+   {
+    "title": "Nicole Kidman's (Very) R-Rated 115-Minute Thriller Is Officially Being Cut From Free Streaming",
+    "url": "https://movieweb.com/babygirl-nicole-kidman-streaming-free-december-2026/",
+    "source": "MovieWeb"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nfl",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 17:10:00 -0800",
+  "news": [
+   {
+    "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
+    "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Super Bowl preview? NFL.com analyst backs Bills to beat the surging Bears",
+    "url": "https://www.marca.com/en/nfl/super-bowl/2026/12/19/super-bowl-preview-nfl-com-analyst-backs-bills-to-beat-the-surging-bears.html",
+    "source": "MARCA"
+   },
+   {
+    "title": "Who are the announcers for the Bears vs Bills game on Saturday? NFL Week 15 commentators",
+    "url": "https://en.as.com/nfl/who-are-the-announcers-for-the-bears-vs-bills-game-nfl-week-15-commentators-f202612-n/",
+    "source": "Diario AS"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "absentismo laboral",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 17:00:00 -0800",
+  "news": [
+   {
+    "title": "Los costes laborales marcan un nuevo récord y España y alcanzan los 3.219 euros por trabajador - Libre Mercado",
+    "url": "https://www.libertaddigital.com/libremercado/2026-12-19/los-costes-laborales-marcan-un-nuevo-record-alcanzan-su-maximo-de-los-ultimos-26-anos-con-3-219-euros-por-trabajador-7506767/",
+    "source": "Libertad Digital"
+   },
+   {
+    "title": "El coste laboral alcanza los 3.219 euros mensuales y Adecco alerta de un absentismo que roza el 8%",
+    "url": "https://www.marca.com/tiramillas/economia/2026/12/19/coste-laboral-alcanza-3-219-euros-mensuales-adecco-alerta-absentismo-roza-8.html",
+    "source": "MARCA"
+   },
+   {
+    "title": "La subida del coste laboral de las empresas se atenúa por segundo trimestre consecutivo",
+    "url": "https://elpais.com/economia/2026-12-17/la-subida-del-coste-laboral-de-las-empresas-se-atenua-por-segundo-trimestre-consecutivo.html",
+    "source": "EL PAÍS"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "real zaragoza contra hercules cf",
+  "traffic": "5000+",
+  "pubDate": "Sat, 19 Dec 2026 16:30:00 -0800",
+  "news": [
+   {
+    "title": "Resumen del partido Real Zaragoza-Hércules: resultado, goles, vídeos, ocasiones...",
+    "url": "https://www.heraldo.es/noticias/deportes/futbol/real-zaragoza/2026/12/19/partido-real-zaragoza-levante-resultado-cronica-directo-2078539.html",
+    "source": "Heraldo de Aragón"
+   },
+   {
+    "title": "Pesadilla (cantada) antes de Navidad para el Hércules CF",
+    "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/pesadilla-cantada-antes-de-navidad-para-el-hercules-cf",
+    "source": "Alicante Plaza"
+   },
+   {
+    "title": "'Papau' Noel regala una goleada para un Zaragoza imparable",
+    "url": "https://www.marca.com/futbol/zaragoza/2026/12/19/papau-noel-regala-goleada-zaragoza-imparable.html",
+    "source": "MARCA"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "celine dion",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 16:30:00 -0800",
+  "news": [
+   {
+    "title": "Céline Dion remembers late husband René Angélil on their 32nd wedding anniversary",
+    "url": "https://www.hola.com/us/celebrities/20261219941988/celine-dion-remembers-late-husband-rene-angelil-on-their-32nd-wedding-anniversary/",
+    "source": "HOLA"
+   },
+   {
+    "title": "Celine Dion’s 3 Bearded Sons Look So Grown up Wrapped in a Sweet Hug With Their Mom",
+    "url": "https://parade.com/news/celine-dions-3-bearded-sons-look-so-grown-up-hug-with-mom",
+    "source": "Parade Magazine"
+   },
+   {
+    "title": "Licensable video: Céline Dion et ses fils réunis en photo pour son anniversaire de mariage avec René Angelil",
+    "url": "https://www.reutersconnect.com/item/celine-dion-et-ses-fils-reunis-en-photo-pour-son-anniversaire-de-mariage-avec-rene-angelil/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTg0MzI",
+    "source": "Reuters Connect"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "hay escena post creditos en doomsday",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 16:00:00 -0800",
+  "news": [
+   {
+    "title": "He visto la escena post-créditos de 'Vengadores: Doomsday'. Te explico qué significa para 'Secret Wars', lo próximo de Marvel, y si merece la pena quedarse a verla",
+    "url": "https://www.espinof.com/estrenos/he-visto-escena-post-creditos-vengadores-doomsday-te-explico-que-significa-para-secret-wars-merece-pena-quedarse-a-verla",
+    "source": "Espinof"
+   },
+   {
+    "title": "Las escenas post-créditos de 'Vengadores: Doomsday', explicada: El camino a 'Vengadores: Secret Wars'",
+    "url": "https://www.sensacine.com/noticias/cine/noticia-1000237914/",
+    "source": "SensaCine.com"
+   },
+   {
+    "title": "Críticas a Disney por cobrar más por una escena de 'Avengers Doomsday'",
+    "url": "https://es.euronews.com/2026/12/18/disney-y-marvel-afrontan-criticas-por-monetizar-la-escena-postcreditos-de-avengers-doomsda",
+    "source": "Euronews.com"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "daniel betancourt",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 15:50:00 -0800",
+  "news": [
+   {
+    "title": "Fallece el cantante ecuatoriano Daniel Betancourth",
+    "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/fallece-daniel-betancourth-136415/",
+    "source": "Teleamazonas"
+   },
+   {
+    "title": "Muere Daniel Betancourth a los 46 años: el cantante y exparticipante de MasterChef que conmocionó a Ecuador",
+    "url": "https://www.tvazteca.com/aztecauno/famosos/muere-querido-exparticipante-de-masterchef-a-los-46-anos-de-forma-inesperada-esto-se-sabe/",
+    "source": "TV Azteca"
+   },
+   {
+    "title": "Este fue Daniel Betancourth, el guayaquileño que sentía “una deuda enorme” con su ciudad",
+    "url": "https://www.eluniverso.com/entretenimiento/gente/este-fue-daniel-betancourth-el-guayaquileno-que-sentia-una-deuda-enorme-con-su-ciudad-nota/",
+    "source": "El Universo"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fran rivera",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 15:50:00 -0800",
+  "news": [
+   {
+    "title": "La faceta secreta de Fran Rivera como empresario y creador de una marca de pañuelos: «No hay que ser un gran diseñador»",
+    "url": "https://theobjective.com/gente/2026-12-16/fran-rivera-empresario-creador-marca-panuelos-no-gran-disenador/",
+    "source": "The Objective"
+   },
+   {
+    "title": "El refugio de Fran Rivera cerca de El Rocío: una finca tradicional andaluza y con vistas al campo que comparte con Lourdes Montes",
+    "url": "https://www.trendencias.com/viajes/refugio-fran-rivera-cerca-rocio-finca-tradicional-andaluza-vistas-al-campo-que-comparte-lourdes-montes",
+    "source": "Trendencias"
+   },
+   {
+    "title": "El refugio de Fran Rivera cerca de El Rocío: una finca con techos de madera y vistas al campo que comparte con Lourdes Montes",
+    "url": "https://www.abc.es/sevilla/economia/inmobiliario/refugio-fran-rivera-cerca-rocio-finca-techos-20261211193032-nts.html",
+    "source": "ABC"
+   }
+  ],
+  "geo": "ES",
+  "lang": "es",
+  "country": "España",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "stellantis",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Stellantis sulle montagne russe: Filosa sotto pressione, fondi speculativi in agguato",
+    "url": "https://www.corriere.it/economia/finanza/26_dicembre_19/stellantis-sulle-montagne-russe-filosa-sotto-pressione-fondi-speculativi-in-agguato-fdf8c0d8-b483-4a4b-831e-3893234fdxlk.shtml",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "Stellantis dopo il minimo storico chiude in rialzo in Borsa, analisti cauti",
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/stellantis-dopo-il-minimo-storico-chiude-in-rialzo-in-borsa-analisti-cauti_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
+    "source": "ANSA"
+   },
+   {
+    "title": "Stellantis, alta tensione sul titolo. Urso: “Monitoriamo il loro piano”",
+    "url": "https://www.repubblica.it/economia/2026/12/18/news/stellantis_alta_tensione_sul_titolo_urso_monitoriamo_il_loro_piano-425808868/",
+    "source": "la Repubblica"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "tassa",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Exit tax, il cambio nella Manovra: come funziona la tassa sui ricchi che si trasferiscono nei paradisi fiscali",
+    "url": "https://www.corriere.it/economia/finanza/26_dicembre_19/exit-tax-la-tassa-sui-ricchi-che-lasciano-l-italia-si-restringe-scatta-sopra-i-2-milioni-e-solo-verso-i-paradisi-fiscali-8c21da50-d62f-4281-94e4-f2eaf07d7xlk.shtml",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "Imposte, previdenza e sgravi: le novità della legge di Bilancio",
+    "url": "https://www.lastampa.it/economia/2026/12/20/news/manovra_legge_bilancio_governo_imposte_previdenza_sgravi_le_novita-15832848/",
+    "source": "La Stampa"
+   },
+   {
+    "title": "Cambia ancora la flat tax sui giovani lavoratori: favoriti i pochi con redditi alti",
+    "url": "https://www.ilfattoquotidiano.it/2026/12/18/bonus-lavoratori-under-30-premiati-pochi-redditi-alti-favorite-imprese/8606944/",
+    "source": "Il Fatto Quotidiano"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "meteorologia",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "Programa da Ufal vai qualificar mulheres jovens nas áreas de meteorologia e recursos hídricos",
+    "url": "https://noticias.ufal.br/ufal/noticias/2026/12/programa-da-ufal-vai-qualificar-mulheres-jovens-nas-areas-de-meteorologia-e-recursos-hidricos",
+    "source": "Universidade Federal de Alagoas"
+   },
+   {
+    "title": "Projeto prevê 110 vagas para mulheres jovens em curso sobre chuvas e cheias em Maceió",
+    "url": "https://www.tribunadosertao.com.br/alagoas/2026/12/19/1049288-projeto-preve-110-vagas-para-mulheres-jovens-em-curso-sobre-chuvas-e-cheias-em-maceio",
+    "source": "Tribuna do Sertão"
+   },
+   {
+    "title": "Defesa Civil de São Carlos alerta para novas chuvas e rajadas de vento até terça",
+    "url": "https://saocarlos.portaldacidade.com/noticias/cidade/defesa-civil-de-sao-carlos-alerta-para-novas-chuvas-e-rajadas-de-vento-ate-terca-1437",
+    "source": "portaldacidade.com"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Readers following rain, floods and storm alerts care about people exposed to bad weather, and this family is living through winter in a torn tent."
+ },
+ {
+  "trend": "buono pasto",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "Protesta davanti al Polo logistico Tigros di Cassano. «Buoni pasto e dignità»",
+    "url": "https://www.malpensa24.it/cassano-magnago-sciopero-tigros/",
+    "source": "malpensa24"
+   },
+   {
+    "title": "Scontro sui buoni pasto al polo logistico Tigros di Cassano Magnago: tavolo decisivo per evitare il blocco",
+    "url": "https://www.prealpina.it/news/economia/593797/scontro-sui-buoni-pasto-al-polo-logistico-tigros-di-cassano-magnago-tavolo-decisivo-per-evitare-il-blocco.html",
+    "source": "La Prealpina"
+   },
+   {
+    "title": "Buono pasto, lavoratori in agitazione al polo logistico Tigros",
+    "url": "https://www.collettiva.it/copertine/lavoro/buono-pasto-agitazione-tigros-cassano-magnago-mm04nj6u",
+    "source": "Collettiva"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "20 dicembre",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:40:00 -0800",
+  "news": [
+   {
+    "title": "Oroscopo di domenica 20 dicembre 2026: ottimo Sagittario e Pesci volano, altri due segni sorridono",
+    "url": "https://www.gazzetta.it/oroscopo/storie/19-12-2026/oroscopo-domenica-20-dicembre-2026-le-previsioni-dei-12-segni/ariete.shtml",
+    "source": "La Gazzetta dello Sport"
+   },
+   {
+    "title": "Oroscopo Toro Paolo Fox di oggi: le previsioni del 20 dicembre",
+    "url": "https://www.corriere.it/oroscopo/oggi-20-12-2026-toro-di-paolo-fox/",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "20 Dicembre: oroscopo segno per segno e almanacco",
+    "url": "https://www.veronasera.it/social/20-dicembre-oroscopo-segno-per-segno-e-almanacco.html",
+    "source": "VeronaSera"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mcdonald",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:10:00 -0800",
+  "news": [
+   {
+    "title": "Arizona Man Goes To McDonald’s Drive-Thru. Something Very Strange Is Going Down: ‘I Live In GTA’",
+    "url": "https://brobible.com/culture/article/arizona-mcdonalds-rave-christmas-lights-show/",
+    "source": "BroBible"
+   },
+   {
+    "title": "McDonald’s punta sul Veneto: «Otto fornitori locali, oltre 50mila clienti al giorno e 4,4 milioni di caffè» 1.500 nuovi assunti in tre anni",
+    "url": "https://www.ilgazzettino.it/nordest/rovigo/mcdonald_s_lavoro_assunzioni_veneto-9961779.html",
+    "source": "Il Gazzettino"
+   },
+   {
+    "title": "Here's How Much $5,000 in McDonald's Stock Could Pay You in Dividends Over the Next 10 Years",
+    "url": "https://www.fool.com/investing/2026/12/15/heres-how-much-5000-in-mcdonalds-stock-could-pay-you-in-dividends-over-the-next-10-years/",
+    "source": "The Motley Fool"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ricercatore google si dimette",
+  "traffic": "5000+",
+  "pubDate": "Sat, 19 Dec 2026 18:50:00 -0800",
+  "news": [
+   {
+    "title": "AI, capo ricercatore di Google si dimette: «Se il settore non rallenta rischiamo una Chernobyl dell'intelligenza artificiale»",
+    "url": "https://www.corriere.it/tecnologia/26_dicembre_18/ia-capo-ricercatore-di-google-si-dimette-se-il-settore-non-rallenta-rischiamo-una-chernobyl-dell-intelligenza-artificiale-7c8fb4ac-2248-48ba-aeef-2587e6c3dxlk.shtml",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "Ricercatore di Google si dimette e lancia l'allarme su una 'Chernobyl dell'IA'",
+    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/ricercatore-di-google-si-dimette-e-lancia-lallarme-su-una-chernobyl-dellia_9e70cd2d-d738-4d99-8069-74a0d814983f.html",
+    "source": "ANSA"
+   },
+   {
+    "title": "Google, si dimette un altro ingegnere: «L’AI sta correndo troppo»",
+    "url": "https://www.ilsole24ore.com/art/google-si-dimette-altro-ingegnere-l-ai-sta-correndo-troppo-AJFWnNrC",
+    "source": "Il Sole 24 ORE"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets - lakers",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 18:10:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+    "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Lakers Nuggets Basketball",
+    "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_1945aa7e-a5a7-5806-9213-336fabaf2263.html",
+    "source": "Idaho State Journal"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "esenzione",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 18:10:00 -0800",
+  "news": [
+   {
+    "title": "Ok della commissione Bilancio alla manovra, domani in Aula. Sì a Quota 64 e al silenzio-assenso sul condono",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+    "source": "ANSA"
+   },
+   {
+    "title": "Manovra, le novità: Quota 64, taglio Ires, condono e un fondo per Crans. Previste anche misure contro la violenza economica. Domani il testo in Aula",
+    "url": "https://www.corriere.it/economia/pensioni/26_dicembre_19/manovra-pensioni-via-libera-all-emendamento-che-introduce-quota-64-in-via-sperimentale-da-maggio-2027-fdd7e986-4c2b-4c8d-a859-45e343f31xlk.shtml",
+    "source": "Corriere della Sera"
+   },
+   {
+    "title": "Manovra 2027, ok alla Camera dopo una maratona di 17 ore: domani il testo in aula",
+    "url": "https://www.repubblica.it/economia/2026/12/19/news/manovra_ok_alla_camera_dopo_maratona_di_17_ore_condono_con_il_silenzio-assenso_pensioni_quota_64_da_maggio_il_testo_dom-425809321/",
+    "source": "la Repubblica"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mavericks - bulls",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 18:10:00 -0800",
+  "news": [
+   {
+    "title": "Mavericks 128-107 Bulls (Dec 19, 2026) Game Recap",
+    "url": "https://www.espn.com/nba/recap/_/gameId/401910147",
+    "source": "ESPN"
+   },
+   {
+    "title": "Chicago Bulls at Dallas Mavericks - NBA Game Summary - Dec 19, 2026",
+    "url": "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=4",
+    "source": "USA Today"
+   },
+   {
+    "title": "Bulls Mavericks Basketball",
+    "url": "https://www.palestineherald.com/sports/bulls-mavericks-basketball/image_80d4732b-554d-57ec-b9b6-061644289a36.html",
+    "source": "Palestineherald.com"
+   }
+  ],
+  "geo": "IT",
+  "lang": "it",
+  "country": "Italia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "explosion i serbien",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "Serbien: Erst eine fatale Kettenreaktion, dann die Apokalypse",
+    "url": "https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92",
+    "source": "Spiegel"
+   },
+   {
+    "title": "Ukraine-Krieg im Liveticker: +++ 22:19 US-Geheimdienste vermuten Moskau hinter Explosion in Serbien +++",
+    "url": "https://www.n-tv.de/politik/22-19-US-Geheimdienste-vermuten-Moskau-hinter-Explosion-in-Serbien-id30859357.html",
+    "source": "n-tv.de"
+   },
+   {
+    "title": "Explosionsserie bei Belgrad: Ursache noch unklar",
+    "url": "https://on.orf.at/video/14352560/16208460/explosionsserie-bei-belgrad-ursache-noch-unklar",
+    "source": "ORF ON"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "immigration",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 17:30:00 -0800",
+  "news": [
+   {
+    "title": "US says thousands of Somali refugees could be deported",
+    "url": "https://www.bbc.com/news/articles/c60qjqldx1kxo",
+    "source": "BBC"
+   },
+   {
+    "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+    "url": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+    "source": "Fox News"
+   },
+   {
+    "title": "Trump administration clears way to begin deporting thousands of Somali refugees",
+    "url": "https://www.cnn.com/2026/12/18/politics/trump-administration-deport-somali-refugees",
+    "source": "CNN"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Displaced families and refugees losing safety and stability, like a family forced to move eight times and living in a tent"
+ },
+ {
+  "trend": "sharon stone",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 15:00:00 -0800",
+  "news": [
+   {
+    "title": "Sharon Stone & Ramy Youssef Film Steamy Kiss Scene for A24 Comedy Movie ‘Martha & Muhammad’ in NYC (Photos)",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/sharon-stone-ramy-youssef-film-021028502.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "The 68-year-old Hollywood star's kissing scene caused a stir! There is a 33-year age gap between them",
+    "url": "https://en.haberler.com/the-68-year-old-hollywood-star-s-kissing-scene-2361479/",
+    "source": "Haberler.com"
+   },
+   {
+    "title": "Sharon Stone and Amanda Seyfried Movie to Film on the Upper East Side Tomorrow",
+    "url": "https://eastsidefeed.com/arts-and-entertainment/sharon-stone-and-amanda-seyfried-movie-to-film-on-the-upper-east-side-tomorrow/",
+    "source": "East Side Feed"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "roblox wrapped",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 14:30:00 -0800",
+  "news": [
+   {
+    "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
+    "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
+    "source": "Roblox"
+   },
+   {
+    "title": "A Hawkesbury family guide to the online games Australians played most in 2026",
+    "url": "https://www.hawkesburygazette.com/a-hawkesbury-family-guide-to-the-online-games-australians-played-most-in-2026/",
+    "source": "Hawkesbury Gazette"
+   },
+   {
+    "title": "Why was shawarma a top Roblox search in 2026? Players wanted a horror game",
+    "url": "https://www.nacionale.com/en/articles/why-was-shawarma-top-roblox-search-2026-scary-shawarma-kiosk",
+    "source": "Nacionale"
+   }
+  ],
+  "geo": "SE",
+  "lang": "sv",
+  "country": "Sverige",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "eric weinberg",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 17:20:00 -0800",
+  "news": [
+   {
+    "title": "Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts",
+    "url": "https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html",
+    "source": "The New York Times"
+   },
+   {
+    "title": "‘Scrubs’ Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault",
+    "url": "https://variety.com/2026/tv/news/scrubs-writer-eric-weinberg-convicted-rape-1236969334/",
+    "source": "Variety"
+   },
+   {
+    "title": "‘Scrubs’ Producer Eric Weinberg Convicted of Sexually Assaulting 7 Women",
+    "url": "https://people.com/scrubs-producer-eric-weinberg-convicted-of-sexually-assaulting-7-women-12395994",
+    "source": "People.com"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fc barcelona mot real sociedad tabeller",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 15:00:00 -0800",
+  "news": [
+   {
+    "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+    "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+    "source": "BBC"
+   },
+   {
+    "title": "Barcelona 3-0 Real Sociedad (Dec 19, 2026) Game Analysis",
+    "url": "https://www.espn.com/soccer/report/_/gameId/401882762",
+    "source": "ESPN"
+   },
+   {
+    "title": "Barcelona vs. Real Sociedad Predictions: Why Raphinha Goal Is Not Guaranteed",
+    "url": "https://www.si.com/soccer/barcelona-vs-real-sociedad-predictions-la-liga-12-19-26",
+    "source": "Sports Illustrated"
+   }
+  ],
+  "geo": "NO",
+  "lang": "no",
+  "country": "Norge",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "الكونغرس الأمريكي",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "إدارة ترامب تواجه انتقادات في الكونغرس بسبب خطة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل",
+    "url": "https://www.bbc.com/arabic/articles/cmwy5y06dw49o",
+    "source": "BBC"
+   },
+   {
+    "title": "أميركا تسارع لإرسال أسلحة لإسرائيل بـ7 مليارات دولار.. صحيفة تكشف",
+    "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/19/%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D8%B3%D8%A7%D8%B1%D8%B9-%D9%84%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D8%A7%D8%B3%D9%84%D8%AD%D8%A9-%D9%84%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D9%807-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%B5%D8%AD%D9%8A%D9%81%D8%A9-%D8%AA%D9%83%D8%B4%D9%81",
+    "source": "العربية"
+   },
+   {
+    "title": "واشنطن تتجه لإبرام صفقات تسليح جديدة لإسرائيل بمليارات الدولارات",
+    "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261219-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D8%A5%D8%A8%D8%B1%D8%A7%D9%85-%D8%B5%D9%81%D9%82%D8%A7%D8%AA-%D8%AA%D8%B3%D9%84%D9%8A%D8%AD-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D8%AA",
+    "source": "مونت كارلو الدولية"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Arms shipments to Israel are about the war that destroyed the family's Rafah home and drove them from place to place."
+ },
+ {
+  "trend": "australia vs sri lanka",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "SLW vs AUSW, 2nd ODI, Australia Women tour of Sri Lanka, 2026 - Commentary",
+    "url": "https://www.cricbuzz.com/live-cricket-scores/178480/slw-vs-ausw-2nd-odi-australia-women-tour-of-sri-lanka-2026",
+    "source": "Cricbuzz"
+   },
+   {
+    "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+    "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "3rd ODI: Australia Women vs Sri Lanka Women – Squads, Preview and Live Streaming Details at Dambulla",
+    "url": "https://femalecricket.com/australia-women-tour-of-sri-lanka-2026/101738-3rd-odi-australia-women-vs-sri-lanka-women-squads-preview-and-live-streaming-details-at-dambulla.html",
+    "source": "Female Cricket"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "منصه",
+  "traffic": "5000+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "«إحكام» تعلن 259 طلب تملك في نجران.. و48% من العقارات زراعية",
+    "url": "https://www.okaz.com.sa/local/saudi-arabia/2281503",
+    "source": "عكاظ"
+   },
+   {
+    "title": "ملفات عقارية شائكة منذ 60 عاماً .. بدء تسليم الصكوك المستوفية للضوابط",
+    "url": "https://sabq.org/article/6glh9s6",
+    "source": "صحيفة سبق الإلكترونية"
+   },
+   {
+    "title": "\"إحكام\" تبدأ إصدار صكوك التملك .. إعادة أصول عقارية إلى دائرة الاستثمار والتداول",
+    "url": "https://www.aleqt.com/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A5%D8%AD%D9%83%D8%A7%D9%85-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%B5%D9%83%D9%88%D9%83-%D8%A7%D9%84%D8%AA%D9%85%D9%84%D9%83-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B5%D9%88%D9%84-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84-17649",
+    "source": "الاقتصادية"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "بنيامين نتنياهو",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "news": [
+   {
+    "title": "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
+    "url": "https://www.alarabiya.net/arab-and-world/2026/12/20/%D8%AA%D9%84-%D8%A7%D8%A8%D9%8A%D8%A8-%D8%AA%D8%B4%D8%AA%D8%B9%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%AA%D9%88%D8%AB%D9%82",
+    "source": "العربية"
+   },
+   {
+    "title": "نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
+    "url": "https://www.skynewsarabia.com/middle-east/1912390-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%AA%D9%87%D9%85%D9%87-%D8%A8%D8%AC%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%87%D9%84%D9%8A%D8%A9",
+    "source": "سكاي نيوز عربية"
+   },
+   {
+    "title": "اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها",
+    "url": "https://www.aljazeera.net/news/2026/12/19/%D8%B9%D8%A7%D8%AC%D9%84-%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1",
+    "source": "الجزيرة نت"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "زلزال تركيا",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "زلزال يضرب شرق تركيا.. وتسجيل 26 هزة ارتدادية",
+    "url": "https://www.alarabiya.net/arab-and-world/2026/12/20/%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D9%8A%D8%B6%D8%B1%D8%A8-%D8%B4%D8%B1%D9%82-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-26-%D9%87%D8%B2%D8%A9-%D8%A7%D8%B1%D8%AA%D8%AF%D8%A7%D8%AF%D9%8A%D8%A9",
+    "source": "العربية"
+   },
+   {
+    "title": "هزات ارتدادية تضرب شرق تركيا بعد زلزال بقوة 5.5 درجة",
+    "url": "https://www.okaz.com.sa/variety/na/2281583",
+    "source": "عكاظ"
+   },
+   {
+    "title": "تركيا: زلزال بقوة 5.7 درجات يضرب قضاء مرادية بولاية وان",
+    "url": "https://sabq.org/article/6WzZFN7",
+    "source": "صحيفة سبق الإلكترونية"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Readers searching earthquakes and aftershocks will understand losing a home and living in unsafe shelter, as this family has."
+ },
+ {
+  "trend": "car",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:40:00 -0800",
+  "news": [
+   {
+    "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
+    "url": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff",
+    "source": "WSJ"
+   },
+   {
+    "title": "Tesla Begins Taking Orders For Personal Cybercabs",
+    "url": "https://www.legal500.com/intelligence/united-states/technology/tesla-begins-taking-orders-for-personal-cybercabs",
+    "source": "Legal 500"
+   },
+   {
+    "title": "Touring a car that cannot be driven in over a dozen cities, what is Tesla fighting for?",
+    "url": "https://autonews.gasgoo.com/articles/news/touring-a-car-that-cannot-be-driven-in-over-a-dozen-cities-what-is-tesla-fighting-for-2131426694069936129",
+    "source": "Gasgoo"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets vs lakers",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 19:00:00 -0800",
+  "news": [
+   {
+    "title": "How to Watch Lakers vs. Nuggets for Free: TV Channels, Live Stream Options",
+    "url": "https://sports.yahoo.com/nba/articles/watch-lakers-vs-nuggets-free-005700897.html",
+    "source": "Yahoo Sports"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Lakers Nuggets Basketball",
+    "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_1945aa7e-a5a7-5806-9213-336fabaf2263.html",
+    "source": "Idaho State Journal"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "weather today",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:00:00 -0800",
+  "news": [
+   {
+    "title": "Kauai Weather Forecast for December 19, 2026",
+    "url": "https://kauainownews.com/2026/12/18/kauai-weather-forecast-for-december-19-2026/",
+    "source": "Kauai Now"
+   },
+   {
+    "title": "Kauai Weather Forecast for December 14, 2026",
+    "url": "https://kauainownews.com/2026/12/13/kauai-weather-forecast-for-december-14-2026/",
+    "source": "Kauai Now"
+   },
+   {
+    "title": "Cold weather forecast for 26 Thai provinces on December 21",
+    "url": "https://www.nationthailand.com/news/general/40074830",
+    "source": "Nation Thailand"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Cold winter forecasts speak to what a family sharing one torn tent faces through the winter nights."
+ },
+ {
+  "trend": "عدن",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 18:50:00 -0800",
+  "news": [
+   {
+    "title": "فيديو منسوب لـ\"تعزيزات سعودية كبيرة في طريقها إلى عدن\".. هذه حقيقته",
+    "url": "https://arabic.cnn.com/middle-east/article/2026/12/20/video-purportedly-showing-major-saudi-reinforcements-on-their-way-to-aden",
+    "source": "CNN Arabic"
+   },
+   {
+    "title": "عبور رتل عسكري من شبوة باتجاه عدن",
+    "url": "https://almahriah.net/top-news/%D8%B9%D8%A8%D9%88%D8%B1-%D8%B1%D8%AA%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%85%D9%86-%D8%B4%D8%A8%D9%88%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%B9%D8%AF%D9%86",
+    "source": "المهرية نت"
+   },
+   {
+    "title": "تعزيزات سعودية لعدن مع استعدادها لطي صفحة الانتقالي رسمياً",
+    "url": "https://alkhabaralyemeni.net/2026/12/19/368217/",
+    "source": "الخبر اليمني"
+   }
+  ],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "درجة الحرارة الان",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 18:50:00 -0800",
+  "news": [],
+  "geo": "SA",
+  "lang": "ar",
+  "country": "السعودية",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Someone checking the temperature on a cold day can picture a nine-person family with no warm shelter."
+ },
+ {
+  "trend": "australia vs sri lanka",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "SLW vs AUSW, 2nd ODI, Australia Women tour of Sri Lanka, 2026 - Commentary",
+    "url": "https://www.cricbuzz.com/live-cricket-scores/178480/slw-vs-ausw-2nd-odi-australia-women-tour-of-sri-lanka-2026",
+    "source": "Cricbuzz"
+   },
+   {
+    "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+    "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Garth returns as Australia seek ODI series win in Dambulla",
+    "url": "https://www.cricket.com.au/news/4626437/australia-sri-lanka-third-odi-dambulla-toss-teams-selection-garth-schutt-knott-learoyd",
+    "source": "cricket.com.au"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "ക്രിക്കറ്റ്",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "ക്യാപ്റ്റൻ ഗില്ലിനും വിരാട് കോലിക്കും അപരാജിത സെഞ്ചറികൾ, ഇന്ത്യയ്ക്ക് ഒൻപതു വിക്കറ്റ് വിജയം, പരമ്പര",
+    "url": "https://www.manoramaonline.com/sports/cricket/2026/12/19/india-vs-sri-lanka-live-score-3rd-odi-live-score-match-highlights-rohit-sharma-virat-kohli.html",
+    "source": "Manorama Online"
+   },
+   {
+    "title": "റൺചേസിലെ ഇന്ത്യയുടെ ഏറ്റവും ഉയർന്ന കൂട്ടുകെട്ട്, റെക്കോഡ് കുറിച്ച് കോലിയും ഗില്ലും",
+    "url": "https://www.mathrubhumi.com/sports/cricket/india-vs-sri-lanka-3rd-odi-2026-gill-kohli-century-record-a8l9yele",
+    "source": "Mathrubhumi"
+   },
+   {
+    "title": "അഹമ്മദാബാദിൽ ഫൈനൽ പോരാട്ടം: ഇന്ത്യ – ശ്രീലങ്ക ഏകദിന പരമ്പര ജേതാക്കളെ ഇന്നറിയാം",
+    "url": "https://www.manoramanews.com/sports/cricket/2026/12/19/india-vs-sri-lanka-3rd-odi-decider-in-ahmedabad.html",
+    "source": "Manorama News"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "icc cwc qualifiers playoff",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [
+   {
+    "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+    "url": "https://www.cricbuzz.com/player-match-performance/match/178323/player/1452251/batting?inningsId=1",
+    "source": "Cricbuzz"
+   },
+   {
+    "title": "NEP vs CAN, 17th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Player Highlights",
+    "url": "https://www.cricbuzz.com/player-match-highlights/178323/2/1452296/bowling",
+    "source": "Cricbuzz"
+   },
+   {
+    "title": "Nepal confirm CWC27 Qualifier berth with win over Namibia",
+    "url": "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
+    "source": "ICC"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "israel",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:40:00 -0800",
+  "news": [
+   {
+    "title": "Police officers injured as Israel anti-government protests turn violent",
+    "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+    "source": "BBC"
+   },
+   {
+    "title": "Thousands join Israel’s biggest protest yet against new government",
+    "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets",
+    "url": "https://www.cnn.com/2026/12/19/middleeast/netanyahu-supporter-protest-israel-latam-intl",
+    "source": "CNN"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nam vs uae",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "news": [
+   {
+    "title": "trực tiếp bóng đá u23 việt nam vs uae",
+    "url": "http://phongkhongkhongquan.vn/sukien-20261220/truc-tiep-bong-da-u23-viet-nam-vs-uae/",
+    "source": "www.phongkhongkhongquan.vn"
+   },
+   {
+    "title": "trực tiếp bóng đá u22 việt nam vs argentina - Ứng dụng trên Google Play",
+    "url": "http://vannghequandoi.com.vn/sukien-20261219/truc-tiep-bong-da-u22-viet-nam-vs-argentina/",
+    "source": "Tạp chí Văn nghệ quân đội"
+   },
+   {
+    "title": "xem bóng đá việt nam vs lào - Ứng dụng trên Google Play",
+    "url": "https://huengaynay.vn/sukien-20261214/xem-bong-da-viet-nam-vs-lao/",
+    "source": "HueNgayNay"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "catherine pollard",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "news": [
+   {
+    "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+    "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "UN risks entering 2027 with no leader as Grynspan and Nusseibeh remain deadlocked",
+    "url": "https://www.thenationalnews.com/news/us/2026/12/17/un-risks-entering-2027-with-no-leader-as-grynspan-and-nusseibeh-remain-deadlocked/",
+    "source": "The National"
+   },
+   {
+    "title": "Curtains effectively drawn on Nusseibeh's UN bid for now as members plan caretaker",
+    "url": "https://www.middleeasteye.net/news/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker",
+    "source": "Middle East Eye"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets vs lakers",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:20:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets-Lakers injury report: All eyes on Denver's new trade additions",
+    "url": "https://nugglove.com/nuggets-lakers-injury-report-all-eyes-on-denver-s-new-trade-additions",
+    "source": "Nugg Love"
+   },
+   {
+    "title": "Doncic leads Los Angeles against Denver after 42-point showing",
+    "url": "https://apnews.com/article/luka-doncic-los-angeles-lakers-denver-nuggets-minnesota-timberwolves-c8f2c5e0bc32408ba68bb6e2731ea988",
+    "source": "AP News"
+   },
+   {
+    "title": "Lakers Nuggets Basketball",
+    "url": "https://www.dailyrecordnews.com/ap_news/sports/lakers-nuggets-basketball/image_63f7012a-66d7-5eac-a498-8f7563618315.html",
+    "source": "dailyrecordnews.com"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "погода",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 19:20:00 -0800",
+  "news": [
+   {
+    "title": "Морозы до −56 и туманы ожидаются в Якутии: прогноз погоды на 21 декабря",
+    "url": "https://ysia.ru/morozy-do-56-i-tumany-ozhidayutsya-v-yakutii-prognoz-pogody-na-21-dekabrya/",
+    "source": "ЯСИА"
+   },
+   {
+    "title": "-58°С! Зима в Якутии пошла ва-банк",
+    "url": "https://1sn.ru/58s-zima-v-iakutii-posla-va-bank",
+    "source": "Новости Якутии и Якутска | SakhaNews"
+   },
+   {
+    "title": "Сегодня в Якутии самый холодный день этой зимы",
+    "url": "https://sakhaday.ru/news/v-yakutii-zafiksirovali-samyy-holodnyy-den-etoy-zimy",
+    "source": "SakhaDay"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Extreme winter cold in Yakutia (down to -56°C) parallels a family sleeping through winter in a torn tent with no protection from the cold."
+ },
+ {
+  "trend": "मौसम",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 17:40:00 -0800",
+  "news": [
+   {
+    "title": "यूपी का मौसम: तीन दिन तक रहेगा कोहरे का असर, इन 11 जिलों में रेड अलर्ट; यहां के लिए शीत लहर की चेतावनी",
+    "url": "https://www.amarujala.com/lucknow/up-fog-to-persist-across-the-state-for-three-days-red-alert-issued-for-11-districts-2026-12-19",
+    "source": "Amar Ujala"
+   },
+   {
+    "title": "Aaj Ka Mausam: दिल्‍ली-NCR में अभी कितना गिरेगा पारा, कब तक मिलेगा घने कोहरे से छुटकारा, पहाड़ों पर क्‍या ह...",
+    "url": "https://hindi.news18.com/news/nation/imd-weather-update-today-20-december-delhi-ncr-up-uttarakhand-rajasthan-mp-bihar-weather-fog-alert-rain-snowfall-update-11070463.html",
+    "source": "News18 Hindi"
+   },
+   {
+    "title": "उत्तर प्रदेश में घना कोहरा और हिमाचल प्रदेश में भीषण ठंड का अलर्ट जारी",
+    "url": "https://newsonair.gov.in/hi/severe-cold-wave-alert-issued-for-uttar-pradesh-and-himachal-pradesh/",
+    "source": "News On AIR"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "A cold wave and dense fog across northern India mirror the winter cold a displaced family faces with little shelter or warm clothing."
+ },
+ {
+  "trend": "port of fujairah",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 16:50:00 -0800",
+  "news": [
+   {
+    "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+    "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+    "source": "Al Jazeera"
+   },
+   {
+    "title": "Satellite images show Fujairah port in UAE evacuated",
+    "url": "https://en.mehrnews.com/news/250223/Satellite-images-show-Fujairah-port-in-UAE-evacuated",
+    "source": "Mehr News Agency"
+   },
+   {
+    "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+    "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+    "source": "CNN"
+   }
+  ],
+  "geo": "AE",
+  "lang": "ar",
+  "country": "الإمارات",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "هيئة الاتصالات والفضاء والتقنية",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 21:00:00 -0800",
+  "news": [
+   {
+    "title": "قبل تعيين القيادات العليا.. قرار جديد يُلزم شركات الاتصالات بموافقة الهيئة",
+    "url": "https://www.alyaum.com/articles/6694788/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%82%D8%A8%D9%84-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D9%82%D8%B1%D8%A7%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D9%84%D8%B2%D9%85-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9",
+    "source": "alyaum"
+   },
+   {
+    "title": "«الاتصالات» تشترط عدم ممانعتها قبل أي تغيير جوهري في الإدارة العليا للمرخص له",
+    "url": "https://www.meanews.net/3465/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B4%D8%AA%D8%B1%D8%B7-%D8%B9%D8%AF%D9%85-%D9%85%D9%85%D8%A7%D9%86%D8%B9%D8%AA%D9%87%D8%A7-%D9%82%D8%A8%D9%84-%D8%A3%D9%8A/",
+    "source": "وكالة Mea News"
+   },
+   {
+    "title": "180 يوما حد أقصى لتكليف قيادات شركات الاتصالات مؤقتا",
+    "url": "https://www.alweeam.com.sa/1305225/2026/180-%D9%8A%D9%88%D9%85%D8%A7-%D8%AD%D8%AF-%D8%A3%D9%82%D8%B5%D9%89-%D9%84%D8%AA%D9%83%D9%84%D9%8A%D9%81-%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA/",
+    "source": "صحيفة الوئام"
+   }
+  ],
+  "geo": "KW",
+  "lang": "ar",
+  "country": "الكويت",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "fc barcelona vs real sociedad standings",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 15:00:00 -0800",
+  "news": [
+   {
+    "title": "Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
+    "url": "https://www.planetfootball.com/barcelona/raphinha-barcelona-scoring-chart-amazing-free-kick",
+    "source": "Planet Football"
+   },
+   {
+    "title": "Flick overtakes Luis Enrique and Guardiola and continues his march towards Rijkaard's historic record",
+    "url": "https://www.goal.com/en/news/flick-overtakes-luis-enrique-and-guardiola-and-continues-his-march-towards-rijkaard-s-historic-record/blt825c7c81dfe5c295",
+    "source": "Goal.com"
+   },
+   {
+    "title": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
+    "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "KW",
+  "lang": "ar",
+  "country": "الكويت",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "marques ackerman",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [
+   {
+    "title": "South Africa vs England LIVE: First Test, day three, Johannesburg - cricket score & updates",
+    "url": "https://www.bbc.com/sport/cricket/live/c4gyk2zez41t",
+    "source": "BBC"
+   },
+   {
+    "title": "Baker caps big week as England take control in Johannesburg | Gulf Times",
+    "url": "https://www.gulf-times.com/article/740516/sport/cricket/baker-caps-big-week-as-england-take-control-in-johannesburg",
+    "source": "Gulf Times"
+   },
+   {
+    "title": "Six fours in an over — where has Marques Ackerman been all this time?",
+    "url": "https://www.thetimes.com/sport/cricket/article/marques-ackerman-south-africa-england-kc9hr2ntj",
+    "source": "The Times"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "liverpool",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 10:50:00 -0800",
+  "news": [
+   {
+    "title": "Liverpool 2-1 Tottenham: Premier League – as it happened",
+    "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Roberto De Zerbi demands answers over Spurs penalty decision: 'We will wait for the excuse'",
+    "url": "https://www.skysports.com/football/news/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+    "source": "Sky Sports"
+   },
+   {
+    "title": "Tottenham press conference LIVE - De Zerbi on Solanke, Fernandes and Liverpool",
+    "url": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/tottenham-press-conference-live-de-35080093",
+    "source": "Football London"
+   }
+  ],
+  "geo": "QA",
+  "lang": "ar",
+  "country": "قطر",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "lakers",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Exclusive | Jonathan Kuminga on why he chose Timberwolves over Lakers: 'Things were just up and down'",
+    "url": "https://nypost.com/2026/12/19/sports/jonathan-kuminga-timberwolves-lakers-decision/",
+    "source": "New York Post"
+   },
+   {
+    "title": "Jonathan Kuminga is making the Lakers regret losing bidding war to Timberwolves",
+    "url": "https://lakeshowlife.com/jonathan-kuminga-making-lakers-regret-losing-bidding-war-timberwolves",
+    "source": "Lake Show Life"
+   },
+   {
+    "title": "Why Jonathan Kuminga Rejected Lakers’ $12M Starting Job Offer",
+    "url": "https://bvmsports.com/2026/12/19/why-jonathan-kuminga-rejected-lakers-12m-starting-job-offer/",
+    "source": "BVM Sports"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "掘金 - 湖人",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [
+   {
+    "title": "八村塁：作为掘金球员第一场就打湖人挺奇怪的 但是我很期待",
+    "url": "https://sports.sina.cn/nba/other/2026-12-20/detail-inketuut9767240.d.html?vt=4&pos=108&his=0",
+    "source": "Sina Sports"
+   },
+   {
+    "title": "湖人3天内第3战赴高原体能账怎么算",
+    "url": "https://www.nowscore.com/news/1308529.htm",
+    "source": "捷报比分网"
+   },
+   {
+    "title": "合格二当家！里夫斯在东契奇缺阵时率队4胜1负 场均39.2分6助",
+    "url": "http://m.zhibo8.com/news/web/nba/2026-12-20/6b275e84de60fnative.htm",
+    "source": "直播吧手机版"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "alice huang",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+    "url": "https://www.thestar.com.my/news/world/2026/12/17/lutnick-expects-alice-huang-indictment-defends-chip-controls-in-us-senate-hearing",
+    "source": "The Star"
+   },
+   {
+    "title": "Lutnick Slams Bessent to Senators Ahead of Nvidia Hearing Next Week",
+    "url": "https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc",
+    "source": "WSJ"
+   },
+   {
+    "title": "Lutnick says chip-tracking requirement in the works",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/lutnick-says-chip-tracking-requirement-in-the-works",
+    "source": "Free Malaysia Today"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "bayi",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "Bayi baru masuk empat bulan, mentua sibuk nak bawa cucu tinggal seminggu di KL - “Saya memang tak okey”",
+    "url": "https://www.mstar.com.my/lokal/viral/2026/12/20/bayi-baru-masuk-empat-bulan-mentua-sibuk-nak-bawa-cucu-tinggal-seminggu-di-kl---saya-memang-tak-okey",
+    "source": "mStar"
+   },
+   {
+    "title": "Bayi kembar siam Gaza meninggal dunia sebelum sempat dipindahkan | Sinar Harian",
+    "url": "https://www.sinarharian.com.my/article/809091/global/bayi-kembar-siam-gaza-meninggal-dunia-sebelum-sempat-dipindahkan",
+    "source": "Sinar Harian"
+   },
+   {
+    "title": "Seorang lagi bayi maut akibat kesejukan di Gaza",
+    "url": "https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/seorang-lagi-bayi-maut-akibat-kesejukan-di-gaza/",
+    "source": "Portal Berita RTM"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Babies dying from cold in Gaza's winter shelters, linking to a family freezing in a torn tent"
+ },
+ {
+  "trend": "ac milan vs como 1907",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "news": [
+   {
+    "title": "Milan - Como, en directo: Serie A, hoy en vivo",
+    "url": "https://as.com/futbol/internacional/milan-como-en-directo-serie-a-hoy-en-vivo-f202612-n/",
+    "source": "Diario AS"
+   },
+   {
+    "title": "«Puede jugar hasta los 60 años»: Cesc Fabregas elogia a Luka Modric, «un fenómeno» del Milan, antes de la visita del Como a San Siro",
+    "url": "https://es-us.noticias.yahoo.com/deportes/jugar-60-a%C3%B1os-cesc-fabregas-150836019.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Nico Paz anotó el gol con el que Como le empató a Milan 1 a 1",
+    "url": "https://www.lanueva.com/puntaalta/nota/2026-12-19-17-17-0-nico-paz-anoto-el-gol-con-el-que-como-le-empato-a-milan-1-a-1",
+    "source": "La Nueva Provincia"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "marvel avengers doomsday movie",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:00:00 -0800",
+  "news": [
+   {
+    "title": "Ant-Man’s Sponge Cake Recipe From ‘Avengers: Doomsday’: How to Make Your Own Version at Home",
+    "url": "https://www.justjared.com/2026/12/16/avengers-doomsday-ant-man-sponge-cake-recipe/",
+    "source": "Just Jared"
+   },
+   {
+    "title": "MCU Fans Are Certain an Emotional Avengers: Doomsday Death Didn’t Actually Happen",
+    "url": "https://www.yahoo.com/entertainment/movies/articles/mcu-fans-certain-emotional-avengers-211708738.html",
+    "source": "Yahoo"
+   },
+   {
+    "title": "Shocking Ant-Man Theory Uncovers a Hidden Link to Avengers: Secret Wars",
+    "url": "https://www.newsbreak.com/comingsoon-1584027/5078475744207-shocking-ant-man-theory-uncovers-a-hidden-link-to-avengers-secret-wars",
+    "source": "NewsBreak: Local News & Alerts"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "mavericks vs bulls",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 18:30:00 -0800",
+  "news": [
+   {
+    "title": "Cooper Flagg scores 48 as Mavericks beat Bulls 128-107",
+    "url": "https://www.sofascore.com/news/cooper-flagg-scores-48-as-mavericks-beat-bulls-128-107",
+    "source": "Sofascore"
+   },
+   {
+    "title": "Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday",
+    "url": "https://bleacherreport.com/articles/25547192-cooper-flagg-breaks-lebron-james-nba-record-48-point-game-mavs-20th-birthday",
+    "source": "Bleacher Report"
+   },
+   {
+    "title": "Flagg drops season-high 48 points vs. Chicago",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/flagg-drops-season-high-48-points-vs-chicago",
+    "source": "NBC Sports"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets vs lakers",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 18:00:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+    "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Who starts for Nuggets after trade for Rui Hachimura, Derrick Jones Jr., Kris Dunn?",
+    "url": "https://www.denverpost.com/2026/12/19/nuggets-starting-lineup-trade-rui-hachimura-aaron-gordon/",
+    "source": "The Denver Post"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "rb leipzig vs borussia dortmund",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 17:50:00 -0800",
+  "news": [
+   {
+    "title": "RB Leipzig 2-0 Borussia Dortmund: Leverkusen top Bundesliga going into 2027",
+    "url": "https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt",
+    "source": "BBC"
+   },
+   {
+    "title": "Borussia Dortmund player ratings vs RB Leipzig: Waldemar Anton and Julian Ryerson see red in disappointing defeat",
+    "url": "https://www.goal.com/en-my/news/borussia-dortmund-player-ratings-rb-leipzig-waldemar-anton-julian-ryerson-red-cards/blt4757454671f0efc6",
+    "source": "Goal.com"
+   },
+   {
+    "title": "Preview: RB Leipzig vs Borussia Dortmund - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/rb-leipzig/bundesliga-title-race/preview/rb-leipzig-vs-dortmund-prediction-team-news-lineups_611414.html",
+    "source": "Sports Mole"
+   }
+  ],
+  "geo": "MY",
+  "lang": "en",
+  "country": "Malaysia",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "baykar bayraktar tb2",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:50:00 -0800",
+  "news": [
+   {
+    "title": "Bayraktar TB2'den uçuş rekoru",
+    "url": "https://www.trthaber.com/videolar/bayraktar-tb2den-ucus-rekoru-78348.html",
+    "source": "TRT Haber"
+   },
+   {
+    "title": "Türk havacılığında tarihi başarı! Bayraktar TB2 rekor kırdı",
+    "url": "https://www.ahaber.com.tr/gundem/2026/12/18/bayraktar-tb2-sihadan-tarihi-basari-15-milyon-saat-gokyuzunde",
+    "source": "A Haber"
+   },
+   {
+    "title": "Bayraktar TB2 uçuş saatinde yeni rekor kırdı",
+    "url": "https://shiftdelete.net/bayraktar-tb2-1-5-milyon-ucus-saatini-asti",
+    "source": "ShiftDelete.Net"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "leandro trossard",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "news": [
+   {
+    "title": "Beşiktaş taraftarı ondan gelecek haberi bekliyordu! Trossard'da yeni gelişme",
+    "url": "https://www.ntvspor.net/futbol/galeri-besiktas-taraftari-ondan-gelecek-haberi-bekliyordu-trossardda-yeni-gelisme-435101",
+    "source": "NTVSpor"
+   },
+   {
+    "title": "Vincenzo Italiano 'ilk yarıyı kapattı' demişti! Leandro Trossard'dan herkesi şaşırtan haber",
+    "url": "https://www.fotospor.com.tr/futbol/vincenzo-italiano-ilk-yariyi-kapatti-demisti-leandro-trossarddan-herkesi-sasirtan-haber-719180",
+    "source": "Fotospor"
+   },
+   {
+    "title": "KADRODA YOK! Trossard Gaziantep FK maçında neden yok, sakat mı, cezalı mı? BJK'de kritik eksik!",
+    "url": "https://www.fotomac.com.tr/besiktas/2026/12/14/trossard-gaziantep-fk-macinda-neden-yok-sakat-mi-cezali-mi",
+    "source": "Fotomaç"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "futbol",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "news": [
+   {
+    "title": "Juventus se pasea en la capital con asistencia de Lucumí",
+    "url": "https://colombia.as.com/futbol/colombianos-por-el-mundo/juventus-se-pasea-en-la-capital-con-asistencia-de-lucumi-f202612-n/",
+    "source": "AS Colombia"
+   },
+   {
+    "title": "¿Quién se quedó con el duelo de argentinos? Una goleada que dejó a la Roma en crisis",
+    "url": "https://onefootball.com/es/noticias/quien-se-quedo-con-el-duelo-de-argentinos-una-goleada-que-dejo-a-la-roma-en-crisis-43994096",
+    "source": "OneFootball"
+   },
+   {
+    "title": "Roma-Juventus: Dybala o Mora y el regreso de Kolo Muani",
+    "url": "https://www.tufutbolero.com/novedades/roma-juventus-dybala-o-mora-y-el-regreso-de-kolo-muani-77b627",
+    "source": "Tu Futbolero"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "زلزال",
+  "traffic": "100+",
+  "pubDate": "Sat, 19 Dec 2026 20:10:00 -0800",
+  "news": [
+   {
+    "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
+    "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
+    "source": "Reuters"
+   },
+   {
+    "title": "Japan's 3 major 2026 earthquakes hit Sanriku, Kumamoto and Hokkaido",
+    "url": "https://qz.com/japans-major-earthquakes-of-2026-in-order",
+    "source": "qz.com"
+   },
+   {
+    "title": "Magnitude 7.1 earthquake felt in Russia, Japan",
+    "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
+    "source": "USA Today"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Earthquakes and tsunami alerts destroy homes and displace families, much like the displacement and lost homes in this story."
+ },
+ {
+  "trend": "stellantis",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:50:00 -0800",
+  "news": [
+   {
+    "title": "Stellantis Comments on Market Rumors",
+    "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-comments-on-market-rumors",
+    "source": "Stellantis.com"
+   },
+   {
+    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+    "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+    "source": "CNBC"
+   },
+   {
+    "title": "Stellantis delays payments to suppliers, sources say",
+    "url": "https://www.reuters.com/markets/europe/stellantis-delays-some-payments-suppliers-bloomberg-news-reports-2026-12-16/",
+    "source": "Reuters"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "nuggets - lakers",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 19:40:00 -0800",
+  "news": [
+   {
+    "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+    "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+    "source": "ESPN"
+   },
+   {
+    "title": "Rui Hachimura will start in Denver debut",
+    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "Lakers Nuggets Basketball",
+    "url": "https://www.idahostatejournal.com/sports/national/lakers-nuggets-basketball/image_1945aa7e-a5a7-5806-9213-336fabaf2263.html",
+    "source": "Idaho State Journal"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "haber7",
+  "traffic": "1000+",
+  "pubDate": "Sat, 19 Dec 2026 19:40:00 -0800",
+  "news": [
+   {
+    "title": "Sabiha'dan kalkan uçak Erzurum'da buz kesti",
+    "url": "https://www.haber7.com/guncel/haber/3686421-sabihadan-kalkan-ucak-erzurumda-buz-kesti",
+    "source": "Haber 7"
+   },
+   {
+    "title": "Erzurum’da dondurucu soğuk uçağın kapısını dondurdu",
+    "url": "https://www.sozcu.com.tr/erzurum-da-dondurucu-soguk-ucagin-kapisini-dondurdu-p392060",
+    "source": "Sözcü Gazetesi"
+   },
+   {
+    "title": "Erzurum soğuk hava nedeniyle buz kesti",
+    "url": "https://yerel-haberler.haberturk.com/erzurum-haberleri/erzurum-soguk-hava-nedeniyle-buz-kesti-119556474",
+    "source": "Habertürk"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Dangerous winter cold in Erzurum mirrors the freezing winter conditions a family sheltering in a torn tent endures."
+ },
+ {
+  "trend": "mavericks - bulls",
+  "traffic": "200+",
+  "pubDate": "Sat, 19 Dec 2026 19:40:00 -0800",
+  "news": [
+   {
+    "title": "Bulls Face Mavericks as Cooper Flagg Leads Dallas Offense",
+    "url": "https://cwibc.co.id/en/bulls-face-mavericks-cooper-flagg",
+    "source": "cwibc.co.id"
+   },
+   {
+    "title": "Chicago Bulls at Dallas Mavericks - NBA Game Summary - Dec 19, 2026",
+    "url": "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=4",
+    "source": "USA Today"
+   },
+   {
+    "title": "Bulls Mavericks Basketball",
+    "url": "https://www.palestineherald.com/sports/bulls-mavericks-basketball/image_80d4732b-554d-57ec-b9b6-061644289a36.html",
+    "source": "Palestineherald.com"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "skipped"
+ },
+ {
+  "trend": "kredi kartı yapilandirma",
+  "traffic": "2000+",
+  "pubDate": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "news": [
+   {
+    "title": "Kredi kartı borcunu yapılandırırken bu hatayı yapan 2 katı borç ödeyecek",
+    "url": "https://www.sozcu.com.tr/kredi-karti-borcu-olan-herkesi-ilgilendiriyor-yapilandirmada-bu-hatayi-yapan-yandi-p391954",
+    "source": "Sözcü Gazetesi"
+   },
+   {
+    "title": "İhtiyaç kredilerinde takip oranı tüm zamanların zirvesinde",
+    "url": "https://www.bloomberght.com/ihtiyac-kredilerinde-takip-orani-tum-zamanlarin-zirvesinde-3798208",
+    "source": "Bloomberght"
+   },
+   {
+    "title": "BDDK’dan kredi kartı borçları ve ihtiyaç kredileri için yeniden yapılandırma kararı",
+    "url": "https://medyascope.tv/2026/12/18/bddkdan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-imkani/",
+    "source": "Medyascope"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
+  "status": "new",
+  "matched": "Families struggling under debt and loan burdens connect to the wider family hardship this household faces."
+ },
+ {
+  "trend": "gençlik ve spor bakanlığı",
+  "traffic": "500+",
+  "pubDate": "Sat, 19 Dec 2026 19:20:00 -0800",
+  "news": [
+   {
+    "title": "Bakan Bak, İstanbul'da ailelere çocuklarını ücretsiz spor tesislerine getirmeleri çağrısında bulundu",
+    "url": "https://www.haberturk.com/gundem/bakan-bak-istanbul-da-ailelere-cocuklarini-ucretsiz-spor-tesislerine-getirmeleri-cagrisinda-bulundu-3936308",
+    "source": "Habertürk"
+   },
+   {
+    "title": "Bakan Bak: \"Çocuğunuzla siz konuşmazsanız başkaları konuşur\" İhlas Haber Ajansı",
+    "url": "https://www.iha.com.tr/istanbul-haberleri/bakan-bak-cocugunuzla-siz-konusmazsaniz-baskalari-konusur-533729547",
+    "source": "İhlas Haber Ajansı"
+   },
+   {
+    "title": "Fatih Belediyesi kriterleri genişletti: Başarılı öğrenciler ile kitap kurtlarına da bisiklet dağıtılacak",
+    "url": "https://www.yeniakit.com.tr/haber/fatih-belediyesi-kriterleri-genisletti-basarili-ogrenciler-ile-kitap-kurtlarina-da-bisiklet-dagitilacak-2039742.html",
+    "source": "Yeni Akit Gazetesi"
+   }
+  ],
+  "geo": "TR",
+  "lang": "tr",
+  "country": "Türkiye",
+  "found_at": "2026-12-20T05:09+00:00",
   "status": "skipped"
  }
 ]
