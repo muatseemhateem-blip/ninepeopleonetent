@@ -1,0 +1,64 @@
+{
+ "slug": "fr/etats-unis-armes-israel-gaza-famille-tente",
+ "group": "us-israel-arms-news-2026-12",
+ "lang": "fr",
+ "geo": "BE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-20",
+ "trend": "états-unis",
+ "title": "Actualité États-Unis et Israël : la collecte d'une famille de Gaza, neuf personnes sous une tente déchirée",
+ "description": "Page de collecte créée par une famille de Gaza. Alors que l'actualité évoque une autorisation américaine de vente d'armes à Israël, neuf personnes vivent sous une tente déchirée et redoutent l'hiver. Vous pouvez les aider directement.",
+ "h1": "Pendant que l'actualité parle des États-Unis et d'Israël : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Beaucoup de lecteurs cherchent aujourd'hui des nouvelles des États-Unis et de leurs décisions sur le Moyen-Orient. Cette page ne traite pas de politique : c'est la collecte d'une famille de Gaza. Muatsem, ses sept proches et leur grand-mère, neuf personnes en tout, partagent une seule tente très abîmée et redoutent l'hiver.",
+ "urgency": "L'hiver est là, et la tente protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes, une tente déchirée, l'hiver",
+ "sticky_cta": "Donner maintenant",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons passent par la campagne GoFundMe de la famille elle-même.",
+ "news": {
+  "heading": "Ce que dit l'actualité",
+  "summary": "Selon le titre de La Libre.be, Washington autorise la vente d'armes à Israël pour près de 7 milliards de dollars.",
+  "source_label": "Source",
+  "source": "La Libre.be",
+  "url": "https://www.lalibre.be/international/moyen-orient/2026/12/19/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-darmes-a-israel-MCDQXEGXJVD45GHBIY655HQQTU/",
+  "date": "19 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes sous une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour trouver de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages, entourée d'arbres qu'elle avait plantés, dans le quartier Saudi 2 de Rafah. Aujourd'hui, la maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier départ de Rafah, elle a dû fuir de nuit, sans aucun avertissement, et marcher plus de six heures en n'emportant que ce qu'elle pouvait porter.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent sous une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils craignent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a même dû emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "La sœur de Muatsem vit avec un seul rein et souffre d'une grave maladie rénale. Elle a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas du luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une voie sûre et légale pour quitter Gaza (non garantie)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un site d'information et elle n'est affiliée à aucune association ni organisme officiel. La campagne est soutenue par DelgadoSilva (Espagne), qui aide à collecter les dons et à les transférer à la famille.",
+ "tears_heading": "Voici à quoi ressemble l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}

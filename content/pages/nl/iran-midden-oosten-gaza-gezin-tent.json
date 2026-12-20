@@ -1,0 +1,64 @@
+{
+ "slug": "nl/iran-midden-oosten-gaza-gezin-tent",
+ "group": "middle-east-tension-2026-12",
+ "lang": "nl",
+ "geo": "NL",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-20",
+ "trend": "iran",
+ "title": "Nieuws over Iran en het Midden-Oosten: een gezinsactie voor negen mensen in een gescheurde tent in Gaza",
+ "description": "Dit is een inzamelingspagina van een Palestijns gezin in Gaza. Terwijl velen het nieuws over Iran en de spanningen in de regio volgen, leven negen mensen in één beschadigde tent, met de winter voor de deur. U kunt het gezin rechtstreeks helpen.",
+ "h1": "Terwijl de blik op Iran gericht is: negen mensen in een gescheurde tent in Gaza",
+ "lead": "Veel mensen volgen vandaag het nieuws over Iran en de oorlog in het Midden-Oosten. Deze pagina gaat niet over Iran, maar over dezelfde regio: het gezin van Muatsem in Gaza. Negen mensen, onder wie de grootmoeder, delen één beschadigde tent en zien de winter met angst tegemoet.",
+ "urgency": "Het is winter en de tent beschermt negen mensen, onder wie hun grootmoeder, nauwelijks tegen regen en kou.",
+ "sticky_text": "Negen mensen in een gescheurde tent",
+ "sticky_cta": "Doneer nu",
+ "cta": "Help het gezin rechtstreeks",
+ "cta2": "Naar de GoFundMe-pagina",
+ "trust": "Donaties lopen via de eigen GoFundMe-campagne van het gezin.",
+ "news": {
+  "heading": "Wat er in het nieuws is",
+  "summary": "Volgens de kop van Al Jazeera zegt de IRGC dat twee tankers in brand staan in de Straat van Hormuz nadat ze op mijnen zijn gelopen.",
+  "source_label": "Bron",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+  "date": "19 december 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "mensen in één tent"
+  ],
+  [
+   "8",
+   "keer ontheemd"
+  ],
+  [
+   "6 uur",
+   "per dag soms nodig voor water"
+  ]
+ ],
+ "story_heading": "Het verhaal van Muatsem en zijn gezin",
+ "story": [
+  "Voor de oorlog had het gezin een huis met twee verdiepingen in Saudi Neighborhood 2 in Rafah, met bomen die ze zelf hadden geplant. Het huis bestaat niet meer.",
+  "Het gezin is acht keer ontheemd geraakt. Bij de laatste vlucht uit Rafah moesten ze 's nachts, zonder enige waarschuwing, vertrekken. Ze liepen meer dan zes uur en namen mee wat ze konden dragen.",
+  "Nu delen negen mensen, onder wie de grootmoeder, één gescheurde, zwaar beschadigde tent. Die beschermt hen nauwelijks tegen regen en kou, en ze zijn bang voor de winter. Er is geen elektriciteit en geen koelkast. Water halen kan ongeveer zes uur per dag kosten. Er waren dagen zonder brood. Muatsem leende ooit geld om 2 kg bloem en 1 kg pasta te kopen.",
+  "Muatsems zus leeft met één nier, heeft een ernstige nieraandoening en heeft voortdurend medicijnen nodig die moeilijk te krijgen zijn. De grootmoeder heeft constante zorg nodig. Muatsem is de oudste broer."
+ ],
+ "quote": "We vragen geen luxe. We vragen om voedsel, medicijnen, schoon water en een veilig onderkomen dat negen mensen tegen de winter beschermt.",
+ "needs_heading": "Waarvoor uw gift wordt gebruikt",
+ "needs": [
+  "Voedsel voor negen mensen",
+  "Schoon water",
+  "Medicijnen voor Muatsems zus",
+  "De tent repareren of vervangen",
+  "Winterspullen tegen regen en kou",
+  "Onderzoeken of er een veilige en legale weg uit Gaza bestaat (niet gegarandeerd)"
+ ],
+ "share_label": "Kunt u niet doneren? Delen helpt ook.",
+ "share_text": "Negen mensen in een gescheurde tent in Gaza, en de winter is begonnen. Wilt u dit delen?",
+ "footer": "Deze pagina is gemaakt door het gezin en zijn supporters. Het is geen nieuwssite en niet verbonden aan een goed doel of officiële instantie. De campagne wordt ondersteund door DelgadoSilva uit Spanje, die helpt bij het inzamelen en doorsturen van donaties naar het gezin.",
+ "tears_heading": "Zo ziet onze tent er van binnen uit",
+ "tears_caption": "Gefilmd door het gezin in januari 2026: scheuren in het dak van de tent waar regen en kou doorheen komen."
+}
