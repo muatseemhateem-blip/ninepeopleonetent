@@ -1,0 +1,64 @@
+{
+ "slug": "fr/el-nino-inondations-equateur-famille-gaza-tente",
+ "group": "el-nino-floods-2026-12",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-21",
+ "trend": "el niño",
+ "title": "El Niño et les inondations en Équateur : la cagnotte d'une famille de neuf personnes sous une tente déchirée à Gaza",
+ "description": "Cette page est une cagnotte créée par une famille de Gaza. Alors que l'on suit les inondations liées à El Niño en Équateur, neuf personnes vivent sous une tente déchirée et redoutent l'hiver. Vous pouvez les aider directement.",
+ "h1": "Face aux inondations d'El Niño, une autre urgence : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Beaucoup suivent ces jours-ci les inondations liées à El Niño en Équateur. Cette page ne parle pas de l'Équateur, mais d'une autre famille menacée par l'eau et le froid : celle de Muatsem, à Gaza. Neuf personnes, dont la grand-mère, partagent une seule tente très abîmée, qui les protège à peine de la pluie, et elles redoutent l'hiver.",
+ "urgency": "C'est l'hiver : sous une tente déchirée, neuf personnes, dont leur grand-mère, sont à peine protégées de la pluie et du froid.",
+ "sticky_text": "Neuf personnes sous une tente déchirée",
+ "sticky_cta": "Je donne",
+ "cta": "Aider la famille directement",
+ "cta2": "Accéder à la cagnotte GoFundMe",
+ "trust": "Les dons se font via la cagnotte GoFundMe officielle de la famille.",
+ "news": {
+  "heading": "Ce que disent les actualités",
+  "summary": "Selon le titre de RFI, les inondations provoquées par El Niño ont fait 11 morts et 12 disparus en Équateur.",
+  "source_label": "Source",
+  "source": "RFI",
+  "url": "https://www.rfi.fr/es/am%C3%A9ricas/20261219-las-inundaciones-provocadas-por-el-ni%C3%B1o-dejan-11-muertos-y-12-desaparecidos-en-ecuador",
+  "date": "19 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes sous une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "par jour parfois pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages dans le quartier Saudi 2, à Rafah, entourée d'arbres qu'elle avait plantés. Aujourd'hui, cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a fui de nuit, sans aucun avertissement, et marché plus de six heures en portant seulement ce qu'elle pouvait.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent sous une tente déchirée et très endommagée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein, souffre d'une grave maladie rénale et a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier un moyen sûr et légal de quitter Gaza (non garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est ni un média ni le site d'une association ou d'un organisme officiel. La campagne est soutenue par DelgadoSilva (Espagne), qui aide à collecter les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}

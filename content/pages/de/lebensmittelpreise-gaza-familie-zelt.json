@@ -1,0 +1,64 @@
+{
+ "slug": "de/lebensmittelpreise-gaza-familie-zelt",
+ "group": "food-prices-2026-12",
+ "lang": "de",
+ "geo": "DE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-21",
+ "trend": "lebensmittel",
+ "title": "Lebensmittelpreise und Hunger: Spendenseite einer Familie in Gaza – neun Menschen in einem zerrissenen Zelt",
+ "description": "Dies ist die Spendenseite einer palästinensischen Familie in Gaza. Während in Deutschland über steigende Lebensmittelpreise gesprochen wird, fehlt es neun Menschen in einem beschädigten Zelt am Nötigsten: Brot, Wasser, Medikamente. Sie können der Familie direkt helfen.",
+ "h1": "Wenn Lebensmittel teurer werden: Neun Menschen in einem zerrissenen Zelt in Gaza brauchen etwas zu essen",
+ "lead": "Viele Menschen in Deutschland beschäftigt gerade, welche Lebensmittel teurer werden. Diese Seite ist keine Nachrichtenseite, sondern der Spendenaufruf einer Familie in Gaza: Muatsem, sieben weitere Angehörige und ihre Großmutter, zusammen neun Menschen, teilen sich ein beschädigtes Zelt. Es gab Tage ohne Brot.",
+ "urgency": "Es ist Winter, und das zerrissene Zelt schützt neun Menschen, darunter die Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Essen und Schutz für neun Menschen",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Das sagt die Nachrichtenlage",
+  "summary": "Laut der Überschrift eines Artikels von Capital.de werden wegen schlechter Ernten bestimmte Lebensmittel im Jahr 2027 teurer.",
+  "source_label": "Quelle",
+  "source": "Capital.de",
+  "url": "https://www.capital.de/wirtschaft-politik/schlechte-ernten--diese-lebensmittel-werden-2027-teurer-38670206.html",
+  "date": "19. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "manchmal täglich, um Wasser zu holen"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus in Saudi Neighborhood 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatte. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen und ging mehr als sechs Stunden zu Fuß, nur mit dem, was sie tragen konnte.",
+  "Heute leben acht Familienmitglieder und ihre Großmutter in einem zerrissenen, stark beschädigten Zelt, das kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und das Wasserholen kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medikamente, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gedacht ist",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterausrüstung gegen Regen und Kälte",
+  "Prüfung eines sicheren und legalen Wegs aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder Behörde. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht es in unserem Zelt aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}

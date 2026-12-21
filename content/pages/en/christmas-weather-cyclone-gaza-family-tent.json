@@ -1,0 +1,64 @@
+{
+ "slug": "en/christmas-weather-cyclone-gaza-family-tent",
+ "group": "weather-christmas-au-2026-12",
+ "lang": "en",
+ "geo": "AU",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-21",
+ "trend": "tropical cyclone forecast",
+ "title": "Christmas weather and storm forecasts: a Gaza family's fundraiser for nine people in a torn tent",
+ "description": "This is a fundraiser made by a Palestinian family in Gaza. While Australians check the Christmas weather and storm forecasts, nine people share one torn tent that barely keeps out rain and cold. You can help them directly.",
+ "h1": "While Australia checks the Christmas forecast, nine people in Gaza share one torn tent",
+ "lead": "Many Australians are watching the weather this week, from tropical storm outlooks to Christmas Day plans. This page is not about the forecast. It is a family's fundraiser. Muatsem and his family in Gaza, nine people including their grandmother, live in one badly damaged tent and fear the winter. A rainy day is an inconvenience for most of us. For them, rain means water coming through the roof.",
+ "urgency": "It is winter now, and a torn tent is all that shelters nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people, one torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to The Guardian's headline, Christmas Day in Australia will bring hot weather, showers and monsoonal conditions, depending on where you live.",
+  "source_label": "Source",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/19/christmas-day-weather-sydney-melbourne-adelaide-perth-darwin-hobart-canberra-brisbane",
+  "date": "19 December 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone now.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Today, eight family members and their grandmother share one torn, badly damaged tent in Gaza. It barely protects them from rain and cold, and they fear the winter. They have no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread. Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation will be used for",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate right now? Sharing helps too.",
+ "share_text": "Nine people share one torn tent in Gaza this winter. Please share this family's fundraiser:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity or official body. The campaign is supported by DelgadoSilva in Spain, who helps collect donations and transfer them to the family. Organiser: DelgadoSilva.",
+ "tears_heading": "What our tent looks like from the inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
