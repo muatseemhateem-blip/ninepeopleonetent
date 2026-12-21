@@ -1,0 +1,64 @@
+{
+ "slug": "de/bergsturz-blatten-gaza-familie-zelt",
+ "group": "bergsturz-blatten-2026-12",
+ "lang": "de",
+ "geo": "AT",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-21",
+ "trend": "bergsturz",
+ "title": "Bergsturz und Blatten: Spendenseite einer Familie in Gaza, neun Menschen in einem zerrissenen Zelt",
+ "description": "Dies ist die Spendenseite einer palästinensischen Familie in Gaza. Während über Hilfe für Blatten nach dem Bergsturz berichtet wird, teilen sich neun Menschen ein zerrissenes Zelt, ihr Zuhause in Rafah ist zerstört. Sie können der Familie direkt helfen.",
+ "h1": "Ein Zuhause zu verlieren, ist schwer: Neun Menschen in einem zerrissenen Zelt in Gaza",
+ "lead": "Wer nach „Bergsturz“ sucht, findet derzeit Meldungen über die Unterstützung für Blatten. Diese Seite handelt nicht vom Bergsturz. Sie erzählt von einer anderen Erfahrung, die viele nachvollziehen können: den Verlust des Zuhauses. Muatsem und seine Familie in Gaza, neun Menschen einschließlich der Großmutter, leben in einem einzigen beschädigten Zelt und fürchten den Winter.",
+ "urgency": "Es ist Winter, und das zerrissene Zelt schützt neun Menschen, darunter ihre Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Neun Menschen im zerrissenen Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was in den Nachrichten steht",
+  "summary": "Laut der Schlagzeile von swissinfo will der Bund Blatten mit bis zu 66 Millionen Franken unterstützen.",
+  "source_label": "Quelle",
+  "source": "SWI swissinfo.ch",
+  "url": "https://www.swissinfo.ch/ger/bund-will-blatten-mit-bis-zu-66-millionen-franken-unterst%C3%BCtzen/92566689",
+  "date": "20. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Personen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Stunden",
+   "täglich manchmal für Wasser"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus in Saudi Neighborhood 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatte. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen. Sie ging mehr als sechs Stunden zu Fuß und trug nur das bei sich, was sie tragen konnte.",
+  "Heute teilen sich acht Familienmitglieder und ihre Großmutter ein zerrissenes, stark beschädigtes Zelt, das sie kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und die Beschaffung von Wasser kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medikamente, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gebraucht wird",
+ "needs": [
+  "Essen für neun Personen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterausrüstung gegen Regen und Kälte",
+  "Prüfung eines sicheren und legalen Wegs aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder offiziellen Stelle. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}

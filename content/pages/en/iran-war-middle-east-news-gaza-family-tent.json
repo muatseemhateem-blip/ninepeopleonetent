@@ -1,0 +1,64 @@
+{
+ "slug": "en/iran-war-middle-east-news-gaza-family-tent",
+ "group": "middle-east-tension-2026-12",
+ "lang": "en",
+ "geo": "US",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-21",
+ "trend": "iran war news",
+ "title": "Iran War and Middle East News: A Gaza Family's Fundraiser for Nine People in a Torn Tent",
+ "description": "This is a fundraiser made by a family in Gaza. While many follow Iran war and Middle East news, nine people share one torn tent as winter sets in. You can help them directly through their GoFundMe.",
+ "h1": "While the world follows Middle East war news: nine people in a torn tent in Gaza",
+ "lead": "Many people are searching for news about the war and the wider region today. This page is not a news report. It is a family's fundraiser from inside that same region. Muatsem's family in Gaza, nine people including their grandmother, shares one badly damaged tent and fears the winter.",
+ "urgency": "Winter is here, and the torn tent barely protects nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people, one torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "What's in the news",
+  "summary": "According to the Reuters headline, Yemen's Houthis have threatened Saudi ports after an operation at Ras Isa.",
+  "source_label": "Source",
+  "source": "Reuters",
+  "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+  "date": "December 19, 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Today, nine people share one torn, badly damaged tent in Gaza. It barely protects them from rain and cold, and they fear the winter. They have no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread. Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "How your donation will be used",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate? Sharing helps too.",
+ "share_text": "Nine people in a torn tent in Gaza, with winter here. Please share:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity or official body. The campaign is supported by DelgadoSilva in Spain, who helps collect donations and transfer them to the family.",
+ "tears_heading": "What our tent looks like inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
