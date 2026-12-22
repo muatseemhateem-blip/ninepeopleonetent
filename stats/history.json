@@ -112,5 +112,73 @@
    "rejected": 6,
    "written": 10
   }
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "day": {
+   "clicks": 2,
+   "countries": [
+    [
+     "Palestine",
+     6
+    ],
+    [
+     "United States",
+     5
+    ],
+    [
+     "Taiwan",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "direct",
+     7
+    ]
+   ],
+   "visitors": 7
+  },
+  "gofundme": 1296.0,
+  "live_pages": 44,
+  "open_prs": 1,
+  "usage": {
+   "calls": 12,
+   "cost_usd": 0.3528,
+   "rejected": 4,
+   "written": 8
+  },
+  "week": {
+   "clicks": 5,
+   "countries": [
+    [
+     "Palestine",
+     12
+    ],
+    [
+     "United States",
+     8
+    ],
+    [
+     "Australia",
+     2
+    ]
+   ],
+   "sources": [
+    [
+     "direct",
+     25
+    ],
+    [
+     "www.facebook.com",
+     1
+    ],
+    [
+     "www.facebook.com",
+     1
+    ]
+   ],
+   "visitors": 27
+  }
  }
 }
