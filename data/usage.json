@@ -45,15 +45,15 @@
    "screen_cost_usd": 0.0224
   },
   "2026-12-22": {
-   "calls": 4,
-   "input_tokens": 23078,
-   "output_tokens": 7306,
-   "cost_usd": 0.1191,
-   "written": 3,
+   "calls": 8,
+   "input_tokens": 46460,
+   "output_tokens": 17595,
+   "cost_usd": 0.2687,
+   "written": 7,
    "rejected": 1,
    "errors": 0,
-   "screen_calls": 20,
-   "screen_cost_usd": 0.0077
+   "screen_calls": 40,
+   "screen_cost_usd": 0.0149
   }
  }
 }

@@ -1,0 +1,64 @@
+{
+ "slug": "en/snow-forecast-uk-gaza-family-tent",
+ "group": "uk-snow-forecast-2026-12",
+ "lang": "en",
+ "geo": "GB",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-22",
+ "trend": "snow forecast",
+ "title": "Snow Forecast in the UK: A Gaza Family's Fundraiser for Nine People in a Torn Tent",
+ "description": "This is a fundraiser made by a family in Gaza. While the UK watches the snow forecast and ice warnings, nine people, including a grandmother, share one torn tent that barely protects them from rain and cold. You can help them directly.",
+ "h1": "While we watch the snow forecast: nine people in one torn tent in Gaza",
+ "lead": "Many people in the UK are checking the snow forecast this week and planning for the cold. This page is not about the weather. It is a family's fundraiser. Muatsem and his family in Gaza, nine people including their grandmother, share one badly damaged tent, and they fear the winter.",
+ "urgency": "Winter is here, and nine people, including their grandmother, share one torn tent that barely keeps out rain and cold.",
+ "sticky_text": "Nine people, one torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to the BBC headline, the Met Office has issued an ice warning, with snow forecast for Christmas week in the UK.",
+  "source_label": "Source",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
+  "date": "20 December 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Today, eight family members and their grandmother share one torn, badly damaged tent that barely protects them from rain and cold. They fear the winter. There is no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread, and Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation will go towards",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate? Sharing helps too.",
+ "share_text": "Nine people share one torn tent in Gaza, and winter is here. Please share:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity or official body. The campaign is supported by DelgadoSilva in Spain, who helps collect donations and transfer them to the family.",
+ "tears_heading": "What our tent looks like inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
