@@ -1,0 +1,64 @@
+{
+ "slug": "en/vancouver-weather-cold-gaza-family-tent",
+ "group": "vancouver-weather-2026-12",
+ "lang": "en",
+ "geo": "CA",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-22",
+ "trend": "vancouver weather",
+ "title": "Vancouver Weather and Winter Cold: A Gaza Family's Fundraiser for Nine People in a Torn Tent",
+ "description": "This is a fundraiser made by a Palestinian family in Gaza. While Metro Vancouver readers check a cold forecast, nine people, including a grandmother, share one torn tent and fear the winter. You can help them directly.",
+ "h1": "While Vancouver checks the forecast: nine people in a torn tent in Gaza",
+ "lead": "Many people in Canada are checking the Vancouver weather today as the cold arrives. This page is not about Vancouver's forecast. It is a family's fundraiser. Muatsem and his family, nine people including their grandmother, share one badly damaged tent in Gaza, and they fear the winter.",
+ "urgency": "Winter is here, and the torn tent barely protects nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people, one torn tent, winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to the headline from Vancouver Is Awesome, temperatures in Metro Vancouver are forecast to drop to -3 C, with flurries.",
+  "source_label": "Source",
+  "source": "Vancouver Is Awesome",
+  "url": "https://www.vancouverisawesome.com/local-weather/metro-vancouver-weather-white-christmas-2026-13149982",
+  "date": "December 21, 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Today, eight family members and their grandmother share one torn, badly damaged tent. It barely protects them from rain and cold, and they fear the winter. They have no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread. Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation will go toward",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate right now? Sharing helps too.",
+ "share_text": "Nine people share one torn tent in Gaza and fear the winter. Please share this family's fundraiser:",
+ "footer": "This page was made by the family and the people supporting them. It is not a news site and is not affiliated with any charity or official body. The campaign is organised with DelgadoSilva (Spain), who helps collect donations and transfer them to the family.",
+ "tears_heading": "What our tent looks like from the inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "de/ueberschwemmung-ecuador-gaza-familie-zelt",
+ "group": "floods-2026-12",
+ "lang": "de",
+ "geo": "DE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-22",
+ "trend": "überschwemmung",
+ "title": "Überschwemmung in den Nachrichten: Spendenseite einer Familie mit neun Personen in einem zerrissenen Zelt in Gaza",
+ "description": "Dies ist die Spendenseite einer palästinensischen Familie in Gaza. Während viele Menschen von Überschwemmungen lesen, leben neun Menschen in einem zerrissenen Zelt, das kaum vor Regen und Kälte schützt. Sie können der Familie direkt helfen.",
+ "h1": "Wenn Wasser ein Zuhause nimmt: Neun Menschen in einem zerrissenen Zelt in Gaza",
+ "lead": "Viele suchen heute nach „Überschwemmung“ und lesen von Menschen, die durch Wasser ihr Zuhause verlieren. Diese Seite handelt nicht von Ecuador, sondern von einer Familie in Gaza: Muatsem und seine Familie, neun Menschen, darunter die Großmutter, teilen sich ein beschädigtes Zelt und fürchten den Winter mit Regen und Kälte.",
+ "urgency": "Der Winter ist da, und durch die Risse im Zeltdach dringen Regen und Kälte zu neun Menschen, darunter die Großmutter.",
+ "sticky_text": "Neun Menschen im zerrissenen Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur GoFundMe-Spendenseite",
+ "trust": "Spenden laufen über die GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was in den Nachrichten steht",
+  "summary": "Laut der Schlagzeile von DIE ZEIT sind bei Überschwemmungen in Ecuador zwölf Menschen ums Leben gekommen.",
+  "source_label": "Quelle",
+  "source": "DIE ZEIT",
+  "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/ueberschwemmungen-ecuador-el-nino-san-vicente-manta",
+  "date": "Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "pro Tag manchmal für Wasser"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus in Saudi Neighborhood 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatte. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen und lief mehr als sechs Stunden, mit nur dem, was sie tragen konnte.",
+  "Heute leben acht Familienmitglieder und ihre Großmutter in einem zerrissenen, stark beschädigten Zelt, das kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und die Wasserbeschaffung kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medikamente, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gedacht ist",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterausstattung gegen Regen und Kälte",
+  "Die Suche nach einem sicheren und legalen Weg, Gaza zu verlassen (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder Behörde. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}
