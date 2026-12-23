@@ -1,0 +1,64 @@
+{
+ "slug": "fr/neige-france-famille-gaza-tente-dechiree",
+ "group": "neige-france-2026-12",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-23",
+ "trend": "neige",
+ "title": "Neige en France : la cagnotte d'une famille de Gaza, neuf personnes dans une tente déchirée",
+ "description": "Page de collecte créée par une famille de Gaza. Alors que la neige s'annonce en France, neuf personnes, dont la grand-mère, vivent dans une tente déchirée qui les protège à peine de la pluie et du froid. Vous pouvez les aider directement.",
+ "h1": "Pendant que la neige arrive en France, neuf personnes vivent dans une tente déchirée à Gaza",
+ "lead": "Beaucoup de Français suivent ces jours-ci les prévisions de neige et préparent la semaine de Noël au chaud. Cette page n'est pas un site météo : c'est la page de collecte d'une famille de Gaza. Muatsem, ses frères et sœurs et leur grand-mère, soit neuf personnes, partagent une seule tente déchirée et redoutent l'hiver.",
+ "urgency": "L'hiver est là, et la tente déchirée protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes, une tente déchirée, l'hiver",
+ "sticky_cta": "Je donne",
+ "cta": "Aider la famille directement",
+ "cta2": "Accéder à la cagnotte GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe de la famille.",
+ "news": {
+  "heading": "Dans l'actualité",
+  "summary": "Selon le titre d'un article de 20 Minutes, plusieurs régions françaises seront touchées mardi par un épisode neigeux.",
+  "source_label": "Source",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/planete/4271409-20261221-attention-regions-francaises-pourraient-etre-touchees-important-episode-neigeux-mardi",
+  "date": "21 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison à deux étages, entourée d'arbres qu'elle avait plantés, dans le quartier Saudi Neighborhood 2 de Rafah. Aujourd'hui, cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a dû fuir de nuit, sans aucun avertissement, et marcher plus de six heures en n'emportant que ce qu'elle pouvait porter.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent dans une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils craignent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain, et Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "La sœur de Muatsem vit avec un seul rein et souffre d'une grave maladie rénale. Elle a besoin d'un traitement continu, difficile à trouver. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une façon sûre et légale de quitter Gaza (rien n'est garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes dans une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un média, et elle n'est affiliée à aucune association ni organisme officiel. La campagne est soutenue par DelgadoSilva (Espagne), qui aide à collecter les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
