@@ -1,0 +1,64 @@
+{
+ "slug": "fr/pakistan-afghanistan-frappes-famille-gaza-tente",
+ "group": "pakistan-afghanistan-civils-2026-12",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-24",
+ "trend": "pakistan",
+ "title": "Pakistan, Afghanistan et civils pris dans la guerre : la cagnotte d'une famille de neuf personnes sous une tente déchirée à Gaza",
+ "description": "Page de collecte créée par une famille de Gaza. Alors que l'actualité évoque des frappes qui touchent des civils, dont des enfants, au Pakistan et en Afghanistan, neuf personnes vivent sous une tente déchirée et redoutent l'hiver. Vous pouvez les aider directement.",
+ "h1": "Quand la guerre touche des civils : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Beaucoup de lecteurs cherchent aujourd'hui des nouvelles du Pakistan et des frappes en Afghanistan, où des civils, dont des enfants, ont été touchés. Cette page n'est pas un site d'information et ne porte pas sur le Pakistan. C'est la page d'une famille de Gaza, qui connaît elle aussi les conséquences de la guerre : neuf personnes, dont la grand-mère, partagent une seule tente endommagée et redoutent l'hiver.",
+ "urgency": "L'hiver est là, et la tente protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes sous une tente déchirée",
+ "sticky_cta": "Donner maintenant",
+ "cta": "Aider la famille directement",
+ "cta2": "Accéder à la cagnotte GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe officielle de la famille.",
+ "news": {
+  "heading": "Dans l'actualité",
+  "summary": "Selon le titre du Parisien, plusieurs enfants ont été tués dans des frappes pakistanaises en Afghanistan, malgré le cessez-le-feu conclu en mars.",
+  "source_label": "Source",
+  "source": "Le Parisien",
+  "url": "https://www.leparisien.fr/international/afghanistan-plusieurs-enfants-tues-dans-des-frappes-pakistanaises-malgre-le-cessez-le-feu-conclu-en-mars-23-12-2026-76OPVKN6IFDT3FCLVTGNHPEPLE.php",
+  "date": "23 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes sous une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 heures",
+   "par jour parfois pour trouver de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison à deux étages, entourée d'arbres qu'elle avait plantés, dans le quartier Saudi Neighborhood 2 à Rafah. Aujourd'hui, la maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a dû fuir de nuit, sans prévenir, et marcher plus de six heures en portant seulement ce qu'elle pouvait.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent sous une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein, souffre d'une grave maladie rénale et a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons aucun luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Des équipements d'hiver contre la pluie et le froid",
+  "Étudier un moyen sûr et légal de quitter Gaza (rien n'est garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un média, et elle n'est affiliée à aucune association ni organisme officiel. La campagne est soutenue par DelgadoSilva, depuis l'Espagne, qui aide à collecter les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "fr/polynesie-depression-zita-famille-gaza-tente",
+ "group": "polynesie-zita-2026-12",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-24",
+ "trend": "polynésie française",
+ "title": "Polynésie française et dépression Zita : la cagnotte d'une famille de Gaza, neuf personnes sous une tente déchirée",
+ "description": "Cette page est une collecte créée par une famille palestinienne de Gaza. Alors que la Polynésie française se prépare au passage de la dépression tropicale Zita, neuf personnes vivent sous une tente déchirée et redoutent la pluie et le froid de l'hiver. Vous pouvez les aider directement.",
+ "h1": "Pendant que la Polynésie se prépare à la tempête : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Beaucoup de lecteurs suivent aujourd'hui les nouvelles de la Polynésie française et de la dépression tropicale Zita. Cette page ne parle pas de la Polynésie : c'est la page d'une famille de Gaza, qui connaît de près la peur des intempéries. Muatsem, sept proches et leur grand-mère, neuf personnes en tout, vivent sous une seule tente très abîmée et redoutent l'hiver.",
+ "urgency": "L'hiver est là, et la tente déchirée protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes sous une tente déchirée",
+ "sticky_cta": "Je donne",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons se font via la page GoFundMe de la famille.",
+ "news": {
+  "heading": "Ce que disent les actualités",
+  "summary": "D'après le titre de 20 Minutes, quatre îles de la Polynésie sont menacées par des rafales, des vagues et des pluies liées à la dépression tropicale Zita, avant Tahiti.",
+  "source_label": "Source",
+  "source": "20 Minutes",
+  "url": "https://www.20minutes.fr/planete/4271785-20261223-rafales-vagues-pluies-quatre-iles-polynesie-menacee-depression-tropicale-zita-avant-tahiti",
+  "date": "23 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes sous une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "par jour parfois pour trouver de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages, entourée d'arbres qu'elle avait plantés, dans le quartier Saudi 2 de Rafah. Aujourd'hui, cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a dû fuir de nuit, sans aucun avertissement, et marcher plus de six heures en n'emportant que ce qu'elle pouvait porter.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent dans une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils craignent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a un jour emprunté de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "La sœur de Muatsem vit avec un seul rein et souffre d'une maladie rénale grave. Elle a besoin d'un traitement continu, difficile à trouver. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons aucun luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr capable de protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "Réparer ou remplacer la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une voie sûre et légale pour quitter Gaza (non garantie)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est ni un média, ni une association, ni un organisme officiel. La collecte est soutenue par DelgadoSilva, depuis l'Espagne, qui aide à rassembler les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
