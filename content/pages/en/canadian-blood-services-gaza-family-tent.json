@@ -1,0 +1,64 @@
+{
+ "slug": "en/canadian-blood-services-gaza-family-tent",
+ "group": "giving-blood-donation-2026-12",
+ "lang": "en",
+ "geo": "CA",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-24",
+ "trend": "canadian blood services",
+ "title": "Canadian Blood Services in the news: a family's fundraiser for nine people in a torn tent in Gaza",
+ "description": "This is a fundraising page made by a family in Gaza. If Canadian Blood Services' news has you thinking about how to help others, here is another way to give: nine people, including a grandmother, share one torn tent this winter.",
+ "h1": "Thinking about giving? Nine people are sharing one torn tent in Gaza",
+ "lead": "Many people in Canada are following the Canadian Blood Services news and thinking about how to help others. This page is not about the breach and is not run by Canadian Blood Services. It is a family's own fundraiser. Muatsem's family in Gaza, nine people including their grandmother, live in one badly damaged tent and fear the winter.",
+ "urgency": "It is winter now, and the torn tent barely protects nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people, one torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to a CTV News headline, Canadian Blood Services is responding to a cybersecurity breach, and its donor centres are still open.",
+  "source_label": "Source",
+  "source": "CTV News",
+  "url": "https://www.ctvnews.ca/health/article/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open/",
+  "date": "December 22, 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. Today the home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Now eight family members and their grandmother share one torn, badly damaged tent that barely protects them from rain and cold. They fear the winter. They have no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread. Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation will go toward",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate right now? Sharing helps too.",
+ "share_text": "Nine people share one torn tent in Gaza this winter. Please share this family's fundraiser:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity, blood service or official body. The campaign is supported by DelgadoSilva (Spain), who helps collect donations and transfer them to the family.",
+ "tears_heading": "What our tent looks like inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
