@@ -1,0 +1,64 @@
+{
+ "slug": "fr/viva-for-life-2026-famille-gaza-tente",
+ "group": "viva-for-life-2026-12",
+ "lang": "fr",
+ "geo": "BE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-25",
+ "trend": "viva for life 2026",
+ "title": "Viva For Life 2026 : la page de dons d'une famille de Gaza, neuf personnes sous une tente déchirée",
+ "description": "Page de dons créée par une famille de Gaza. Alors que beaucoup suivent Viva For Life et donnent en cette période de fêtes, neuf personnes, dont une grand-mère, vivent sous une tente déchirée et redoutent l'hiver. Vous pouvez les aider directement.",
+ "h1": "Au moment où la Belgique donne pour Viva For Life : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Ces jours-ci, beaucoup de gens suivent Viva For Life et se demandent comment donner. Cette page n'a rien à voir avec l'opération : c'est la page de dons d'une famille de Gaza. Muatsem, ses sept proches et leur grand-mère, soit neuf personnes, partagent une seule tente déchirée et redoutent l'hiver. Si vous avez envie de donner en cette période, vous pouvez les aider directement.",
+ "urgency": "L'hiver est là, et la tente protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes sous une tente déchirée",
+ "sticky_cta": "Je donne",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons passent par la page GoFundMe de la famille.",
+ "news": {
+  "heading": "Dans l'actualité",
+  "summary": "Selon le titre de la RTBF, Tipik a récolté 27.888 euros pour Viva For Life grâce aux dons.",
+  "source_label": "Source",
+  "source": "RTBF",
+  "url": "https://www.rtbf.be/article/grace-a-vous-tipik-a-recolte-27-888-euros-pour-viva-for-life-11834351",
+  "date": "23 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes sous une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour trouver de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages dans le quartier Saudi 2, à Rafah, entourée d'arbres qu'elle avait plantés. Aujourd'hui, cette maison n'existe plus.",
+  "Elle a été déplacée huit fois. Lors du dernier départ de Rafah, elle a fui de nuit, sans aucun avertissement, et a marché plus de six heures en ne portant que ce qu'elle pouvait.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent dans une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein et souffre d'une grave maladie rénale. Elle a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une façon sûre et légale de quitter Gaza (rien n'est garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un média, et elle n'est affiliée à aucune association, à aucun organisme officiel ni à l'opération Viva For Life. La campagne est soutenue par DelgadoSilva (Espagne), qui aide à collecter les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
