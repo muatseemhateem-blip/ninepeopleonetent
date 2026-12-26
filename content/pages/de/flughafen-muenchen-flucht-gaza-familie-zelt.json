@@ -1,0 +1,64 @@
+{
+ "slug": "de/flughafen-muenchen-flucht-gaza-familie-zelt",
+ "group": "flucht-flughafen-muenchen-2026-12",
+ "lang": "de",
+ "geo": "DE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-26",
+ "trend": "flughafen münchen",
+ "title": "Flughafen München und Flucht: Spendenseite einer Familie in Gaza – neun Menschen in einem zerrissenen Zelt",
+ "description": "Dies ist die Spendenseite einer palästinensischen Familie in Gaza. Während viele die Nachrichten über eine Mutter und ihre Tochter am Flughafen München verfolgen, leben neun Menschen achtmal vertrieben in einem beschädigten Zelt und fürchten den Winter. Sie können der Familie direkt helfen.",
+ "h1": "Flucht und Warten: Neun Menschen in einem zerrissenen Zelt in Gaza",
+ "lead": "Viele lesen heute über den Flughafen München und über eine Mutter und ihre Tochter, die dort auf eine Entscheidung warten. Diese Seite handelt nicht davon, sondern von einer anderen Flucht: Muatsems Familie in Gaza. Acht Familienmitglieder und ihre Großmutter, insgesamt neun Menschen, leben in einem einzigen beschädigten Zelt. Sie wurden achtmal vertrieben und fürchten den Winter.",
+ "urgency": "Es ist Winter, und das zerrissene Zelt schützt neun Menschen, darunter die Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Neun Menschen im zerrissenen Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die offizielle GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was in den Nachrichten steht",
+  "summary": "Laut der Überschrift von WELT harren eine Syrerin und ihre Tochter seit Wochen im Münchner Flughafen aus, und die UN fordern ihre sofortige Einreise.",
+  "source_label": "Quelle",
+  "source": "WELT",
+  "url": "https://www.welt.de/politik/deutschland/article6b2d40b85a25007e0a36a793/muenchen-syrerin-und-tochter-harren-seit-wochen-im-flughafen-aus-un-fordern-sofortige-einreise.html",
+  "date": "24. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Stunden",
+   "täglich manchmal für Wasser"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus in Saudi Neighborhood 2 in Rafah, umgeben von Bäumen, die sie selbst gepflanzt hatte. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen und lief mehr als sechs Stunden, mit nur dem, was sie tragen konnte.",
+  "Heute leben acht Familienmitglieder und ihre Großmutter in einem zerrissenen, stark beschädigten Zelt, das kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und die Wasserbeschaffung kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Seine Schwester lebt mit nur einer Niere und hat eine schwere Nierenerkrankung. Sie braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medizin, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gedacht ist",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Wintervorräte gegen Regen und Kälte",
+  "Die Suche nach einem sicheren und legalen Weg aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder Behörde. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}
