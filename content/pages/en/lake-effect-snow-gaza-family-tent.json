@@ -1,0 +1,64 @@
+{
+ "slug": "en/lake-effect-snow-gaza-family-tent",
+ "group": "lake-effect-snow-2026-12",
+ "lang": "en",
+ "geo": "CA",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-26",
+ "trend": "lake-effect snow",
+ "title": "Lake-Effect Snow and Winter Cold: A Family's Fundraiser for Nine People in a Torn Tent in Gaza",
+ "description": "This is a fundraiser made by a family in Gaza. While many in Canada watch lake-effect snow forecasts over the holidays, nine people, including a grandmother, share one torn tent and fear the winter. You can help them directly.",
+ "h1": "While lake-effect snow makes the news, nine people are sheltering in a torn tent in Gaza",
+ "lead": "Many people are following lake-effect snow forecasts this holiday season, and most of us can go back inside to a warm home. This page is not about the forecast. It is a family's fundraiser: Muatsem and his family in Gaza, nine people including their grandmother, share one badly damaged tent that barely protects them from rain and cold.",
+ "urgency": "Winter is here now, and the torn tent barely shields nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people in a torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to WGRZ's headline, localized lake effect snow is likely for some people on Christmas.",
+  "source_label": "Source",
+  "source": "WGRZ",
+  "url": "https://www.wgrz.com/article/weather/weather-impact/lake-effect-snow-possible-for-some-on-christmas-day/71-d15846b5-d583-477c-993d-f0a859861d34",
+  "date": "December 25, 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day, at times, to get water"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah, they fled at night without warning and walked for more than six hours, carrying only what they could.",
+  "Today, eight family members and their grandmother share one torn, badly damaged tent in Gaza. It barely protects them from rain and cold, and they fear the winter. There is no electricity and no refrigerator, and getting water can take around six hours a day. There have been days with no bread; Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation will go toward",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate? Sharing helps too.",
+ "share_text": "Nine people share a torn tent in Gaza and fear the winter. Please share:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity or official body. The campaign is supported by DelgadoSilva (Spain), who helps collect donations and transfer them to the family.",
+ "tears_heading": "What our tent looks like from the inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
