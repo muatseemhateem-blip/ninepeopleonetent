@@ -270,5 +270,18 @@
    ],
    "visitors": 44
   }
+ },
+ "2026-12-25": {
+  "date": "2026-12-25",
+  "gc_error": "stats/hits: 404 {\"error\":\"not found\"}",
+  "gofundme": null,
+  "live_pages": 82,
+  "open_prs": 1,
+  "usage": {
+   "calls": 12,
+   "cost_usd": 0.3253,
+   "rejected": 6,
+   "written": 6
+  }
  }
 }
