@@ -1,0 +1,64 @@
+{
+ "slug": "fr/congo-inondations-kinshasa-famille-gaza-tente",
+ "group": "congo-floods-2026-12",
+ "lang": "fr",
+ "geo": "FR",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-27",
+ "trend": "congo",
+ "title": "Inondations au Congo : page de collecte d'une famille de Gaza, neuf personnes sous une tente déchirée",
+ "description": "Cette page est une collecte créée par une famille de Gaza. Alors que l'on suit les inondations meurtrières au Congo, neuf personnes vivent sous une tente déchirée et craignent la pluie et le froid de l'hiver. Vous pouvez les aider directement.",
+ "h1": "Après les inondations au Congo : neuf personnes sous une tente déchirée à Gaza",
+ "lead": "Beaucoup de lecteurs cherchent des nouvelles du Congo et des inondations qui ont touché sa capitale. Cette page n'est pas un site d'information et ne parle pas du Congo : c'est la collecte d'une famille de Gaza. Face à la pluie, un toit solide est vital. Neuf personnes, dont la grand-mère, partagent une seule tente très abîmée et craignent l'hiver.",
+ "urgency": "L'hiver est là, et la tente déchirée protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes sous une tente déchirée",
+ "sticky_cta": "Faire un don",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons passent par la page GoFundMe de la famille.",
+ "news": {
+  "heading": "Ce que disent les actualités",
+  "summary": "Selon le titre de Reuters, les inondations ont fait 115 morts cette semaine dans la capitale du Congo, d'après un rapport du ministère de la Santé.",
+  "source_label": "Source",
+  "source": "Reuters",
+  "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+  "date": "24 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison à deux étages dans le quartier Saudi Neighborhood 2, à Rafah, entourée d'arbres qu'elle avait plantés. Aujourd'hui, la maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a fui de nuit, sans aucun avertissement, et a marché plus de six heures en portant seulement ce qu'elle pouvait.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent dans une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain, et Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein, souffre d'une grave maladie rénale et a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas du luxe. Nous demandons de la nourriture, des médicaments, de l'eau propre et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau propre",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une voie sûre et légale pour quitter Gaza (non garantie)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes sous une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un média d'information, et elle n'est affiliée à aucune association ni organisme officiel. La campagne est soutenue par DelgadoSilva (Espagne), qui aide à collecter les dons et à les transférer à la famille. Organisateur de la collecte : Muatsem Hateem.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
