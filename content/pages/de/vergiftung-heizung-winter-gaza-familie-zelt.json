@@ -1,0 +1,64 @@
+{
+ "slug": "de/vergiftung-heizung-winter-gaza-familie-zelt",
+ "group": "vergiftung-heizung-winter-2026-12",
+ "lang": "de",
+ "geo": "DE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-27",
+ "trend": "vergiftung",
+ "title": "Kohlenmonoxid-Vergiftung im Winter: Spendenseite einer Familie mit neun Personen in einem zerrissenen Zelt in Gaza",
+ "description": "Dies ist die Spendenseite einer palästinensischen Familie in Gaza. Während in Baden-Württemberg nach einer Kohlenmonoxid-Vergiftung von Mutter und Kindern berichtet wird, leben neun Menschen in einem zerrissenen Zelt und fürchten den Winter. Sie können der Familie direkt helfen.",
+ "h1": "Wärme und Sicherheit im Winter: Neun Menschen in einem zerrissenen Zelt in Gaza",
+ "lead": "Viele lesen gerade über die Kohlenmonoxid-Vergiftung einer Mutter und ihrer Kinder in Baden-Württemberg. Diese Seite handelt nicht von diesem Vorfall. Sie erzählt von einer Familie in Gaza, für die ein sicherer Ort im Winter keine Selbstverständlichkeit ist: Neun Menschen, darunter die Großmutter, teilen sich ein beschädigtes Zelt, das kaum vor Regen und Kälte schützt.",
+ "urgency": "Es ist Winter, und das zerrissene Zelt schützt neun Menschen, darunter die Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Neun Menschen im zerrissenen Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die offizielle GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was in den Nachrichten steht",
+  "summary": "Laut der Überschrift des SWR wurden eine Mutter und ihre Kinder verletzt, es gab einen Großeinsatz wegen Kohlenmonoxid-Vergiftungen. Ob eine Gastherme schuld war, wird in der Überschrift als Frage formuliert.",
+  "source_label": "Quelle",
+  "source": "SWR",
+  "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/grosseinsatz-moeglicher-gasaustritt-goeppingen-100.html",
+  "date": "25. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Personen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "pro Tag manchmal für Wasser"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus mit selbst gepflanzten Bäumen in Saudi Neighborhood 2 in Rafah. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen und lief mehr als sechs Stunden, mit nur dem, was sie tragen konnte.",
+  "Heute leben acht Familienmitglieder und ihre Großmutter in einem zerrissenen, stark beschädigten Zelt, das kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und Wasser zu holen kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medizin, sauberes Wasser und einen sicheren Schutz, der neun Menschen vor dem Winter bewahrt.",
+ "needs_heading": "Wofür Ihre Spende gedacht ist",
+ "needs": [
+  "Essen für neun Personen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterausstattung gegen Regen und Kälte",
+  "Prüfung eines sicheren und legalen Weges aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder Behörde. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der beim Sammeln und Weiterleiten der Spenden an die Familie hilft.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}
