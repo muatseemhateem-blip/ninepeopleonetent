@@ -93,11 +93,13 @@
   "en/korea-cold-wave-weather-gaza-family-tent",
   "en/lake-effect-snow-gaza-family-tent",
   "en/montreal-sock-drive-gaza-family-tent",
-  "fr/congo-inondations-kinshasa-famille-gaza-tente"
+  "fr/congo-inondations-kinshasa-famille-gaza-tente",
+  "de/gebaeudebrand-pamhagen-gaza-familie-zelt",
+  "de/iran-krieg-nahost-gaza-familie-zelt",
+  "de/vater-familie-not-gaza-familie-zelt",
+  "en/delta-msp-snow-gaza-family-tent",
+  "en/fort-lauderdale-weather-cold-gaza-family-tent",
+  "en/why-is-it-called-boxing-day-gaza-family-tent"
  ],
- "pending": [
-  "https://ninepeopleonetent.org/en/lake-effect-snow-gaza-family-tent/",
-  "https://ninepeopleonetent.org/en/montreal-sock-drive-gaza-family-tent/",
-  "https://ninepeopleonetent.org/fr/congo-inondations-kinshasa-famille-gaza-tente/"
- ]
+ "pending": []
 }
