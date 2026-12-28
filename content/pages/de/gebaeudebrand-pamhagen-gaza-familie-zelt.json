@@ -1,0 +1,64 @@
+{
+ "slug": "de/gebaeudebrand-pamhagen-gaza-familie-zelt",
+ "group": "building-fire-2026-12",
+ "lang": "de",
+ "geo": "AT",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-28",
+ "trend": "gebäudebrand",
+ "title": "Gebäudebrand in den Nachrichten: Spendenaufruf einer Familie, neun Menschen in einem zerrissenen Zelt in Gaza",
+ "description": "Dies ist die Spendenseite einer palästinensischen Familie in Gaza. Während in Österreich über einen Gebäudebrand in Pamhagen berichtet wird, leben neun Menschen in einem zerrissenen Zelt, ihr Zuhause in Rafah ist verloren. Sie können der Familie direkt helfen.",
+ "h1": "Wenn ein Gebäude brennt, geht ein Zuhause verloren: Eine Familie in Gaza lebt zu neunt in einem zerrissenen Zelt",
+ "lead": "Viele lesen heute über den Gebäudebrand in Pamhagen. Diese Seite handelt nicht von diesem Brand, sondern von einer Familie in Gaza, die ihr Zuhause ebenfalls verloren hat: Muatsem und seine Familie, neun Menschen einschließlich der Großmutter, leben in einem einzigen, schwer beschädigten Zelt und fürchten den Winter.",
+ "urgency": "Das Zelt schützt neun Menschen, darunter die Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Neun Menschen im zerrissenen Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Die Spenden laufen über die offizielle GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was in den Nachrichten steht",
+  "summary": "Laut der Überschrift der Kronen Zeitung forderte ein Gebäudebrand in Pamhagen 80 Feuerwehrleute.",
+  "source_label": "Quelle",
+  "source": "Kronen Zeitung",
+  "url": "https://www.krone.at/4426318",
+  "date": "26. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "täglich manchmal für Wasser"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus in Saudi Neighborhood 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatte. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts und ohne Vorwarnung fliehen und lief mehr als sechs Stunden, nur mit dem, was sie tragen konnte.",
+  "Heute leben acht Familienmitglieder und ihre Großmutter in einem zerrissenen, stark beschädigten Zelt, das kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und die Wasserbeschaffung kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot; Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medizin, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gedacht ist",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterausrüstung gegen Regen und Kälte",
+  "Prüfung eines sicheren und legalen Weges aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, und der Winter ist da. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder offiziellen Stelle. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}
