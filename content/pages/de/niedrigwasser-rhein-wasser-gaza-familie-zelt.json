@@ -1,0 +1,64 @@
+{
+ "slug": "de/niedrigwasser-rhein-wasser-gaza-familie-zelt",
+ "group": "niedrigwasser-wasser-2026-12",
+ "lang": "de",
+ "geo": "DE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-29",
+ "trend": "niedrigwasser",
+ "title": "Niedrigwasser und Wasserknappheit: Spendenseite einer Familie in Gaza – neun Menschen in einem zerrissenen Zelt",
+ "description": "Dies ist die Spendenseite einer Familie in Gaza. Während über Niedrigwasser am Rhein gesprochen wird, brauchen neun Menschen in einem zerrissenen Zelt sauberes Wasser, Essen und Schutz vor dem Winter. Sie können der Familie direkt helfen.",
+ "h1": "Niedrigwasser im Blick: Für diese Familie in Gaza kann allein das Wasserholen sechs Stunden am Tag dauern",
+ "lead": "Viele suchen derzeit nach Niedrigwasser und der Zukunft des Rheins. Diese Seite handelt nicht vom Rhein. Sie erzählt von einer Familie in Gaza, für die Wasser jeden Tag eine Frage ist: Muatsem und seine Familie, neun Menschen einschließlich der Großmutter, leben in einem einzigen beschädigten Zelt und fürchten den Winter.",
+ "urgency": "Jetzt ist Winter, und das zerrissene Zelt schützt neun Menschen, darunter die Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Neun Menschen, ein zerrissenes Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur GoFundMe-Seite der Familie",
+ "trust": "Spenden laufen über die GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was gerade in den Nachrichten ist",
+  "summary": "Laut Überschrift der WELT (dpa-Newsticker) geht es um die Frage, was der Wandel am Rhein für Menschen und Umwelt bedeutet.",
+  "source_label": "Quelle",
+  "source": "WELT",
+  "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b308752a11b8fcd3184a1c8/rhein-im-wandel-was-kommt-auf-menschen-und-umwelt-zu.html",
+  "date": "27. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Menschen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "pro Tag kann das Wasserholen dauern"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus mit selbst gepflanzten Bäumen in Saudi Neighborhood 2 in Rafah. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen. Sie lief mehr als sechs Stunden und trug nur, was sie tragen konnte.",
+  "Heute leben acht Familienmitglieder und ihre Großmutter in einem zerrissenen, stark beschädigten Zelt, das kaum vor Regen und Kälte schützt. Sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank, und allein das Wasserholen kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medizin, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gebraucht wird",
+ "needs": [
+  "Essen für neun Menschen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterbedarf gegen Regen und Kälte",
+  "Prüfung eines sicheren und legalen Wegs aus Gaza (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder Behörde. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}

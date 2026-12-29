@@ -1,0 +1,64 @@
+{
+ "slug": "fr/temperature-hiver-belgique-famille-gaza-tente",
+ "group": "temperature-hiver-be-2026-12",
+ "lang": "fr",
+ "geo": "BE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-29",
+ "trend": "temperatuur",
+ "title": "Températures et retour de l'hiver : la cagnotte d'une famille de neuf personnes dans une tente déchirée à Gaza",
+ "description": "Page de collecte créée par une famille de Gaza. Alors que l'on s'interroge en Belgique sur les températures et le retour de l'hiver, neuf personnes vivent dans une tente déchirée qui les protège à peine de la pluie et du froid. Vous pouvez les aider directement.",
+ "h1": "Alors que l'on parle de températures et d'hiver : neuf personnes dans une tente déchirée à Gaza",
+ "lead": "Beaucoup se demandent quel temps il fera en janvier et si l'hiver va vraiment arriver. Cette page ne parle pas de météo, mais d'une famille qui redoute déjà le froid : celle de Muatsem, à Gaza. Ils sont neuf, dont leur grand-mère, dans une seule tente déchirée et très abîmée.",
+ "urgency": "C'est l'hiver et la tente déchirée protège à peine neuf personnes, dont la grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes, une tente déchirée, l'hiver",
+ "sticky_cta": "Donner maintenant",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe de la famille.",
+ "news": {
+  "heading": "Ce que disent les actualités",
+  "summary": "Selon le titre de l'article de HLN, le prévisionniste Frank Duboccage voit les températures se diriger vers 3 degrés en janvier, estime que le temps est en train de changer et annonce que nous aurons malgré tout un hiver.",
+  "source_label": "Source",
+  "source": "HLN",
+  "url": "https://www.hln.be/weernieuws/ik-zie-dat-het-in-januari-richting-3-graden-gaat-het-weer-is-aan-het-veranderen-we-krijgen-toch-nog-een-winter-voorspelt-frank-duboccage~a7043466/",
+  "date": "27 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages dans le quartier Saudi Neighborhood 2, à Rafah, entourée d'arbres qu'elle avait plantés. Aujourd'hui, cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a dû fuir de nuit, sans avertissement, et marcher plus de six heures en n'emportant que ce qu'elle pouvait porter.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère vivent dans une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "Sa sœur vit avec un seul rein et souffre d'une grave maladie rénale. Elle a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier une voie sûre et légale pour quitter Gaza (rien n'est garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes dans une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est ni un média, ni une association, ni un organisme officiel, et elle n'est affiliée à aucun d'entre eux. La campagne est soutenue par DelgadoSilva, depuis l'Espagne, qui aide à collecter les dons et à les transférer à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente, par où entrent la pluie et le froid."
+}
