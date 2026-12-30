@@ -1,0 +1,64 @@
+{
+ "slug": "it/kiev-sfollati-famiglia-gaza-tenda",
+ "group": "kiev-war-displacement-2026-12",
+ "lang": "it",
+ "geo": "IT",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-30",
+ "trend": "kiev",
+ "title": "Kiev e le famiglie che fuggono dalla guerra: la raccolta fondi di una famiglia di Gaza, nove persone in una tenda strappata",
+ "description": "Questa è la pagina di una raccolta fondi creata da una famiglia di Gaza. Mentre si leggono le notizie su Kiev e su chi lascia la propria casa a causa della guerra, nove persone, tra cui la nonna, vivono in una tenda strappata e temono il freddo dell'inverno. Puoi aiutarle direttamente.",
+ "h1": "Mentre si parla di chi fugge da Kiev: nove persone in una tenda strappata a Gaza",
+ "lead": "Oggi molti cercano notizie su Kiev e sulle famiglie costrette a lasciare la propria città per la guerra. Questa non è una pagina di notizie né di una organizzazione: è la pagina di una famiglia di Gaza. Muatsem e i suoi, nove persone tra cui la nonna, hanno perso la casa, sono stati sfollati otto volte e oggi vivono in un'unica tenda rovinata, temendo l'inverno.",
+ "urgency": "È inverno, e la tenda protegge a malapena dalla pioggia e dal freddo nove persone, tra cui la nonna.",
+ "sticky_text": "Nove persone in una tenda strappata",
+ "sticky_cta": "Dona ora",
+ "cta": "Aiuta la famiglia direttamente",
+ "cta2": "Vai alla raccolta su GoFundMe",
+ "trust": "Le donazioni passano dalla campagna GoFundMe della famiglia.",
+ "news": {
+  "heading": "Cosa dicono le notizie",
+  "summary": "Secondo il titolo del Corriere della Sera, un deputato ucraino parla di uno «schema sadico» da parte dei russi e dice di aver mandato le sue figlie via da Kiev, «così qualcuno sopravvivrà».",
+  "source_label": "Fonte",
+  "source": "Corriere della Sera",
+  "url": "https://www.corriere.it/esteri/26_dicembre_28/il-deputato-ucraino-dai-russi-schema-sadico-le-mie-figlie-via-da-kiev-cosi-qualcuno-sopravvivra-f50186f9-f39c-47f5-ac1f-2a668c906xlk.shtml",
+  "date": "28 dicembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "persone in una sola tenda"
+  ],
+  [
+   "8",
+   "volte sfollati"
+  ],
+  [
+   "6 ore",
+   "al giorno, a volte, per trovare l'acqua"
+  ]
+ ],
+ "story_heading": "La storia di Muatsem e della sua famiglia",
+ "story": [
+  "Prima della guerra la famiglia aveva una casa di due piani nel quartiere Saudi Neighborhood 2, a Rafah, con gli alberi piantati da loro. Oggi quella casa non esiste più.",
+  "Sono stati sfollati otto volte. Nell'ultimo spostamento da Rafah sono fuggiti di notte, senza alcun preavviso, e hanno camminato per più di sei ore portando con sé solo ciò che potevano.",
+  "Oggi nove persone, otto familiari e la nonna, vivono in una tenda strappata e gravemente danneggiata, che li ripara a malapena dalla pioggia e dal freddo. Temono l'inverno. Non hanno elettricità né frigorifero, e procurarsi l'acqua può richiedere circa sei ore al giorno. Ci sono stati giorni senza pane: una volta Muatsem ha chiesto un prestito per comprare 2 kg di farina e 1 kg di pasta.",
+  "La sorella di Muatsem vive con un solo rene, ha una grave malattia renale e ha bisogno di farmaci continui, difficili da trovare. La nonna ha bisogno di assistenza costante. Muatsem è il fratello maggiore."
+ ],
+ "quote": "Non chiediamo lussi. Chiediamo cibo, medicine, acqua pulita e un riparo sicuro che protegga nove persone dall'inverno.",
+ "needs_heading": "A cosa serviranno le donazioni",
+ "needs": [
+  "Cibo per nove persone",
+  "Acqua pulita",
+  "Medicine per la sorella di Muatsem",
+  "Riparazione o sostituzione della tenda",
+  "Materiale invernale contro pioggia e freddo",
+  "Valutare un modo sicuro e legale per lasciare Gaza (non garantito)"
+ ],
+ "share_label": "Non puoi donare? Anche condividere aiuta.",
+ "share_text": "Nove persone in una tenda strappata a Gaza, in pieno inverno. Per favore condividi:",
+ "footer": "Questa pagina è stata creata dalla famiglia e da chi la sostiene. Non è un sito di notizie e non è affiliata ad alcuna organizzazione benefica o ente ufficiale. La campagna è sostenuta da DelgadoSilva (Spagna), che aiuta a raccogliere e trasferire le donazioni alla famiglia.",
+ "tears_heading": "Così è la nostra tenda dall'interno",
+ "tears_caption": "Girato dalla famiglia a gennaio 2026: strappi nel tetto della tenda da cui entrano pioggia e freddo."
+}

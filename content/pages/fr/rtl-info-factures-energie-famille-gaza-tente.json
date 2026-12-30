@@ -1,0 +1,64 @@
+{
+ "slug": "fr/rtl-info-factures-energie-famille-gaza-tente",
+ "group": "factures-energie-belgique-2026-12",
+ "lang": "fr",
+ "geo": "BE",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-30",
+ "trend": "rtl info",
+ "title": "Factures d'énergie en hausse : la cagnotte d'une famille de Gaza, neuf personnes dans une tente déchirée",
+ "description": "Page de collecte créée par une famille de Gaza. Alors que beaucoup de foyers en Belgique s'inquiètent de leurs factures d'eau, de gaz et d'électricité cet hiver, neuf personnes dont la grand-mère vivent sans électricité dans une tente déchirée. Vous pouvez les aider directement.",
+ "h1": "Des factures qui augmentent chez nous, une tente déchirée à Gaza : l'appel d'une famille",
+ "lead": "Beaucoup de foyers belges s'inquiètent de leurs factures d'eau, de gaz et d'électricité en ce début d'année. Cette page n'est ni un média ni une association : c'est la page d'une famille de Gaza. Muatsem et les siens, neuf personnes dont leur grand-mère, vivent dans une seule tente abîmée, sans électricité, et redoutent l'hiver.",
+ "urgency": "C'est l'hiver : la tente protège à peine neuf personnes, dont leur grand-mère, de la pluie et du froid.",
+ "sticky_text": "Neuf personnes, une tente déchirée, l'hiver",
+ "sticky_cta": "Donner",
+ "cta": "Aider la famille directement",
+ "cta2": "Vers la page GoFundMe",
+ "trust": "Les dons passent par la cagnotte GoFundMe de la famille.",
+ "news": {
+  "heading": "Ce que disent les actualités",
+  "summary": "D'après le titre de RTL Info, les factures d'eau, de gaz et d'électricité vont augmenter dès le 1er janvier, avec le détail de la hausse annoncée dans l'article.",
+  "source_label": "Source",
+  "source": "RTL Info",
+  "url": "https://www.rtl.be/actu/belgique/economie/eau-gaz-electricite-vos-factures-vont-augmenter-des-le-1er-janvier-voici-de/2026-12-28/article/811201",
+  "date": "28 décembre 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personnes dans une seule tente"
+  ],
+  [
+   "8",
+   "déplacements"
+  ],
+  [
+   "6 h",
+   "parfois par jour pour obtenir de l'eau"
+  ]
+ ],
+ "story_heading": "L'histoire de Muatsem et de sa famille",
+ "story": [
+  "Avant la guerre, la famille avait une maison de deux étages, entourée d'arbres qu'elle avait plantés, dans le quartier Saudi 2 de Rafah. Aujourd'hui, cette maison n'existe plus.",
+  "La famille a été déplacée huit fois. Lors du dernier déplacement depuis Rafah, elle a dû fuir de nuit, sans aucun avertissement, et a marché plus de six heures en portant seulement ce qu'elle pouvait.",
+  "Aujourd'hui, huit membres de la famille et leur grand-mère partagent une tente déchirée et très abîmée, qui les protège à peine de la pluie et du froid. Ils redoutent l'hiver. Il n'y a ni électricité ni réfrigérateur, et aller chercher de l'eau peut prendre environ six heures par jour. Il y a eu des jours sans pain : Muatsem a dû un jour emprunter de l'argent pour acheter 2 kg de farine et 1 kg de pâtes.",
+  "La sœur de Muatsem vit avec un seul rein et souffre d'une grave maladie rénale. Elle a besoin d'un traitement continu, difficile à obtenir. La grand-mère a besoin de soins constants. Muatsem est le frère aîné."
+ ],
+ "quote": "Nous ne demandons pas de luxe. Nous demandons de la nourriture, des médicaments, de l'eau potable et un abri sûr qui puisse protéger neuf personnes de l'hiver.",
+ "needs_heading": "À quoi serviront vos dons",
+ "needs": [
+  "De la nourriture pour neuf personnes",
+  "De l'eau potable",
+  "Les médicaments de la sœur de Muatsem",
+  "La réparation ou le remplacement de la tente",
+  "Du matériel d'hiver contre la pluie et le froid",
+  "Étudier un moyen sûr et légal de quitter Gaza (non garanti)"
+ ],
+ "share_label": "Vous ne pouvez pas donner ? Partager aide aussi.",
+ "share_text": "Neuf personnes dans une tente déchirée à Gaza, en plein hiver. Merci de partager :",
+ "footer": "Cette page a été créée par la famille et ses soutiens. Ce n'est pas un site d'information et elle n'est affiliée à aucune association ni organisme officiel. La collecte est soutenue par DelgadoSilva, en Espagne, qui aide à rassembler et à transférer les dons à la famille.",
+ "tears_heading": "Voici l'intérieur de notre tente",
+ "tears_caption": "Filmé par la famille en janvier 2026 : des déchirures dans le toit de la tente par où entrent la pluie et le froid."
+}

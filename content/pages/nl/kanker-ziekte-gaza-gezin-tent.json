@@ -1,0 +1,64 @@
+{
+ "slug": "nl/kanker-ziekte-gaza-gezin-tent",
+ "group": "kanker-ernstige-ziekte-2026-12",
+ "lang": "nl",
+ "geo": "NL",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-30",
+ "trend": "kanker",
+ "title": "Kanker en ernstige ziekte: de fundraiser van een gezin in Gaza met negen mensen in een gescheurde tent",
+ "description": "Dit is een inzamelingspagina van een Palestijns gezin in Gaza. Terwijl veel mensen in Nederland zoeken naar nieuws over kanker, leven negen mensen, onder wie een oma die constante zorg nodig heeft, in een kapotte tent. De zus van Muatsem heeft een ernstige nieraandoening en medicijnen zijn moeilijk te krijgen. Je kunt het gezin direct steunen.",
+ "h1": "Ernstige ziekte raakt een gezin diep: negen mensen in een gescheurde tent in Gaza",
+ "lead": "Veel mensen zoeken vandaag naar nieuws over kanker en lezen verhalen van gezinnen die ziekte meemaken. Deze pagina is geen nieuwssite en gaat niet over kanker. Het is de pagina van een gezin in Gaza: Muatsem en zijn familie, negen mensen onder wie hun oma, in één beschadigde tent. Zijn zus leeft met één nier en een ernstige nieraandoening, en de medicijnen die ze nodig heeft zijn moeilijk te krijgen.",
+ "urgency": "Het is nu winter, en de tent beschermt negen mensen, onder wie de oma, nauwelijks tegen regen en kou.",
+ "sticky_text": "Negen mensen, gescheurde tent, winter",
+ "sticky_cta": "Doneer nu",
+ "cta": "Steun het gezin direct",
+ "cta2": "Naar de GoFundMe-pagina",
+ "trust": "Donaties verlopen via de eigen GoFundMe-campagne van het gezin.",
+ "news": {
+  "heading": "Wat er in het nieuws is",
+  "summary": "Volgens de kop van AD.nl kregen John (62) en zijn vrouw Ivonne dit jaar allebei kanker, een \"scenario dat je niet verzint\".",
+  "source_label": "Bron",
+  "source": "AD.nl",
+  "url": "https://www.ad.nl/westland/john-62-en-zijn-vrouw-ivonne-kregen-dit-jaar-allebei-kanker-een-scenario-dat-je-niet-verzint~ab49866d/",
+  "date": "28 december 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "mensen in één tent"
+  ],
+  [
+   "8",
+   "keer ontheemd"
+  ],
+  [
+   "6 uur",
+   "soms per dag nodig voor water"
+  ]
+ ],
+ "story_heading": "Het verhaal van Muatsem en zijn gezin",
+ "story": [
+  "Voor de oorlog had het gezin een huis met twee verdiepingen in de wijk Saudi Neighborhood 2 in Rafah, met bomen die ze zelf hadden geplant. Dat huis bestaat niet meer.",
+  "Het gezin is acht keer ontheemd geraakt. Bij de laatste vlucht uit Rafah moesten ze 's nachts zonder waarschuwing weg. Ze liepen meer dan zes uur en namen mee wat ze konden dragen.",
+  "Nu wonen acht gezinsleden en hun oma in een gescheurde, zwaar beschadigde tent die hen nauwelijks beschermt tegen regen en kou. Ze zien de winter met angst tegemoet. Er is geen elektriciteit en geen koelkast, en water halen kan ongeveer zes uur per dag kosten. Er waren dagen zonder brood. Muatsem heeft eens geld geleend om 2 kg meel en 1 kg pasta te kunnen kopen.",
+  "Muatsems zus leeft met één nier en heeft een ernstige nieraandoening. Ze heeft blijvend medicijnen nodig die moeilijk te krijgen zijn. De oma heeft constant zorg nodig. Muatsem is de oudste broer."
+ ],
+ "quote": "We vragen niet om luxe. We vragen om voedsel, medicijnen, schoon water en een veilig onderkomen dat negen mensen kan beschermen tegen de winter.",
+ "needs_heading": "Waarvoor uw gift wordt gebruikt",
+ "needs": [
+  "Voedsel voor negen mensen",
+  "Schoon water",
+  "Medicijnen voor Muatsems zus",
+  "Reparatie of vervanging van de tent",
+  "Winterspullen tegen regen en kou",
+  "Onderzoeken of er een veilige en legale manier is om Gaza te verlaten (niet gegarandeerd)"
+ ],
+ "share_label": "Kun je niet doneren? Delen helpt ook.",
+ "share_text": "Negen mensen in een gescheurde tent in Gaza, midden in de winter. Wil je dit delen?",
+ "footer": "Deze pagina is gemaakt door het gezin en zijn steuners. Het is geen nieuwssite en niet verbonden aan een goed doel of officiële instantie. De campagne wordt ondersteund door DelgadoSilva uit Spanje, die helpt donaties te verzamelen en door te sturen naar het gezin.",
+ "tears_heading": "Zo ziet onze tent er van binnen uit",
+ "tears_caption": "Gefilmd door het gezin in januari 2026: scheuren in het tentdak waar regen en kou doorheen komen."
+}
