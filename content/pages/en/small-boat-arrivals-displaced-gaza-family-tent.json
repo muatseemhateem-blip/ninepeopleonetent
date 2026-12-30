@@ -1,0 +1,64 @@
+{
+ "slug": "en/small-boat-arrivals-displaced-gaza-family-tent",
+ "group": "small-boat-arrivals-displacement-2026-12",
+ "lang": "en",
+ "geo": "GB",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-30",
+ "trend": "small boat arrivals",
+ "title": "Small boat arrivals in the news: a displaced Gaza family's fundraiser, nine people in a torn tent",
+ "description": "A family-made fundraiser from Gaza. While many in the UK follow the news on small boat arrivals, a family displaced eight times shares one torn tent among nine people, including their grandmother, and fears the winter. You can help them directly.",
+ "h1": "While the news talks about people on dangerous journeys: a Gaza family displaced eight times",
+ "lead": "Many people in the UK are reading about small boat arrivals today. This page is not about immigration policy and is not a news site. It is a fundraiser by one family from Gaza: Muatsem and his family, nine people including their grandmother, who have been forced to flee eight times and now share one badly damaged tent.",
+ "urgency": "It is winter now, and the torn tent barely protects nine people, including their grandmother, from rain and cold.",
+ "sticky_text": "Nine people, one torn tent this winter",
+ "sticky_cta": "Donate now",
+ "cta": "Help the family directly",
+ "cta2": "Go to the GoFundMe page",
+ "trust": "Donations are made through the family's own GoFundMe campaign.",
+ "news": {
+  "heading": "In the news",
+  "summary": "According to its headline, the BBC reports that small boat arrivals fell in 2026 and asks what might be behind the drop.",
+  "source_label": "Source",
+  "source": "BBC",
+  "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
+  "date": "29 December 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "people in one tent"
+  ],
+  [
+   "8",
+   "times displaced"
+  ],
+  [
+   "6 hours",
+   "a day to get water, at times"
+  ]
+ ],
+ "story_heading": "Muatsem and his family's story",
+ "story": [
+  "Before the war, the family had a two-story home in Saudi Neighborhood 2, Rafah, with trees they had planted themselves. The home is gone.",
+  "They have been displaced eight times. On the last displacement from Rafah they fled at night without warning and walked more than six hours, carrying only what they could.",
+  "Today eight family members and their grandmother share one torn, badly damaged tent that barely protects them from rain and cold, and they fear the winter. There is no electricity and no refrigerator, and getting water can take around six hours a day. There were days with no bread. Muatsem once borrowed money to buy 2 kg of flour and 1 kg of pasta.",
+  "Muatsem's sister lives with one kidney and has a serious kidney condition. She needs ongoing medication that is hard to obtain. The grandmother needs constant care. Muatsem is the eldest brother."
+ ],
+ "quote": "We are not asking for luxury. We are asking for food, medicine, clean water, and safe shelter that can protect nine people from the winter.",
+ "needs_heading": "What your donation will go towards",
+ "needs": [
+  "Food for nine people",
+  "Clean water",
+  "Medication for Muatsem's sister",
+  "Repairing or replacing the tent",
+  "Winter supplies against rain and cold",
+  "Exploring a safe and lawful way to leave Gaza (not guaranteed)"
+ ],
+ "share_label": "Can't donate? Sharing helps too.",
+ "share_text": "Nine people share one torn tent in Gaza, and winter has arrived. Please share:",
+ "footer": "This page was made by the family and their supporters. It is not a news site and is not affiliated with any charity or official body. The campaign is supported by DelgadoSilva (Spain), who helps collect donations and transfer them to the family.",
+ "tears_heading": "This is what our tent looks like inside",
+ "tears_caption": "Filmed by the family in January 2026: tears in the tent roof where rain and cold come in."
+}
