@@ -1,0 +1,64 @@
+{
+ "slug": "es/meteovigo-lluvias-gaza-familia-tienda",
+ "group": "meteovigo-lluvia-2026-12",
+ "lang": "es",
+ "geo": "ES",
+ "type": "trend",
+ "status": "live",
+ "date": "2026-12-30",
+ "trend": "meteovigo",
+ "title": "Previsión de lluvias en España: página de donación de una familia de Gaza, nueve personas en una tienda rota",
+ "description": "Esta es una página de donación creada por una familia de Gaza. Mientras consultas la previsión de lluvias en España, nueve personas, entre ellas la abuela, viven en una tienda rota y temen el frío y la lluvia del invierno. Puedes ayudarles directamente.",
+ "h1": "Mientras miras la previsión de lluvia: nueve personas en una tienda rota en Gaza",
+ "lead": "Estos días muchas personas consultan la previsión del tiempo para los próximos días. Esta página no es meteorológica ni informativa: es la página de una familia de Gaza. Muatsem y los suyos, nueve personas incluida la abuela, comparten una sola tienda muy dañada y temen el invierno.",
+ "urgency": "Es invierno, y la tienda apenas protege de la lluvia y el frío a nueve personas, entre ellas su abuela.",
+ "sticky_text": "Nueve personas en una tienda rota este invierno",
+ "sticky_cta": "Dona ahora",
+ "cta": "Ayuda directamente a la familia",
+ "cta2": "Ir a la página de GoFundMe",
+ "trust": "Las donaciones se hacen a través de la campaña oficial de GoFundMe de la familia.",
+ "news": {
+  "heading": "Lo que dice la actualidad",
+  "summary": "Según el titular de Meteovigo Información Meteorológica, el artículo analiza si lloverá más en Nochevieja o en Año Nuevo, según el reparto de las lluvias que calcula el modelo alemán a siete días.",
+  "source_label": "Fuente",
+  "source": "Meteovigo Información Meteorológica",
+  "url": "https://www.meteovigo.es/actualidad/lluvias-siete-dias-espana-modelo-aleman-icon-26-diciembre-2026.html",
+  "date": "26 de diciembre de 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "personas en una sola tienda"
+  ],
+  [
+   "8",
+   "desplazamientos"
+  ],
+  [
+   "6 horas",
+   "al día, a veces, para conseguir agua"
+  ]
+ ],
+ "story_heading": "La historia de Muatsem y su familia",
+ "story": [
+  "Antes de la guerra, la familia tenía una casa de dos plantas, con árboles que ellos mismos plantaron, en el barrio Saudi 2 de Rafah. Hoy esa casa ya no existe.",
+  "Han sido desplazados ocho veces. En el último desplazamiento desde Rafah huyeron de noche, sin previo aviso, y caminaron más de seis horas llevando solo lo que pudieron cargar.",
+  "Ahora ocho miembros de la familia y su abuela viven en una tienda rota y muy dañada que apenas los protege de la lluvia y el frío; temen el invierno. No tienen electricidad ni nevera, y conseguir agua puede llevar unas seis horas al día. Ha habido días sin pan, y Muatsem llegó a pedir dinero prestado para comprar 2 kg de harina y 1 kg de pasta.",
+  "Su hermana vive con un solo riñón, tiene una enfermedad renal grave y necesita medicación continua que es difícil de conseguir. La abuela necesita cuidados constantes. Muatsem es el hermano mayor."
+ ],
+ "quote": "No pedimos lujos. Pedimos comida, medicinas, agua limpia y un refugio seguro que proteja del invierno a nueve personas.",
+ "needs_heading": "En qué se usarán tus donaciones",
+ "needs": [
+  "Comida para nueve personas",
+  "Agua limpia",
+  "Medicación para la hermana de Muatsem",
+  "Reparar o sustituir la tienda",
+  "Material de invierno contra la lluvia y el frío",
+  "Estudiar una vía segura y legal para salir de Gaza (no está garantizada)"
+ ],
+ "share_label": "¿No puedes donar? Compartir también ayuda.",
+ "share_text": "Nueve personas en una tienda rota en Gaza, y el invierno ya ha llegado. Por favor, comparte:",
+ "footer": "Esta página ha sido creada por la familia y quienes la apoyan. No es un medio de comunicación ni está afiliada a ninguna organización benéfica ni entidad oficial. La campaña cuenta con el apoyo de DelgadoSilva, desde España, que ayuda a recoger las donaciones y a transferirlas a la familia.",
+ "tears_heading": "Así es nuestra tienda por dentro",
+ "tears_caption": "Grabado por la familia en enero de 2026: desgarros en el techo de la tienda por donde entran la lluvia y el frío."
+}
