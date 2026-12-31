@@ -374,5 +374,18 @@
    "rejected": 3,
    "written": 9
   }
+ },
+ "2026-12-30": {
+  "date": "2026-12-30",
+  "gc_error": "stats/hits: 404 {\"error\":\"not found\"}",
+  "gofundme": 1446.0,
+  "live_pages": 122,
+  "open_prs": 1,
+  "usage": {
+   "calls": 12,
+   "cost_usd": 0.3994,
+   "rejected": 4,
+   "written": 8
+  }
  }
 }
