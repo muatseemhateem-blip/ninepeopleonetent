@@ -400,5 +400,47 @@
    "rejected": 9,
    "written": 7
   }
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "day": {
+   "clicks": 0,
+   "countries": [],
+   "sources": [],
+   "visitors": 0
+  },
+  "gofundme": 1446.0,
+  "live_pages": 134,
+  "open_prs": null,
+  "usage": {
+   "calls": 12,
+   "cost_usd": 0.3473,
+   "rejected": 8,
+   "written": 4
+  },
+  "week": {
+   "clicks": 0,
+   "countries": [
+    [
+     "United States",
+     3
+    ],
+    [
+     "United Kingdom",
+     1
+    ],
+    [
+     "Palestine",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "direct",
+     5
+    ]
+   ],
+   "visitors": 5
+  }
  }
 }
