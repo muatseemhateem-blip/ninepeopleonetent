@@ -1,0 +1,64 @@
+{
+ "slug": "de/radio-oo-sternsinger-frieden-gaza-familie-zelt",
+ "group": "sternsinger-frieden-2027-01",
+ "lang": "de",
+ "geo": "AT",
+ "type": "trend",
+ "status": "live",
+ "date": "2027-01-02",
+ "trend": "radio oö live",
+ "title": "Sternsinger, Helfen und Frieden: Spendenseite einer Familie in Gaza mit neun Personen in einem zerrissenen Zelt",
+ "description": "Dies ist die Spendenseite einer Familie aus Gaza, kein Nachrichtenportal und keine Hilfsorganisation. Rund um das Sternsingen wird über Helfen und Frieden gesprochen. Neun Menschen, darunter die Großmutter, leben in einem beschädigten Zelt und fürchten den Winter. Sie können der Familie direkt helfen.",
+ "h1": "Wenn Sternsinger Hilfe bringen: Eine Familie in Gaza sucht Schutz im Winter",
+ "lead": "Rund um den Jahreswechsel wird in Österreich über die Sternsinger berichtet, über Spenden und über den Wunsch nach Frieden. Diese Seite ist keine Nachrichtenseite und keine Hilfsorganisation, sondern die Seite einer Familie aus Gaza: Muatsem und seine Familie, neun Menschen inklusive Großmutter, teilen sich ein zerrissenes Zelt und fürchten den Winter.",
+ "urgency": "Jetzt ist Winter, und das beschädigte Zelt schützt neun Menschen, darunter die Großmutter, kaum vor Regen und Kälte.",
+ "sticky_text": "Neun Menschen im zerrissenen Zelt",
+ "sticky_cta": "Jetzt spenden",
+ "cta": "Der Familie direkt helfen",
+ "cta2": "Zur Spendenseite auf GoFundMe",
+ "trust": "Spenden laufen über die GoFundMe-Kampagne der Familie.",
+ "news": {
+  "heading": "Was gerade in den Nachrichten ist",
+  "summary": "Laut Überschrift der Kronen Zeitung waren die Sternsinger in der Hofburg zu Gast. Bundespräsident Van der Bellen wird darin mit den Worten zitiert: „Frieden wäre das Wichtigste“.",
+  "source_label": "Quelle",
+  "source": "Kronen Zeitung",
+  "url": "https://www.krone.at/4429501",
+  "date": "31. Dezember 2026"
+ },
+ "stats": [
+  [
+   "9",
+   "Personen in einem Zelt"
+  ],
+  [
+   "8",
+   "Mal vertrieben"
+  ],
+  [
+   "6 Std.",
+   "manchmal täglich für Wasser"
+  ]
+ ],
+ "story_heading": "Die Geschichte von Muatsem und seiner Familie",
+ "story": [
+  "Vor dem Krieg hatte die Familie ein zweistöckiges Haus in Saudi Neighborhood 2 in Rafah, mit Bäumen, die sie selbst gepflanzt hatte. Das Haus gibt es nicht mehr.",
+  "Die Familie wurde achtmal vertrieben. Bei der letzten Vertreibung aus Rafah musste sie nachts ohne Vorwarnung fliehen und ging mehr als sechs Stunden zu Fuß. Sie trug nur das bei sich, was sie tragen konnte.",
+  "Heute teilen sich acht Familienmitglieder und ihre Großmutter ein zerrissenes, stark beschädigtes Zelt. Es schützt kaum vor Regen und Kälte, und sie fürchten den Winter. Es gibt keinen Strom und keinen Kühlschrank. Wasser zu holen kann etwa sechs Stunden am Tag dauern. Es gab Tage ohne Brot. Muatsem hat sich einmal Geld geliehen, um 2 kg Mehl und 1 kg Nudeln zu kaufen.",
+  "Muatsems Schwester lebt mit nur einer Niere, hat eine schwere Nierenerkrankung und braucht dauerhaft Medikamente, die schwer zu bekommen sind. Die Großmutter braucht ständige Pflege. Muatsem ist der älteste Bruder."
+ ],
+ "quote": "Wir bitten nicht um Luxus. Wir bitten um Essen, Medizin, sauberes Wasser und einen sicheren Unterschlupf, der neun Menschen vor dem Winter schützt.",
+ "needs_heading": "Wofür Ihre Spende gedacht ist",
+ "needs": [
+  "Essen für neun Personen",
+  "Sauberes Wasser",
+  "Medikamente für Muatsems Schwester",
+  "Reparatur oder Ersatz des Zeltes",
+  "Winterausrüstung gegen Regen und Kälte",
+  "Prüfung eines sicheren und legalen Wegs, Gaza zu verlassen (nicht garantiert)"
+ ],
+ "share_label": "Sie können nicht spenden? Auch Teilen hilft.",
+ "share_text": "Neun Menschen in einem zerrissenen Zelt in Gaza, mitten im Winter. Bitte teilen:",
+ "footer": "Diese Seite wurde von der Familie und ihren Unterstützern erstellt. Sie ist keine Nachrichtenseite und gehört zu keiner Hilfsorganisation oder offiziellen Stelle. Die Kampagne wird von DelgadoSilva aus Spanien unterstützt, der hilft, Spenden zu sammeln und an die Familie weiterzuleiten.",
+ "tears_heading": "So sieht unser Zelt von innen aus",
+ "tears_caption": "Von der Familie im Januar 2026 gefilmt: Risse im Zeltdach, durch die Regen und Kälte eindringen."
+}
