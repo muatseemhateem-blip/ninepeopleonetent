@@ -166,15 +166,15 @@
    "screen_cost_usd": 0.0232
   },
   "2027-01-02": {
-   "calls": 4,
-   "input_tokens": 33284,
-   "output_tokens": 9021,
-   "cost_usd": 0.1567,
-   "written": 3,
-   "rejected": 1,
+   "calls": 8,
+   "input_tokens": 67147,
+   "output_tokens": 13147,
+   "cost_usd": 0.2657,
+   "written": 4,
+   "rejected": 4,
    "errors": 0,
-   "screen_calls": 20,
-   "screen_cost_usd": 0.0108
+   "screen_calls": 40,
+   "screen_cost_usd": 0.0179
   }
  }
 }
